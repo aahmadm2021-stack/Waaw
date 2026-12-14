@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/ivBg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_486dp"
+      android:src="@mipmap/bg_pk_record_list_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/textBaseline"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      app:layout_constraintGuide_begin="@dimen/sw_28dp" />
+  <com.example.common.widget.GradientTextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textStyle="bold"
+      android:textColor="#fffed864"
+      android:text="@string/voiceroom_text_pk_record"
+      app:layout_constraintBottom_toBottomOf="@id/textBaseline"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/textBaseline" />
+  <com.scwang.smart.refresh.layout.SmartRefreshLayout
+      android:id="@id/srlPkList"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_0dp"
+      android:layout_marginTop="@dimen/sw_66dp"
+      android:layout_marginBottom="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/ivBg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/ivBg">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rvReadList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+  </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

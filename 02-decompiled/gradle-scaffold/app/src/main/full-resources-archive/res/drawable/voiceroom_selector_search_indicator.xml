@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_selected="true">
+    <shape>
+      <size android:height="@dimen/sw_4dp" android:width="@dimen/sw_19dp" />
+      <solid android:color="@color/theme_color" />
+      <corners android:radius="@dimen/sw_29dp" />
+    </shape>
+  </item>
+  <item android:state_selected="false">
+    <shape>
+      <size android:height="@dimen/sw_4dp" android:width="@dimen/sw_19dp" />
+      <solid android:color="#00000000" />
+      <corners android:radius="@dimen/sw_29dp" />
+    </shape>
+  </item>
+</selector>

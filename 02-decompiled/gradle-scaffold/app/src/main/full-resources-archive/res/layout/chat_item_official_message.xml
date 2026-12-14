@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="@dimen/sw_12dp"
+    android:layout_marginRight="@dimen/sw_12dp"
+    android:layout_marginHorizontal="@dimen/sw_12dp">
+  <TextView
+      android:id="@id/tv_official_message_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="#ffb1b1b1"
+      android:layout_marginTop="@dimen/sw_18dp"
+      android:textDirection="ltr"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@drawable/bg_white_r14"
+      android:paddingBottom="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintTop_toBottomOf="@id/tv_official_message_time">
+    <ImageView
+        android:id="@id/iv_official_message_img"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:visibility="gone"
+        app:layout_constraintDimensionRatio="343:110"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_official_message_title"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_16dp"
+        android:textColor="#ff333333"
+        android:ellipsize="end"
+        android:layout_marginLeft="@dimen/sw_12dp"
+        android:layout_marginTop="@dimen/sw_10dp"
+        android:layout_marginRight="@dimen/sw_12dp"
+        android:maxLines="1"
+        android:layout_marginHorizontal="@dimen/sw_12dp"
+        app:layout_constraintTop_toBottomOf="@id/iv_official_message_img" />
+    <TextView
+        android:id="@id/tv_official_message_msg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textColor="#ffb1b1b1"
+        android:gravity="start"
+        android:layout_marginLeft="@dimen/sw_12dp"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:layout_marginRight="@dimen/sw_12dp"
+        android:layout_marginHorizontal="@dimen/sw_12dp"
+        app:layout_constraintTop_toBottomOf="@id/tv_official_message_title" />
+    <View
+        android:id="@id/view_official_message"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_1dp"
+        android:background="#ffe4e4e4"
+        android:layout_marginLeft="12dp"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:layout_marginRight="12dp"
+        android:layout_marginHorizontal="12dp"
+        app:layout_constraintTop_toBottomOf="@id/tv_official_message_msg" />
+    <TextView
+        android:id="@id/tv_official_message_more"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/theme_color"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:text="@string/chat_see_more_details"
+        android:layout_marginStart="@dimen/sw_12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/view_official_message" />
+    <ImageView
+        android:id="@id/ic_official_message_more"
+        android:layout_width="@dimen/sw_16dp"
+        android:layout_height="@dimen/sw_16dp"
+        android:src="@mipmap/chat_invite_click_icon"
+        android:layout_marginEnd="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_official_message_more"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_official_message_more" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <com.youth.banner.Banner
+      android:id="@id/bvp_voice_room_recommend"
+      android:layout_width="@dimen/sw_351dp"
+      android:layout_height="@dimen/sw_141dp"
+      android:visibility="visible"
+      android:layout_marginStart="@dimen/sw_12dp"
+      android:layout_marginEnd="@dimen/sw_12dp"
+      app:banner_auto_loop="true"
+      app:banner_indicator_gravity="center"
+      app:banner_indicator_height="@dimen/sw_3dp"
+      app:banner_indicator_marginTop="@dimen/sw_10dp"
+      app:banner_indicator_normal_color="@color/color_a19391"
+      app:banner_indicator_normal_width="@dimen/sw_3dp"
+      app:banner_indicator_radius="@dimen/sw_8dp"
+      app:banner_indicator_selected_color="@color/white"
+      app:banner_indicator_selected_width="@dimen/sw_18dp"
+      app:banner_indicator_space="@dimen/sw_8dp"
+      app:banner_infinite_loop="true"
+      app:banner_loop_time="3000"
+      app:banner_orientation="horizontal"
+      app:banner_radius="@dimen/sw_8dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.youth.banner.indicator.RectangleIndicator
+      android:id="@id/bvp_voice_room_indicator"
+      android:layout_width="@dimen/sw_351dp"
+      android:layout_height="@dimen/sw_4dp"
+      android:layout_marginBottom="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/bvp_voice_room_recommend"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

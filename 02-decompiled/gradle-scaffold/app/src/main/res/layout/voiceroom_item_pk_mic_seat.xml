@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layoutDirection="3">
+  <com.voiceroom.widgets.VoiceRoomBaseMicAvatar
+      android:id="@id/vr_voice_room_item_mic_avatar"
+      android:layout_width="@dimen/sw_60dp"
+      android:layout_height="@dimen/sw_60dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.voiceroom.widgets.emojigame.SendEmojiGameView
+      android:id="@id/iv_user_emoji"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintEnd_toEndOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintStart_toStartOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintTop_toTopOf="@id/vr_voice_room_item_mic_avatar" />
+  <TextView
+      android:id="@id/tv_host_tag"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_7dp"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/voiceroom_bg_round_confirm_select_mic"
+      android:paddingLeft="@dimen/sw_6dp"
+      android:paddingTop="@dimen/sw_2dp"
+      android:paddingRight="@dimen/sw_6dp"
+      android:paddingBottom="@dimen/sw_2dp"
+      android:text="@string/voiceroom_text_host"
+      android:paddingHorizontal="@dimen/sw_6dp"
+      android:paddingVertical="@dimen/sw_2dp"
+      app:layout_constraintEnd_toEndOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintStart_toStartOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintTop_toBottomOf="@id/vr_voice_room_item_mic_avatar" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/tv_voice_room_item_mic_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_9dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:layout_gravity="center_vertical"
+      android:layout_marginTop="@dimen/sw_3dp"
+      android:maxWidth="@dimen/sw_70dp"
+      app:layout_constraintEnd_toEndOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintStart_toStartOf="@id/vr_voice_room_item_mic_avatar"
+      app:layout_constraintTop_toBottomOf="@id/tv_host_tag" />
+  <TextView
+      android:id="@id/tv_mic_position"
+      android:layout_width="wrap_content"
+      android:layout_height="16dp"
+      android:textSize="9dp"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/voiceroom_bg_item_mic_position"
+      android:minWidth="16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_item_mic_nickname" />
+  <LinearLayout
+      android:id="@id/ll_voice_room_item_mic_charm"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:background="@drawable/voiceroom_bg_mic_charm_num"
+      android:paddingLeft="6dp"
+      android:paddingTop="2dp"
+      android:paddingRight="6dp"
+      android:paddingBottom="2dp"
+      android:paddingHorizontal="6dp"
+      android:paddingVertical="2dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_mic_position">
+    <ImageView
+        android:id="@id/iv_voice_room_item_mic_charm"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_vertical"
+        android:src="@mipmap/icon_mic_charm_count" />
+    <TextView
+        android:id="@id/tv_voice_room_item_mic_weight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_gravity="center_vertical"
+        android:layout_marginStart="4dp" />
+  </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

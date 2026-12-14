@@ -1,0 +1,55 @@
+# Binary Security Audit — com.bufallobill.pikatburungributmerdu
+PACKAGE: com.bufallobill.pikatburungributmerdu
+SIGNING_SCHEMES: v1 (JAR), v2 (APK Signature Scheme), v3 (Key Rotation), v4
+SIGNING_STATUS: RELEASE_VERIFIED_V2_V3
+CERT[META-INF/BNDLTOOL.RSA]: CN=Android | O=Google Inc. | SHA256=951355eb31772c9075bf5f936fcb437a3474ed47dba0bf2e4e72419faf3b6150
+CERT[META-INF/BNDLTOOL.RSA]: CN=Android | O=Google Inc. | SHA256=0dda405ffa30201c1d4ab35bcbecc897d03e688b16b36cf7fa1fa63c0d14f7f1
+
+# Native ELF Shared Libraries Audited (37 unique / 37 total ABI entries)
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.core.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_HTTP_URL[libMicrosoft.CognitiveServices.Speech.core.so]: http://https
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.audio.sys.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.codec.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.kws.ort.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.kws.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.lu.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.extension.silk_codec.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libMicrosoft.CognitiveServices.Speech.java.bindings.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libapmlitea.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libapmliteb.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libartemis.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbdaudioeffect.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbmf_hydra.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbmf_mods.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytenn.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_fdk-aac_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=false
+ELF_NO_CANARY: lib/arm64-v8a/libbytertc_fdk-aac_extension.so (No __stack_chk_fail stack protector symbol detected)
+ELF_LIB: lib/arm64-v8a/libbytertc_ffmpeg_audio_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_HTTP_URL[libbytertc_ffmpeg_audio_extension.so]: http://www.winimage.com/zLibDll
+ELF_LIB: lib/arm64-v8a/libbytertc_license_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_nico_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_videodenoise_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_videosharpen_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_videosr_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libbytertc_vp8codec_extension.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libc++_shared.so [ELF64] NX=true RELRO=full PIE=true CANARY=false
+ELF_NO_CANARY: lib/arm64-v8a/libc++_shared.so (No __stack_chk_fail stack protector symbol detected)
+ELF_LIB: lib/arm64-v8a/libeffect.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libfusionstorage.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libglide-webp.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libh265enc.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libhigh_available_android.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libmain.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libmarsxlog.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libne_audio.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libqcloud_asr_realtime.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libquicclient-jni.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libsud.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libtraceroute.so [ELF64] NX=true RELRO=full PIE=true CANARY=true
+ELF_LIB: lib/arm64-v8a/libvolcenginertc.so [ELF64] NX=true RELRO=partial PIE=true CANARY=true
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.google.com/support/talk/bin/request.py
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.webrtc.org/experiments/rtp-hdrext/abs-send-time
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.webrtc.org/experiments/rtp-hdrext/decoding-timestamp
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.ietf.org/id/draft-holmer-rmcat-transport-wide-cc-extensions-01
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.webrtc.org/experiments/rtp-hdrext/playout-delay
+ELF_HTTP_URL[libvolcenginertc.so]: http://www.webrtc.org/experiments/rtp-hdrext/video-content-type

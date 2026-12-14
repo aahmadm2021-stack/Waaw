@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/root_view"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:background="@drawable/bg_chat_message_gift_item"
+    android:paddingTop="@dimen/sw_12dp"
+    android:paddingBottom="@dimen/sw_12dp"
+    android:minHeight="@dimen/sw_96dp"
+    android:paddingStart="@dimen/sw_12dp"
+    android:paddingEnd="@dimen/sw_6dp"
+    android:paddingVertical="@dimen/sw_12dp">
+  <ImageView
+      android:id="@id/iv_gift"
+      android:layout_width="@dimen/sw_72dp"
+      android:layout_height="@dimen/sw_72dp"
+      android:scaleType="fitCenter"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_gift_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textColor="@color/white"
+      android:layout_marginTop="@dimen/sw_16dp"
+      android:maxWidth="@dimen/sw_70dp"
+      android:layout_marginStart="@dimen/sw_7dp"
+      app:layout_constraintStart_toEndOf="@id/iv_gift"
+      app:layout_constraintTop_toTopOf="@id/iv_gift" />
+  <TextView
+      android:id="@id/tv_gift_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textColor="@color/color_ffeecc"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:text="x 999"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintStart_toStartOf="@id/tv_gift_name"
+      app:layout_constraintTop_toBottomOf="@id/tv_gift_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

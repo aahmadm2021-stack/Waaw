@@ -1,0 +1,397 @@
+# 00 — MANDATORY AI BUILD & SOURCE MAP (READ THIS FIRST!)
+
+> **STOP — READ THIS ENTIRE FILE BEFORE WRITING ANY CODE.**
+> You are working on an **existing JADX-decompiled Android application**: `com.bufallobill.pikatburungributmerdu`.
+> Files are **UI-FIRST ordered** so screens, layouts, colors, and Activities appear right at the top.
+> **STRICT ANTI-MIXING RULE**: Never swap tabs, child Fragments, Dialogs, Room types (Audio/Voice Mic-Grid vs Video Live Camera), or Role screens (`Master` vs `Slave`, `MineCenter`/Self vs `UserInfo`/Visitor). Follow Sections 2 & 3 below 1-to-1!
+
+## 1. Exact App Identity & Entry Points
+- **Package / ApplicationId**: `com.bufallobill.pikatburungributmerdu`
+- **App Label**: `waaw`
+- **Version**: `1.4.5.1` (`minSdk=24`, `targetSdk=36`)
+- **Application Class**: `com.pairip.application.Application`
+- **Launcher Activity**: `com.wanxing.module_login.ui.activity.LaunchActivity`
+- **Declared Activities (107)**:
+  - `com.wanxing.module_login.ui.activity.LaunchActivity`
+  - `com.android.billingclient.api.ProxyBillingActivity`
+  - `com.android.billingclient.api.ProxyBillingActivityV2`
+  - `com.blankj.utilcode.util.UtilsTransActivity`
+  - `com.example.common.view.PreviewBannerImageActivity`
+  - `com.example.common.view.PreviewImageActivity`
+  - `com.example.common.view.web.H5WebActivity`
+  - `com.example.common.view.web.WebActivity`
+  - `com.just.agentweb.AgentActionFragment`
+  - `com.luck.picture.lib.basic.PictureSelectorSupporterActivity`
+  - `com.luck.picture.lib.basic.PictureSelectorTransparentActivity`
+  - `com.pairip.licensecheck.LicenseActivity`
+  - `com.sahooz.library.countrypicker.PickActivity`
+  - `com.showroom.ui.activity.ShowRoomListActivity`
+  - `com.showroom.ui.activity.ShowRoomPreviewActivity`
+  - `com.showroom.ui.activity.ShowRoomSettlementActivity`
+  - `com.showroom.ui.activity.setting.ShowRoomAdminSetActivity`
+  - `com.showroom.ui.activity.setting.ShowRoomBlackListActivity`
+  - `com.showroom.ui.activity.setting.ShowRoomSettingActivity`
+  - `com.voiceroom.ui.activity.AgencyDiamondEarningsActivity`
+  - `com.voiceroom.ui.activity.AgencyEditActivity`
+  - `com.voiceroom.ui.activity.AgencyReviewActivity`
+  - `com.voiceroom.ui.activity.AgencyRoomListActivity`
+  - `com.voiceroom.ui.activity.AgencySettlementDetailsActivity`
+  - `com.voiceroom.ui.activity.AgencySettlementRecordActivity`
+
+## 2. Exact Screen Hierarchy Tree (Parent Activity -> Tabs / Fragments -> Dialogs)
+- **`MainActivity`** *(Root Tab Shell)*
+  - Owned Dialogs / BottomSheets: `AppUpdateDialog`
+- **`UserBackpackActivity`**
+  - Hosted Tabs / Child Fragments: `UserBackpackAvatarFrameFragment`, `UserBackpackRidesFragment`, `UserBackpackEntryBannerFragment`, `UserBackpackBubbleFragment`, `UserBackpackMicWaveFragment`, `UserBackpackProfileCardFragment`
+- **`AgencyMasterAndMemberDetailsActivity`**
+  - Hosted Tabs / Child Fragments: `AgencyMasterDataFragment`, `AgencyMasterSalaryFragment`, `AgencyMasterWalletFragment`, `AgencyMemberSalaryFragment`, `AgencyMemberWalletFragment`
+- **`TransactionDetailsActivity`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomTransactionDetailsCoinsFragment`, `VoiceRoomTransactionDetailsDiamondsFragment`, `VoiceRoomChairpersonDiamondFragment`
+- **`AgencyReviewActivity`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomAgencyAddFragment`, `VoiceRoomAgencyLeaveFragment`
+- **`AgencyWithdrawActivity`**
+  - Hosted Tabs / Child Fragments: `AgencyWithdrawPersonalFragment`, `AgencyWithdrawAgentFragment`
+- **`CPDetailActivity`**
+  - Hosted Tabs / Child Fragments: `CPDetailHadCPFragment`, `CPDetailNoCPFragment`
+- **`RankingActivity`**
+  - Hosted Tabs / Child Fragments: `RichListFragment`, `CharmListFragment`
+- **`SearchVoiceRoomActivity`**
+  - Hosted Tabs / Child Fragments: `SearchVoiceRoomListFragment`, `SearchVoiceUserFragment`
+- **`ShowRoomAdminSetActivity`**
+  - Hosted Tabs / Child Fragments: `ShowRoomAdminSetByMemberFragment`, `ShowRoomAdminSetByAdminFragment`
+- **`VoiceRoomAdminSetActivity`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomAdminSetByMemberFragment`, `VoiceRoomAdminSetByAdminFragment`
+- **`VoiceRoomInviteDetailsActivity`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomInviteUserDetailsFragment`, `VoiceRoomInviteRewardDetailsFragment`
+- **`VoiceRoomWalletActivity`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomDiamondsFragment`, `VoiceRoomGoldSellerDiamondsFragment`
+- **`MallActivity`**
+  - Hosted Tabs / Child Fragments: `MallGoodsFragment`
+- **`ShowRoomListActivity`**
+  - Hosted Tabs / Child Fragments: `ShowRoomFragment`
+- **`AccountSecurityActivity`**
+  - Owned Dialogs / BottomSheets: `EditPhoneDialog`, `LogOutDialog`
+- **`AgencyInviteMemberActivity`**
+  - Owned Dialogs / BottomSheets: `AgencySendInviteDialog`
+- **`AgencyWithdrawMethodActivity`**
+  - Owned Dialogs / BottomSheets: `AgencyCommonEditDialog`
+- **`BaseActivity`**
+  - Owned Dialogs / BottomSheets: `BaseLoadingDialog`
+- **`BaseBindingActivity`**
+  - Owned Dialogs / BottomSheets: `BaseLoadingDialog`
+- **`BaseUIActivity`**
+  - Owned Dialogs / BottomSheets: `BaseLoadingDialog`
+- **`ChatReportActivity`**
+  - Owned Dialogs / BottomSheets: `AppLoadingDialog`
+- **`HeadWearWallActivity`**
+  - Owned Dialogs / BottomSheets: `PreviewHeadWearDialog`
+- **`ShowRoomPreviewActivity`**
+  - Owned Dialogs / BottomSheets: `SRSetRoomNameDialog`, `BeautySettingDialog`
+- **`ShowRoomSettingActivity`**
+  - Owned Dialogs / BottomSheets: `SRSetRoomNameDialog`, `SRSetRoomNoticeDialog`
+- **`UserInfoActivity`**
+  - Owned Dialogs / BottomSheets: `UserInfoMoreDialog`
+- **`VoiceRoomActivity`**
+  - Owned Dialogs / BottomSheets: `ExitVoiceRoomDialog`, `VoiceRoomTipDialog`
+- **`VoiceRoomDebutActivity`**
+  - Owned Dialogs / BottomSheets: `VoiceRoomTipDialog`, `VoiceRoomSetTitleDialog`, `RoomLabelChoosePopupWindow`
+- **`VoiceRoomInviteActivity`**
+  - Owned Dialogs / BottomSheets: `VoiceRoomInviteRulesDialog`
+- **`VoiceRoomRoomSetActivity`**
+  - Owned Dialogs / BottomSheets: `VoiceRoomTipDialog`, `VoiceRoomSetTitleDialog`, `VoiceRoomSetNoticeDialog`, `RoomLabelChoosePopupWindow`
+- **`SRVideoContainerFragment`**
+  - Hosted Tabs / Child Fragments: `SRVideoFragment`, `SRFourVideoFragment`, `SRSixVideoFragment`, `SRTenVideoFragment`
+- **`MainVoiceRecommendFragment`**
+  - Hosted Tabs / Child Fragments: `MainVoiceRoomTopBannerFragment`, `MainVoiceRoomRankingEnterFragment`, `MainVoiceRoomFilterFragment`
+- **`MainVoiceFragment`**
+  - Hosted Tabs / Child Fragments: `MainVoiceRecommendFragment`, `MainVoiceFollowFragment`
+- **`SendLuckyBagSelectCoinGiftParentFragment`**
+  - Hosted Tabs / Child Fragments: `SendLuckyBagCoinFragment`, `SendLuckyBagGiftFragment`
+- **`ShareContactDialogFragment`**
+  - Hosted Tabs / Child Fragments: `ShareRecentContactFragment`, `ShareFriendFragment`
+- **`VoiceRoomExpandFloatingButtonFragment`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomActDialogFragment`, `LuckyBagListDialogFragment`
+  - Owned Dialogs / BottomSheets: `VoiceRoomActDialogFragment`, `LuckyBagListDialogFragment`
+- **`VoiceRoomFloatingButtonFragment`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomActDialogFragment`, `LuckyBagListDialogFragment`
+  - Owned Dialogs / BottomSheets: `VoiceRoomActDialogFragment`, `LuckyBagListDialogFragment`
+- **`WithdrawSalaryMyselfFragment`**
+  - Hosted Tabs / Child Fragments: `WithdrawSalaryMyselfBankFragment`, `WithdrawSalaryMyselfAccountFragment`
+- **`SRChatContainerFragment`**
+  - Hosted Tabs / Child Fragments: `SRChatFragment`
+- **`SRRecommendFragment`**
+  - Hosted Tabs / Child Fragments: `SRTopBannerFragment`
+- **`VoiceRoomBottomBarFragment`**
+  - Hosted Tabs / Child Fragments: `ApplyUpMicWaitingFragment`
+  - Owned Dialogs / BottomSheets: `VoiceRoomChatInputDialog`, `VoiceRoomFuncV2Dialog`, `VoiceRoomGiftDialog`, `VoiceRoomEmoticonsDialog`, `AudienceApplyUpMicDialog`
+- **`VoiceRoomShrinkChatMsgFragment`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomExpandChatMsgFragment`
+- **`VoiceRoomTopBarOrdinaryFragment`**
+  - Hosted Tabs / Child Fragments: `VoiceRoomRankingDialogFragment`
+  - Owned Dialogs / BottomSheets: `VoiceRoomRankingDialogFragment`
+- **`BaiShunGameFragment`**
+  - Owned Dialogs / BottomSheets: `BalootDownFailDialog`
+- **`BalootGameFragment`**
+  - Owned Dialogs / BottomSheets: `BalootDownFailDialog`
+
+### Room Types (Audio vs Video), VIP, Bombs & SVGA Placement Lock
+- **Audio/Voice Rooms vs Video Rooms**: Audio (`259` classes: mic seats/audio-only) MUST NOT be merged with Video Live (`11` classes: camera Master/Slave/PK/PaidLive).
+  - Audio Room Screens: `VoiceRoomPasswordCallback`, `IModuleMainVoiceRoomProvider`, `IModuleVoiceRoomByRankProvider`, `EnterVoiceRoomUtils`, `VoiceRoomInGameTipsDialog`, `VoiceRoomTipsDialog`
+  - Video Room Screens: `RtcService`, `ShowRoomPreviewActivity`, `SRLiveRoomNoStateAdapter`, `SRLiveRoomStateAdapter`, `SRMyRecentLiveRoomFragment`, `SRVideoContainerFragment`
+- **VIP System (`19` classes, `60` assets)**: Separate VIP Buyer/Sender, VIP Holder (badge/mount/frame/stealth), and Non-VIP upsell.
+- **Frames & Entrances Store (`41` classes, `83` assets)**: Preview in Mall -> Buy/Gift to Friend (`buyProp`/`giveProp`) -> Equip in Bag/Wardrobe (`wear`/`takeOff`) -> Render Frame around Avatar & Play Entrance Mount `.svga` on Room Join.
+- **Bombs / LuckyBox / RedPacket (`25` classes)**: Launch trigger -> Room Countdown Broadcast -> Claim/Grab payout -> SVGA explosion overlay.
+- **Gifts & `.svga` Playback (`104` gift classes, `70` `.svga`/anim refs)**: Gift Tray/Backpack -> sends gift -> Room `SVGAImageView` overlay plays gift/entrance/bomb animation. Full map in `02-decompiled/LIVE_VIP_GIFTS_BOMBS_ROOMS_MAP.md` & `02_ARCHITECTURE_API_AND_NAVIGATION.md`.
+- **Audio/Voice Room Complete Blueprint (`307` screens/dialogs, `247` XML layouts, `583` icons/drawables, `60` settings)**: Follow `02-decompiled/AUDIO_VOICE_ROOM_BLUEPRINT.md` and the Audio/Voice Room section in `03_RESOURCES_VALUES_AND_LAYOUTS.md` for exact mic-grid `spanCount`, boss seat vs guest seats, top/bottom bars, settings controls, and slot-by-slot icons.
+- **Backend & H5 Reconstruction (`353` endpoints, `234` DTOs, `106` switch dispatchers, `56` JSBridge methods)**: Do NOT guess API paths or JSON fields; inspect `02-decompiled/BACKEND_AND_H5_BLUEPRINT.md`, `05-real-backend-starter/`, & `API_AND_STORAGE_MAP.md` for every `UriProvider`/Retrofit endpoint, DTO/`JSONObject` schema, WebSocket `Attachment`/`switch` opcode, and `WebView` `@JavascriptInterface` contract.
+
+## 3. Exact Screen -> Layout -> Labels Wireframe Map (Build These Screens Without Swapping!)
+- `LaunchActivity` -> Layout: `res/layout/module_login_activity_launch.xml` · Labels: ["Skip", "3"]
+- `LoginActivity` -> Layout: `res/layout/module_login_activity_login.xml` · Labels: ["Quick Login", "Google", "Password"]
+- `MainActivity` -> Layout: `res/layout/module_login_activity_main.xml`
+- `PasswordLoginActivity` -> Layout: `res/layout/module_login_activity_password_login.xml` · Labels: ["Account ID", "Enter password", "Sure"]
+- `H5WebActivity` -> Layout: `res/layout/activity_h5_web.xml`
+- `WebActivity` -> Layout: `res/layout/activity_web.xml`
+- `LicenseActivity` -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `ShowRoomListActivity` -> Layout: `res/layout/activity_showroom_list.xml`
+- `ShowRoomPreviewActivity` -> Layout: `res/layout/activity_showroom_preview.xml` · Labels: ["Create room", "Replace", "Room Name", "Please enter room name", "0/30", "Switch"]
+- `ShowRoomSettlementActivity` -> Layout: `res/layout/activity_showroom_settlement.xml` · Labels: ["End Live", "Restart Live", "Room List"]
+- `ShowRoomAdminSetActivity` -> Layout: `res/layout/activity_sr_admin_set.xml`
+- `ShowRoomBlackListActivity` -> Layout: `res/layout/activity_sr_black_list.xml` · Labels: ["Block List"]
+- `ShowRoomSettingActivity` -> Layout: `res/layout/activity_showroom_setting.xml` · Labels: ["Room Setting", "Replace", "*", "Room Name", "Please enter room name", "Notice Content"]
+- `AgencyDiamondEarningsActivity` -> Layout: `res/layout/voiceroom_activity_diamond_earnings.xml`
+- `AgencyEditActivity` -> Layout: `res/layout/voiceroom_activity_agency_edit.xml` · Labels: ["Agency Name", "Name", "0/30", "Agency Introduction", "Say something.", "0/200"]
+- `AgencyReviewActivity` -> Layout: `res/layout/voiceroom_activity_agency_review.xml`
+- `AgencyRoomListActivity` -> Layout: `res/layout/voiceroom_activity_agency_room_list.xml`
+- `AgencySettlementDetailsActivity` -> Layout: `res/layout/voiceroom_activity_agency_settlement_details.xml`
+- `AgencySettlementRecordActivity` -> Layout: `res/layout/voiceroom_activity_agency_settlement_record.xml`
+- `AgencySignCeremonyActivity` -> Layout: `res/layout/voiceroom_activity_agency_sign_ceremony.xml` · Labels: ["Host Signing Ceremony", "Signing Time", "Host Signing", "Agency Signing"]
+- `ApplyAgencyActivity` -> Layout: `res/layout/voiceroom_activity_apply_agency.xml` · Labels: ["Create", "Search by Agency ID", "Search", "Recommend"]
+- `JoinAgencyActivity` -> Layout: `res/layout/voiceroom_activity_join_agency.xml` · Labels: ["250", "Sign a contract", "Reject"]
+- `RewardDetailListActivity` -> Layout: `res/layout/voiceroom_activity_reward_detail_list.xml`
+- `RoomModeSetActivity` -> Layout: `res/layout/voiceroom_item_room_mic_mode.xml`
+- `RoomSelectLabelActivity` -> Layout: `res/layout/voiceroom_activity_room_select_label.xml`
+- `SearchVoiceRoomActivity` -> Layout: `res/layout/voiceroom_activity_search_room.xml` · Labels: ["Search", "Search by ID", "Voice Room", "Video Live", "User"]
+- `TransactionDetailsActivity` -> Layout: `res/layout/voiceroom_activity_transaction_details.xml`
+- `VoiceRoomActivity` -> Layout: `res/layout/voiceroom_activity_voice_room.xml`
+- `VoiceRoomAdminSetActivity` -> Layout: `res/layout/voiceroom_activity_admin_set.xml`
+- `VoiceRoomBackgroundActivity` -> Layout: `res/layout/voiceroom_dialog_background_preview.xml`
+- `VoiceRoomBlackListActivity` -> Layout: `res/layout/voiceroom_activity_black_list.xml` · Labels: ["Block List"]
+- `VoiceRoomDebutActivity` -> Layout: `res/layout/voiceroom_activity_debut.xml` · Labels: ["Create Room", "Replace", "*", "Room Name", "Please enter room name", "Room type"]
+- `VoiceRoomInviteActivity` -> Layout: `res/layout/voiceroom_activity_invite.xml` · Labels: ["Invite Rewards", "Rules", "Total Invitees", "Total Coin Reward", "Invitation Code", "Confirm"]
+- `VoiceRoomInviteDetailsActivity` -> Layout: `res/layout/voiceroom_acvity_invite_details.xml` · Labels: ["Reward Details"]
+- `VoiceRoomMyLevelActivity` -> Layout: `res/layout/voiceroom_activity_my_level.xml` · Labels: ["Wealth", "Charm", "Level Description", "Level", "Icon"]
+- `VoiceRoomRoomSetActivity` -> Layout: `res/layout/voiceroom_activity_room_set.xml` · Labels: ["Room Setting", "Replace", "*", "Room Name", "Please enter room name", "Notice Content"]
+- `VoiceRoomVipActivity` -> Layout: `res/layout/voiceroom_activity_vip.xml` · Labels: ["VIP"]
+- `VoiceRoomWalletActivity` -> Layout: `res/layout/voiceroom_activity_wallet.xml`
+- `AgencyCreateActivity` -> Layout: `res/layout/voiceroom_activity_agency_create.xml` · Labels: ["Agency lcon", "Agency Name", "Name", "0/30", "Agency Introduction", "Say something."]
+- `AgencyCreateApplyingActivity` -> Layout: `res/layout/voiceroom_activity_agency_create_applying.xml` · Labels: ["Waiting for processing", "Your agency application has been submitted!\nW'e will process in three working days.\nplease wait for the approval."]
+- `AgencyInfoActivity` -> Layout: `res/layout/voiceroom_activity_agency_info.xml`
+- `AgencyInviteMemberActivity` -> Layout: `res/layout/voiceroom_activity_agency_invite_member.xml` · Labels: ["Search by ID", "Search"]
+- `AgencyMasterAndMemberDetailsActivity` -> Layout: `res/layout/voiceroom_activity_agency_member_details.xml`
+- `AgencyMemberWithdrawRecordActivity` -> Layout: `res/layout/voiceroom_base_empty_view.xml`
+- `AgencyMembersActivity` -> Layout: `res/layout/voiceroom_empty_no_agency_members.xml` · Labels: ["No agency joined"]
+- `ShowRoomFragment` [Inside: `ShowRoomListActivity`] -> Layout: `res/layout/fragment_showroom.xml`
+- `SRChatFragment` [Inside: `SRChatContainerFragment`] -> Layout: `res/layout/fragment_sr_chat.xml` · Labels: ["You have a new message"]
+- `SRTopBannerFragment` [Inside: `SRRecommendFragment`] -> Layout: `res/layout/fragment_sr_home_top_banner.xml`
+- `ShowRoomAdminSetByAdminFragment` [Inside: `ShowRoomAdminSetActivity`] -> Layout: `res/layout/view_sr_headview_admin_set_by_admin.xml` · Labels: ["Admin (%s)"]
+- `ShowRoomAdminSetByMemberFragment` [Inside: `ShowRoomAdminSetActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `SRFourVideoFragment` [Inside: `SRVideoContainerFragment`] -> Layout: `res/layout/fragment_sr_four_video.xml`
+- `SRSixVideoFragment` [Inside: `SRVideoContainerFragment`] -> Layout: `res/layout/fragment_sr_six_video.xml`
+- `SRTenVideoFragment` [Inside: `SRVideoContainerFragment`] -> Layout: `res/layout/fragment_sr_ten_video.xml`
+- `SRVideoFragment` [Inside: `SRVideoContainerFragment`] -> Layout: `res/layout/fragment_sr_video.xml`
+- `ApplyUpMicWaitingFragment` [Inside: `VoiceRoomBottomBarFragment`] -> Layout: `res/layout/voiceroom_empty_with_pic.xml`
+- `VoiceRoomActDialogFragment` [Inside: `VoiceRoomExpandFloatingButtonFragment`, `VoiceRoomFloatingButtonFragment`] -> Layout: `res/layout/voiceroom_dialog_room_act.xml` · Labels: ["LV1", "0/10000 0%", "Give a gift to set the room rocketing and win prizes for the top 10 contributors"]
+- `VoiceRoomRankingDialogFragment` [Inside: `VoiceRoomTopBarOrdinaryFragment`] -> Layout: `res/layout/voiceroom_empty_no_list.xml` · Labels: ["No Data"]
+- `LuckyBagListDialogFragment` [Inside: `VoiceRoomExpandFloatingButtonFragment`, `VoiceRoomFloatingButtonFragment`] -> Layout: `res/layout/voiceroom_item_lucky_bag_list.xml`
+- `SendLuckyBagCoinFragment` [Inside: `SendLuckyBagSelectCoinGiftParentFragment`] -> Layout: `res/layout/voiceroom_fragment_send_lucky_bag_coin.xml` · Labels: ["Total coins", "Number of bags", "Start Countdown", "Who can open the lucky bag?", "On mic can open", "In room can open"]
+- `SendLuckyBagGiftFragment` [Inside: `SendLuckyBagSelectCoinGiftParentFragment`] -> Layout: `res/layout/voiceroom_fragment_send_lucky_bag_gift.xml` · Labels: ["Number of gifts", "1", "Total coins:", "0", "Number of bags", "Start Countdown"]
+- `VoiceRoomAdminSetByAdminFragment` [Inside: `VoiceRoomAdminSetActivity`] -> Layout: `res/layout/voiceroom_fragment_admin_set_by_admin.xml`
+- `VoiceRoomAdminSetByMemberFragment` [Inside: `VoiceRoomAdminSetActivity`] -> Layout: `res/layout/voiceroom_fragment_admin_set_by_member.xml`
+- `VoiceRoomAgencyAddFragment` [Inside: `AgencyReviewActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `VoiceRoomAgencyLeaveFragment` [Inside: `AgencyReviewActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `VoiceRoomChairpersonDiamondFragment` [Inside: `TransactionDetailsActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `VoiceRoomDiamondsFragment` [Inside: `VoiceRoomWalletActivity`] -> Layout: `res/layout/voiceroom_fragment_diamonds.xml`
+- `VoiceRoomGoldSellerDiamondsFragment` [Inside: `VoiceRoomWalletActivity`] -> Layout: `res/layout/voiceroom_fragment_gold_seller_diamonds.xml` · Labels: ["Confirm exchange", "Quantity of Exchange", "Amount of coins"]
+- `VoiceRoomInviteRewardDetailsFragment` [Inside: `VoiceRoomInviteDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_invite_reward_details.xml` · Labels: ["Reward this week：", "Total Rewards：", "Rewards this month：", "Rewards Ratio：", "Invited users", "User"]
+- `VoiceRoomInviteUserDetailsFragment` [Inside: `VoiceRoomInviteDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_invite_user_details.xml` · Labels: ["Invitations this week：", "Total Invitees：", "Invitations this month：", "Invited users", "User", "Time"]
+- `VoiceRoomTransactionDetailsCoinsFragment` [Inside: `TransactionDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_transaction_details_coins.xml` · Labels: ["2023-10-25", "All", "Expenses", "Income:", "expenses：0 coins", "income： 0 coins"]
+- `VoiceRoomTransactionDetailsDiamondsFragment` [Inside: `TransactionDetailsActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `AgencyMasterDataFragment` [Inside: `AgencyMasterAndMemberDetailsActivity`] -> Layout: `res/layout/voiceroom_base_empty_view.xml`
+- `AgencyMasterSalaryFragment` [Inside: `AgencyMasterAndMemberDetailsActivity`] -> Layout: `res/layout/voiceroom_base_empty_view.xml`
+- `AgencyMasterWalletFragment` [Inside: `AgencyMasterAndMemberDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_agency_master_wallet.xml` · Labels: ["Diamond Balance", "0$", "Withdrawal", "Coins", "Transfer"]
+- `AgencyMemberSalaryFragment` [Inside: `AgencyMasterAndMemberDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_agency_member_salary.xml` · Labels: ["0", "Monthly Diamond Target", "Monthly Balance", "0", "Salary Withdrawal", "0"]
+- `AgencyMemberWalletFragment` [Inside: `AgencyMasterAndMemberDetailsActivity`] -> Layout: `res/layout/voiceroom_fragment_agency_member_wallet.xml` · Labels: ["Diamond Balance", "0$", "Withdrawal", "Coins", "Transfer"]
+- `AgencyWithdrawAgentFragment` [Inside: `AgencyWithdrawActivity`] -> Layout: `res/layout/voiceroom_base_empty_view.xml`
+- `AgencyWithdrawPersonalFragment` [Inside: `AgencyWithdrawActivity`] -> Layout: `res/layout/voiceroom_base_empty_view.xml`
+- `VoiceRoomExpandChatMsgFragment` [Inside: `VoiceRoomShrinkChatMsgFragment`] -> Layout: `res/layout/voiceroom_fragment_expand_chat_msg.xml` · Labels: ["You have a new message"]
+- `CPDetailHadCPFragment` [Inside: `CPDetailActivity`] -> Layout: `res/layout/voiceroom_fragment_cp_detail_had_cp.xml` · Labels: ["Level", "Lv1", "Reward", "CP Levels Explanation", "Dissolve cp Relationship"]
+- `CPDetailNoCPFragment` [Inside: `CPDetailActivity`] -> Layout: `res/layout/voiceroom_fragment_cp_detail_no_cp.xml` · Labels: ["CP Token", "Invite", "Search", "Please enter user id", "Setup Couple Room"]
+- `MainVoiceFollowFragment` [Inside: `MainVoiceFragment`] -> Layout: `res/layout/voiceroom_fragment_main_voice_follow.xml`
+- `MainVoiceRecommendFragment` [Inside: `MainVoiceFragment`] -> Layout: `res/layout/voiceroom_main_recommend_list_v2.xml`
+- `SearchVoiceRoomListFragment` [Inside: `SearchVoiceRoomActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `SearchVoiceUserFragment` [Inside: `SearchVoiceRoomActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `BeautySettingDialog` [Inside: `ShowRoomPreviewActivity`, `SRBottomFragment`] -> Layout: `res/layout/dialog_beauty_setting.xml` · Labels: ["Effect", "0", "Downloading"]
+- `AppLoadingDialog` [Inside: `ChatReportActivity`] -> Layout: `XML/ViewBinding (inherited via Base class / dynamic)`
+- `StringPickerDialog` [Inside: `WithdrawSalaryMyselfBankFragment`] -> Layout: `res/layout/dialog_string_picker.xml` · Labels: ["Cancel", "Confirm"]
+- `SRFuncDialog` [Inside: `SRBottomFragment`] -> Layout: `res/layout/dialog_sr_func.xml`
+- `SRMembersDialog` [Inside: `SRTopFragment`] -> Layout: `res/layout/dialog_sr_members.xml` · Labels: ["Members"]
+- `SRRoomInfoDialog` [Inside: `SRTopFragment`] -> Layout: `res/layout/dialog_sr_room_info.xml` · Labels: ["Room Notice", "Quick Memu"]
+- `ShowRoomChatInputDialog` [Inside: `SRBottomFragment`] -> Layout: `res/layout/dialog_sr_chat_input.xml` · Labels: ["Enter Message", "Cancel"]
+- `ShowRoomEmoticonsDialog` [Inside: `SRBottomFragment`] -> Layout: `res/layout/showroom_dialog_emoticons.xml`
+- `SRSetRoomNameDialog` [Inside: `ShowRoomPreviewActivity`, `ShowRoomSettingActivity`] -> Layout: `res/layout/dialog_sr_set_room_name.xml` · Labels: ["Room Name", "Please Enter", " / 30", "0", "Save"]
+- `SRSetRoomNoticeDialog` [Inside: `ShowRoomSettingActivity`] -> Layout: `res/layout/dialog_sr_set_room_notice.xml` · Labels: ["Notice Content", "Please Enter", " / 200", "0", "Save"]
+- `AudienceApplyUpMicDialog` [Inside: `VoiceRoomBottomBarFragment`] -> Layout: `res/layout/voiceroom_empty_no_list.xml` · Labels: ["No Data"]
+- `BalootDownFailDialog` [Inside: `BalootGameFragment`, `BaiShunGameFragment`] -> Layout: `res/layout/dialog_baloot_down_fail.xml` · Labels: ["Hint", "The game failed to load. Do you want to reload it?", "Cancel", "Confirm"]
+- `ExitVoiceRoomDialog` [Inside: `VoiceRoomActivity`, `VoiceRoomTopBarFragment`] -> Layout: `res/layout/voiceroom_dialog_voice_room_exit.xml` · Labels: ["Report", "Keep", "Exit"]
+- `VoiceRoomChatInputDialog` [Inside: `VoiceRoomBottomBarFragment`] -> Layout: `res/layout/voiceroom_dialog_voice_room_chat_input.xml` · Labels: ["Enter Message", "Cancel"]
+- `VoiceRoomEditNoticeDialog` [Inside: `VoiceRoomTopBarFragment`] -> Layout: `res/layout/voiceroom_dialog_room_notice_edit.xml` · Labels: ["Edit Room Notice", "Notice Content", " / 200", "0", "Save"]
+- `VoiceRoomEmoticonsDialog` [Inside: `VoiceRoomBottomBarFragment`] -> Layout: `res/layout/voiceroom_dialog_emoticons.xml`
+- `VoiceRoomInviteRulesDialog` [Inside: `VoiceRoomInviteActivity`] -> Layout: `res/layout/voiceroom_dialog_invite_rules_dialog.xml` · Labels: ["Confirm", "Invitation Rules"]
+- `VoiceRoomNoticeDialog` [Inside: `VoiceRoomTopBarFragment`] -> Layout: `res/layout/voiceroom_dialog_room_notice.xml` · Labels: ["Room Notice", "Confirm"]
+- `VoiceRoomSetNoticeDialog` [Inside: `VoiceRoomRoomSetActivity`] -> Layout: `res/layout/voiceroom_dialog_room_notice_set.xml` · Labels: ["Notice Content", "Please Enter", " / 200", "0", "Save"]
+- `VoiceRoomSetTitleDialog` [Inside: `VoiceRoomDebutActivity`, `VoiceRoomRoomSetActivity`] -> Layout: `res/layout/voiceroom_dialog_room_name_set.xml` · Labels: ["Room Name", "Please Enter", " / 30", "0", "Save"]
+
+## 4. Files in This Flat Upload Pack (15 files, zero subfolders)
+- `00_READ_THIS_FIRST_AI_GUIDE.md`
+- `01_PROJECT_AND_MANIFEST.md`
+- `02_ARCHITECTURE_API_AND_NAVIGATION.md`
+- `03_RESOURCES_VALUES_AND_LAYOUTS.md`
+- `04_APP_SOURCE_PART_01.java.txt`
+- `04_APP_SOURCE_PART_02.java.txt`
+- `04_APP_SOURCE_PART_03.java.txt`
+- `04_APP_SOURCE_PART_04.java.txt`
+- `04_APP_SOURCE_PART_05.java.txt`
+- `04_APP_SOURCE_PART_06.java.txt`
+- `04_APP_SOURCE_PART_07.java.txt`
+- `04_APP_SOURCE_PART_08.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_01.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_02.java.txt`
+- `05_R8_PRIORITY_LOGIC_PART_03.java.txt`
+
+## 5. Ground-Truth Code & UI Inventory
+- **UI-First JADX App Classes (2221 total, top UI classes)**:
+  - `com/wanxing/module_login/ui/activity/LaunchActivity.java`
+  - `com/wanxing/module_login/ui/activity/LoginActivity.java`
+  - `com/wanxing/module_login/ui/activity/MainActivity.java`
+  - `com/wanxing/module_login/ui/activity/PasswordLoginActivity.java`
+  - `com/example/common/view/web/H5WebActivity.java`
+  - `com/example/common/view/web/WebActivity.java`
+  - `com/pairip/licensecheck/LicenseActivity.java`
+  - `com/showroom/ui/activity/ShowRoomListActivity.java`
+  - `com/showroom/ui/activity/ShowRoomPreviewActivity.java`
+  - `com/showroom/ui/activity/ShowRoomSettlementActivity.java`
+  - `com/showroom/ui/activity/setting/ShowRoomAdminSetActivity.java`
+  - `com/showroom/ui/activity/setting/ShowRoomBlackListActivity.java`
+  - `com/showroom/ui/activity/setting/ShowRoomSettingActivity.java`
+  - `com/voiceroom/ui/activity/AgencyDiamondEarningsActivity.java`
+  - `com/voiceroom/ui/activity/AgencyEditActivity.java`
+  - `com/voiceroom/ui/activity/AgencyReviewActivity.java`
+  - `com/voiceroom/ui/activity/AgencyRoomListActivity.java`
+  - `com/voiceroom/ui/activity/AgencySettlementDetailsActivity.java`
+  - `com/voiceroom/ui/activity/AgencySettlementRecordActivity.java`
+  - `com/voiceroom/ui/activity/AgencySignCeremonyActivity.java`
+  - `com/voiceroom/ui/activity/ApplyAgencyActivity.java`
+  - `com/voiceroom/ui/activity/JoinAgencyActivity.java`
+  - `com/voiceroom/ui/activity/RewardDetailListActivity.java`
+  - `com/voiceroom/ui/activity/RoomModeSetActivity.java`
+  - `com/voiceroom/ui/activity/RoomSelectLabelActivity.java`
+  - `com/voiceroom/ui/activity/SearchVoiceRoomActivity.java`
+  - `com/voiceroom/ui/activity/TransactionDetailsActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomAdminSetActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomBackgroundActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomBlackListActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomDebutActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomInviteActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomInviteDetailsActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomMyLevelActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomRoomSetActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomVipActivity.java`
+  - `com/voiceroom/ui/activity/VoiceRoomWalletActivity.java`
+  - `com/voiceroom/ui/activity/agency/AgencyCreateActivity.java`
+  - `com/voiceroom/ui/activity/agency/AgencyCreateApplyingActivity.java`
+- **High-Signal R8 Logic Classes (20 sampled)**:
+  - `acdywgoj/cmnpsoju.java`
+  - `acdywgoj/rayksgxt.java`
+  - `achfjbtu/cdhnwfbx.java`
+  - `achfjbtu/myweqsfj.java`
+  - `achfjbtu/rmdnweqx.java`
+  - `achfjbtu/vrdkhpbx.java`
+  - `achqslxu/ameqpsol.java`
+  - `achqslxu/cmnpsoju.java`
+  - `achqslxu/rayksgxt.java`
+  - `achqslxu/vmkneqpo.java`
+  - `acmdqlxu/rmdnweqx.java`
+  - `acmyhwqu/adhwqgfj.java`
+  - `acmyhwqu/ivramyku.java`
+  - `acmyhwqu/vmkneqpo.java`
+  - `acpsgofl/vmkneqpo.java`
+  - `acweqojl/ameqpsol.java`
+  - `acweqojl/cmnpsoju.java`
+  - `acyesfbt/vmkneqpo.java`
+  - `adkeqplt/ameqpsol.java`
+  - `adyhqbxt/ameqpsol.java`
+- **XML Layouts (30 prioritized)**:
+  - `res/layout/module_login_activity_launch.xml`
+  - `res/layout/module_login_activity_login.xml`
+  - `res/layout/module_login_activity_main.xml`
+  - `res/layout/activity_showroom_setting.xml`
+  - `res/layout/activity_voice_room_set_background.xml`
+  - `res/layout/chat_message_invite_game_voice_room.xml`
+  - `res/layout/chat_message_invite_voice_room.xml`
+  - `res/layout/chat_message_user_info_holder.xml`
+  - `res/layout/chat_send_gift_number.xml`
+  - `res/layout/fragment_sr_send_lucky_bag_anim.xml`
+  - `res/layout/item_mall_top_banner.xml`
+  - `res/layout/item_user_vip_tab.xml`
+  - `res/layout/item_vip_price.xml`
+  - `res/layout/item_voice_room_card_medals.xml`
+  - `res/layout/item_voice_room_medals.xml`
+  - `res/layout/module_main_dialog_user_info_gift_supporters.xml`
+  - `res/layout/module_main_dialog_user_info_more.xml`
+  - `res/layout/module_main_fragment_user_info_gift.xml`
+  - `res/layout/module_main_fragment_user_info_head_wear.xml`
+  - `res/layout/module_main_fragment_user_info_medals.xml`
+  - `res/layout/module_main_fragment_user_info_other.xml`
+  - `res/layout/module_main_fragment_user_info_titles.xml`
+  - `res/layout/module_main_fragment_user_info_top_banner.xml`
+  - `res/layout/module_main_fragment_user_info_top_message.xml`
+  - `res/layout/module_main_fragment_user_info_vehicles.xml`
+  - `res/layout/module_main_item_user_info_gift.xml`
+  - `res/layout/module_main_item_user_info_head_wear.xml`
+  - `res/layout/module_main_item_user_info_medals.xml`
+  - `res/layout/module_main_item_user_info_other.xml`
+  - `res/layout/module_main_item_user_info_title.xml`
+- **Detected API URLs**:
+  - `https://waawlive.tos-ap-southeast-1.volces.com/download/beauty/Android/Effect.zip`
+  - `https://play.google.com/store/apps/details?id=`
+  - `https://wa.me/`
+  - `https://lbs.netease.im/lbs/conf.jsp`
+  - `http://wannos.127.net/lbs`
+  - `https://nosup-hz1.127.net`
+  - `https://dev-fqs.sudden.ltd/`
+  - `https://dev-fqs.sud.ltd/`
+  - `https://dev-fqs-os.sudden.ltd/`
+  - `https://dev-fqs.sudcdn.ltd/`
+  - `https://dev-fqs.sudcdn.cloud/`
+  - `https://fat-fqs.sudden.ltd/`
+  - `https://fat-fqs.sud.ltd/`
+  - `https://fat-fqs-os.sudden.ltd/`
+  - `https://fat-fqs.sudcdn.ltd/`
+  - `https://fat-fqs.sudcdn.cloud/`
+  - `https://sim-fqs.sudden.ltd/`
+  - `https://sim-fqs.sud.ltd/`
+  - `https://sim-fqs-os.sudden.ltd/`
+  - `https://sim-fqs.sudcdn.ltd/`
+
+## 6. Ready-to-Use Arabic Prompt (Copy & Paste into Google AI Studio / AI IDE)
+```text
+اقرأ أولاً ملف 00_READ_THIS_FIRST_AI_GUIDE.md ثم 02_ARCHITECTURE_API_AND_NAVIGATION.md (شجرة الشاشات + جدول الأدوار + أنظمة الغرف/VIP/القنابل/متجر الإطارات والدخوليات/الهدايا) ثم افتح 03_RESOURCES_VALUES_AND_LAYOUTS.md و04_APP_SOURCE_PART_01.java.txt.
+أنت تعمل على التطبيق الفعلي (com.bufallobill.pikatburungributmerdu) انطلاقاً من شاشة البداية (com.wanxing.module_login.ui.activity.LaunchActivity).
+قواعد صارمة لمنع الخلط:
+1) التزم بشجرة الاحتواء (القسم 2): كل تبويب/Fragment وDialog يبقى داخل شاشته الأب المحددة فقط، ولا تنقل محتوى شاشة إلى مكان شاشة أخرى.
+2) افصل تماماً بين الغرف الصوتية (مقاعد مايك وصوت فقط: التزم بشاشاتها وإعداداتها وأيقوناتها من `AUDIO_VOICE_ROOM_BLUEPRINT.md` وقسم Audio/Voice Room في `03_RESOURCES_VALUES_AND_LAYOUTS.md`) وغرف الفيديو (كاميرا Master/Slave وبث مدفوع وPK)، ولا تدمج واجهاتهما.
+3) التزم بجدول الشاشات والأدوار: افصل بين شاشات المالك والزائر، المضيف Master مقابل المساعد Slave، وإدارة العائلة/النادي مقابل الأعضاء، مع الالتزام بمكان وتشغيل ملفات .svga للهدايا والـ VIP والقنابل وإطارات ودخوليات المتجر.
+4) قبل كتابة أي كود، اذكر لي اسم الحزمة، وشاشة البداية، وشجرة التبويبات الرئيسية و5 شاشات/ملفات layout حقيقية قرأتها.
+```

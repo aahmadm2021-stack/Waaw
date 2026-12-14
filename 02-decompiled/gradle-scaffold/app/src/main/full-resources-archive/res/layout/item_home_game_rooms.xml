@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="6dp"
+    android:layout_marginTop="12dp"
+    android:layout_marginRight="6dp"
+    android:layout_marginHorizontal="6dp">
+  <com.example.common.widget.imageView.AspectRatioImageView
+      android:id="@id/iv_game_rooms_cover"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_game_room_lock"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:src="@mipmap/icon_game_room_lock"
+      app:layout_constraintBottom_toBottomOf="@id/iv_game_rooms_cover"
+      app:layout_constraintEnd_toEndOf="@id/iv_game_rooms_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_game_rooms_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_game_rooms_cover" />
+  <ImageView
+      android:id="@id/iv_game_room_logo"
+      android:layout_width="22dp"
+      android:layout_height="22dp"
+      android:background="@drawable/bg_game_room_game_logo"
+      android:layout_marginBottom="6dp"
+      android:layout_marginStart="6dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_game_rooms_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_game_rooms_cover" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_online"
+      android:layout_width="wrap_content"
+      android:layout_height="22dp"
+      android:background="@drawable/bg_game_rooms_state"
+      android:paddingLeft="4dp"
+      android:paddingRight="4dp"
+      android:layout_marginBottom="6dp"
+      android:layout_marginEnd="6dp"
+      android:paddingHorizontal="4dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_game_rooms_cover"
+      app:layout_constraintEnd_toEndOf="@id/iv_game_rooms_cover">
+    <com.example.common.widget.RoomHomeListOnlineMemberView
+        android:id="@id/online_member_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_online_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="13dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginStart="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/online_member_view"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/iv_online_count"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_marginStart="2dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toEndOf="@id/tv_online_number"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <TextView
+      android:id="@id/tv_game_rooms_state"
+      android:layout_width="wrap_content"
+      android:layout_height="20dp"
+      android:textSize="12dp"
+      android:textColor="@color/white"
+      android:gravity="center_vertical"
+      android:background="@drawable/bg_game_rooms_state"
+      android:paddingLeft="4dp"
+      android:paddingRight="4dp"
+      android:layout_marginTop="6dp"
+      android:text="@string/text_game_rooms_state_waiting"
+      android:drawablePadding="2dp"
+      android:drawableStart="@drawable/bg_game_rooms_state_icon"
+      android:layout_marginEnd="6dp"
+      android:paddingHorizontal="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_game_rooms_country"
+      android:layout_width="28dp"
+      android:layout_height="19dp"
+      android:layout_marginTop="6dp"
+      android:src="@drawable/icon_counties_rectangle_chn"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_game_rooms_cover" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_home_game_rooms_name"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="14dp"
+      android:textColor="@color/white"
+      android:layout_marginStart="6dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_game_rooms_country"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_game_rooms_country"
+      app:layout_constraintTop_toTopOf="@id/iv_game_rooms_country" />
+</androidx.constraintlayout.widget.ConstraintLayout>

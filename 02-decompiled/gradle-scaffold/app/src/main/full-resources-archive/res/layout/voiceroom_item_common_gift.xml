@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_item_gift"
+    android:layout_width="@dimen/sw_83dp"
+    android:layout_height="@dimen/sw_110dp"
+    android:background="@drawable/voiceroom_bg_selector_item_gift"
+    android:layout_marginBottom="10dp">
+  <ImageView
+      android:id="@id/iv_item_common_gift_icon"
+      android:layout_width="@dimen/sw_47dp"
+      android:layout_height="@dimen/sw_47dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_item_common_gift_name"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textColor="@color/color_white"
+      android:gravity="center_horizontal"
+      android:layout_marginLeft="@dimen/sw_10dp"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:layout_marginRight="@dimen/sw_10dp"
+      android:maxLines="1"
+      android:layout_marginHorizontal="@dimen/sw_10dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_item_common_gift_icon" />
+  <ImageView
+      android:id="@id/iv_item_common_gift_gold"
+      android:layout_width="@dimen/sw_10dp"
+      android:layout_height="@dimen/sw_10dp"
+      android:textColor="@color/color_white"
+      android:src="@mipmap/icon_base_gold"
+      app:layout_constraintBottom_toBottomOf="@id/tv_item_common_gift_gold"
+      app:layout_constraintEnd_toStartOf="@id/tv_item_common_gift_gold"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_item_common_gift_gold" />
+  <TextView
+      android:id="@id/tv_item_common_gift_gold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="#fffdcb0a"
+      android:layout_marginTop="@dimen/sw_3dp"
+      android:layout_marginBottom="@dimen/sw_18dp"
+      android:layout_marginStart="@dimen/sw_3dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_item_common_gift_gold"
+      app:layout_constraintTop_toBottomOf="@id/tv_item_common_gift_name" />
+  <ImageView
+      android:id="@id/img_common_gift_label"
+      android:layout_width="@dimen/sw_21dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/sw_3dp"
+      android:layout_marginStart="@dimen/sw_3dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_common_gift_week_name"
+      android:layout_width="@dimen/sw_52dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:textSize="@dimen/sw_8dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@mipmap/bg_item_common_week_name"
+      android:padding="@dimen/sw_3dp"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/sw_3dp"
+      android:layout_marginEnd="@dimen/sw_3dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

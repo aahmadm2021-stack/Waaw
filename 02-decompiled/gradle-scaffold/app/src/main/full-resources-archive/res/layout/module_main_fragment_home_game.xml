@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_home_game"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="false"
+    android:clipToPadding="false">
+  <View
+      android:id="@id/status_main_game"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_54dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientShadowTextView
+      android:id="@id/tv_game_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_20dp"
+      android:textStyle="bold"
+      android:textColor="#ffffe6aa"
+      android:text="@string/text_top_game_title"
+      android:layout_marginStart="@dimen/sw_18dp"
+      app:gst_shadow_color="#80340200"
+      app:gst_shadow_dx="0"
+      app:gst_shadow_dy="6"
+      app:gst_shadow_radius="1"
+      app:gst_start_color="#ffffe6aa"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/status_main_game" />
+  <View
+      android:id="@id/v_game_line"
+      android:layout_width="@dimen/sw_19dp"
+      android:layout_height="@dimen/sw_8dp"
+      android:background="@drawable/bg_main_tab_indicator"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:translationZ="@dimen/sw_5dp"
+      app:layout_constraintEnd_toEndOf="@id/tv_game_title"
+      app:layout_constraintStart_toStartOf="@id/tv_game_title"
+      app:layout_constraintTop_toBottomOf="@id/tv_game_title" />
+  <com.scwang.smart.refresh.layout.SmartRefreshLayout
+      android:id="@id/game_main_activities_refresh"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_0dp"
+      android:layout_marginTop="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/v_game_line">
+    <androidx.core.widget.NestedScrollView
+        android:id="@id/nsvScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+      <LinearLayout
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content"
+          android:orientation="vertical">
+        <fragment
+            android:id="@id/fragment_game_list"
+            android:name="com.wanxing.module_main.ui.fragment.homeGame.GameListTopFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent" />
+        <fragment
+            android:id="@id/fragment_activity_list_activity"
+            android:name="com.wanxing.module_main.ui.fragment.homeGame.HomeGameActivitiesFragment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintTop_toTopOf="parent" />
+      </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+  </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

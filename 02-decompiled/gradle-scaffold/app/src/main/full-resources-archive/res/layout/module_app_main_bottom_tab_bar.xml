@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/radioGroup"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="bottom"
+    android:orientation="vertical">
+  <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_90dp">
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_71dp"
+        android:src="@mipmap/bg_main_bottom_tab_bar"
+        android:scaleType="fitXY"
+        app:layout_constraintBottom_toBottomOf="parent" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@id/lottieMainVoiceRoom"
+        style="@style/icon_main_button"
+        android:layout_marginBottom="@dimen/sw_5dp"
+        android:src="@mipmap/icon_voice_room_uncheckout"
+        android:layout_marginStart="@dimen/sw_15dp"
+        app:clearsAfterStop="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lottieMainGame"
+        app:layout_constraintHorizontal_chainStyle="spread_inside"
+        app:layout_constraintStart_toStartOf="parent"
+        app:loopCount="1" />
+    <com.example.common.widget.StrokeTextView
+        android:id="@id/tvLottieMainVoiceRoom"
+        style="@style/text_main_button"
+        android:text="@string/text_home_room"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/lottieMainVoiceRoom"
+        app:layout_constraintStart_toStartOf="@id/lottieMainVoiceRoom"
+        app:strokeColor="#ff7c0a04"
+        app:strokeWidth="@dimen/sw_2dp" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@id/lottieMainGame"
+        style="@style/icon_main_button"
+        android:layout_marginBottom="@dimen/sw_5dp"
+        android:src="@mipmap/icon_voice_game_uncheckout"
+        app:clearsAfterStop="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lottieChar"
+        app:layout_constraintStart_toEndOf="@id/lottieMainVoiceRoom"
+        app:loopCount="1" />
+    <com.example.common.widget.StrokeTextView
+        android:id="@id/tvLottieMainGame"
+        style="@style/text_main_button"
+        android:text="@string/text_game"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/lottieMainGame"
+        app:layout_constraintStart_toStartOf="@id/lottieMainGame"
+        app:strokeColor="#ff7c0a04"
+        app:strokeWidth="@dimen/sw_2dp" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@id/lottieChar"
+        style="@style/icon_main_button"
+        android:layout_marginBottom="@dimen/sw_5dp"
+        android:src="@mipmap/icon_char_uncheckout"
+        app:clearsAfterStop="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/lottieMine"
+        app:layout_constraintStart_toEndOf="@id/lottieMainGame"
+        app:loopCount="1" />
+    <View
+        android:id="@id/tvUnreadCount"
+        android:layout_width="@dimen/sw_7dp"
+        android:layout_height="@dimen/sw_7dp"
+        android:background="@drawable/bg_civ_round_red_2"
+        android:layout_marginTop="@dimen/sw_25dp"
+        android:layout_marginEnd="@dimen/sw_17dp"
+        app:layout_constraintEnd_toEndOf="@id/lottieChar"
+        app:layout_constraintTop_toTopOf="@id/lottieChar" />
+    <com.example.common.widget.StrokeTextView
+        android:id="@id/tvLottieChar"
+        style="@style/text_main_button"
+        android:text="@string/text_home_chats"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/lottieChar"
+        app:layout_constraintStart_toStartOf="@id/lottieChar"
+        app:strokeColor="#ff7c0a04"
+        app:strokeWidth="@dimen/sw_2dp" />
+    <com.opensource.svgaplayer.SVGAImageView
+        android:id="@id/lottieMine"
+        style="@style/icon_main_button"
+        android:layout_marginBottom="@dimen/sw_5dp"
+        android:src="@mipmap/icon_mine_uncheckout"
+        android:layout_marginEnd="@dimen/sw_15dp"
+        app:clearsAfterStop="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lottieChar"
+        app:loopCount="1" />
+    <View
+        android:id="@id/lottieMineUnRead"
+        android:layout_width="@dimen/sw_7dp"
+        android:layout_height="@dimen/sw_7dp"
+        android:background="@drawable/bg_civ_round_red_2"
+        android:layout_marginTop="@dimen/sw_25dp"
+        android:layout_marginEnd="@dimen/sw_17dp"
+        app:layout_constraintEnd_toEndOf="@id/lottieMine"
+        app:layout_constraintTop_toTopOf="@id/lottieMine" />
+    <com.example.common.widget.StrokeTextView
+        android:id="@id/tvLottieMine"
+        style="@style/text_main_button"
+        android:text="@string/text_home_me"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/lottieMine"
+        app:layout_constraintStart_toStartOf="@id/lottieMine"
+        app:strokeColor="#ff7c0a04"
+        app:strokeWidth="@dimen/sw_2dp" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.example.common.widget.NavigationBarHeightImageView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/bg_main_bottom_tab_bar_bottom" />
+</LinearLayout>

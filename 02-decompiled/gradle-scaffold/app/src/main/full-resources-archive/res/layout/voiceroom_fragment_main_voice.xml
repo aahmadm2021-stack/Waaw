@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="false"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+  <View
+      android:id="@id/status_main_voice"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_54dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.google.android.material.tabs.TabLayout
+      android:id="@id/tb_main_voice_room"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:padding="0dp"
+      android:paddingBottom="@dimen/sw_8dp"
+      android:layout_marginTop="@dimen/_sw_9dp"
+      android:layout_marginStart="@dimen/sw_7dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/status_main_voice"
+      app:tabBackground="@color/transparent"
+      app:tabGravity="center"
+      app:tabIndicator="@drawable/bg_main_tab_indicator"
+      app:tabIndicatorFullWidth="false"
+      app:tabIndicatorHeight="@dimen/sw_8dp"
+      app:tabMode="fixed"
+      app:tabRippleColor="@android:color/transparent" />
+  <ImageView
+      android:id="@id/img_create_voice_room"
+      android:layout_width="@dimen/sw_34dp"
+      android:layout_height="@dimen/sw_34dp"
+      android:src="@mipmap/voiceroom_create_room"
+      android:scaleType="fitXY"
+      android:layout_marginEnd="@dimen/sw_19dp"
+      app:layout_constraintBottom_toBottomOf="@id/tb_main_voice_room"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tb_main_voice_room" />
+  <ImageView
+      android:id="@id/img_create_voice_search"
+      android:layout_width="@dimen/sw_34dp"
+      android:layout_height="@dimen/sw_34dp"
+      android:src="@mipmap/img_create_voice_search"
+      android:scaleType="fitXY"
+      android:layout_marginEnd="@dimen/sw_25dp"
+      app:layout_constraintBottom_toBottomOf="@id/tb_main_voice_room"
+      app:layout_constraintEnd_toStartOf="@id/img_create_voice_room"
+      app:layout_constraintTop_toTopOf="@id/tb_main_voice_room" />
+  <ImageView
+      android:id="@id/signTask"
+      android:layout_width="@dimen/sw_34dp"
+      android:layout_height="@dimen/sw_34dp"
+      android:visibility="gone"
+      android:src="@mipmap/ic_sign_task_switch_nor"
+      android:scaleType="fitXY"
+      android:layout_marginEnd="@dimen/sw_25dp"
+      app:layout_constraintBottom_toBottomOf="@id/tb_main_voice_room"
+      app:layout_constraintEnd_toStartOf="@id/img_create_voice_search"
+      app:layout_constraintTop_toTopOf="@id/tb_main_voice_room" />
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/vp_main_voice_room"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tb_main_voice_room" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_152dp">
+  <ImageView
+      android:id="@id/iv_hot_game_cover"
+      android:layout_width="@dimen/sw_109dp"
+      android:layout_height="@dimen/sw_127dp"
+      android:src="@mipmap/bg_game_item_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/item_game_icon"
+      android:layout_width="@dimen/sw_73dp"
+      android:layout_height="@dimen/sw_73dp"
+      android:layout_marginTop="@dimen/sw_20dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_hot_game_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_hot_game_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_hot_game_cover" />
+  <TextView
+      android:id="@id/game_number"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_13dp"
+      android:textColor="@color/white"
+      android:background="@drawable/bg_black_a30_r4"
+      android:padding="@dimen/sw_3dp"
+      android:layout_marginBottom="@dimen/sw_6dp"
+      android:text="0"
+      android:drawableEnd="@mipmap/icon_game_number"
+      app:layout_constraintEnd_toEndOf="@id/item_game_icon"
+      app:layout_constraintStart_toStartOf="@id/item_game_icon"
+      app:layout_constraintTop_toBottomOf="@id/item_game_icon" />
+  <TextView
+      android:id="@id/tv_hot_game_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:layout_marginTop="@dimen/sw_8dp"
+      android:text="游戏房间"
+      app:layout_constraintEnd_toEndOf="@id/iv_hot_game_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_hot_game_cover"
+      app:layout_constraintTop_toBottomOf="@id/iv_hot_game_cover" />
+</androidx.constraintlayout.widget.ConstraintLayout>

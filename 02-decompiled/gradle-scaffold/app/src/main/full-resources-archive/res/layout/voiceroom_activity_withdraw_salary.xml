@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/theme_bg_page2"
+    android:fitsSystemWindows="false">
+  <include android:id="@id/title_bar" layout="@layout/merge_base_title_paddingtop44" />
+  <com.google.android.material.tabs.TabLayout
+      android:id="@id/tab_view"
+      android:layout_width="match_parent"
+      android:layout_height="54dp"
+      android:background="@color/white"
+      android:paddingBottom="@dimen/sw_5dp"
+      android:layout_marginTop="0.5dp"
+      app:tabGravity="fill"
+      app:tabIndicator="@drawable/tab_indicator_agency_details"
+      app:tabIndicatorColor="@color/theme_color"
+      app:tabIndicatorFullWidth="false"
+      app:tabIndicatorGravity="bottom"
+      app:tabIndicatorHeight="4dp"
+      app:tabMode="auto"
+      app:tabRippleColor="@color/transparent"
+      app:tabSelectedTextColor="@color/color_333333"
+      app:tabTextColor="@color/color_808080" />
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/viewpager"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:layout_weight="1" />
+  <com.example.common.widget.NavigationBarHeightView android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

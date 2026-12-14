@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/iv_bg_pk_ranking_last_week_top"
+      android:layout_width="@dimen/sw_355dp"
+      android:layout_height="@dimen/sw_355dp"
+      android:layout_marginTop="@dimen/sw_29dp"
+      android:src="@mipmap/bg_pk_ranking_top1"
+      android:scaleType="fitXY"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_pk_ranking_last_week_top" />
+  <ImageView
+      android:layout_width="@dimen/sw_355dp"
+      android:layout_height="@dimen/sw_355dp"
+      android:layout_marginTop="@dimen/sw_29dp"
+      android:src="@mipmap/bg_pk_ranking_line"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_pk_ranking_last_week_top" />
+  <ImageView
+      android:id="@id/iv_pk_ranking_last_week_top"
+      android:layout_width="@dimen/sw_355dp"
+      android:layout_height="@dimen/sw_58dp"
+      android:src="@mipmap/icon_pk_ranking_last_week_top"
+      android:scaleType="fitXY"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_pk_ranking_last_week_bottom"
+      android:layout_width="@dimen/sw_355dp"
+      android:layout_height="@dimen/sw_58dp"
+      android:layout_marginBottom="@dimen/_sw_30dp"
+      android:src="@mipmap/icon_pk_ranking_last_week_bottom"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="@id/iv_bg_pk_ranking_last_week_top"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <ImageView
+      android:id="@id/iv_pk_ranking_last_week_top_avatar"
+      android:layout_width="@dimen/sw_71dp"
+      android:layout_height="@dimen/sw_71dp"
+      android:layout_marginTop="@dimen/sw_90dp"
+      android:src="@mipmap/icon_default_circular"
+      app:layout_constraintEnd_toEndOf="@id/iv_pk_ranking_last_week_top_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_pk_ranking_last_week_top_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_pk_ranking_last_week_top_bg" />
+  <ImageView
+      android:id="@id/iv_pk_ranking_last_week_top_bg"
+      android:layout_width="@dimen/sw_355dp"
+      android:layout_height="@dimen/sw_315dp"
+      android:layout_marginTop="@dimen/sw_40dp"
+      android:src="@mipmap/bg_pk_ranking_top_list_top1"
+      android:scaleType="fitXY"
+      android:layout_marginStart="@dimen/sw_10dp"
+      android:layout_marginEnd="@dimen/sw_10dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_bg_pk_ranking_last_week_top" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_pk_ranking_last_week_top_nike"
+      android:layout_width="@dimen/sw_89dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_ffdb21"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_30dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_pk_ranking_last_week_top_avatar" />
+  <TextView
+      android:id="@id/tv_pk_ranking_last_week_top_number"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_20dp"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_ffdb21"
+      android:gravity="center"
+      android:background="@drawable/bg_pk_ranking_number"
+      android:paddingLeft="@dimen/sw_16dp"
+      android:paddingRight="@dimen/sw_16dp"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:paddingHorizontal="@dimen/sw_16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_pk_ranking_last_week_top_nike" />
+  <com.example.common.widget.GradientTextView
+      android:id="@id/tv_pk_ranking_last_week_top1_title"
+      android:layout_width="@dimen/sw_160dp"
+      android:layout_height="@dimen/sw_61dp"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:gravity="center"
+      android:background="@mipmap/bg_pk_ranking_last_week_top1_title"
+      android:text="@string/text_pk_ranking_last_week_top1"
+      android:lineHeight="@dimen/sw_20dp"
+      app:center_color="@color/color_fffbe4"
+      app:color_angle="top_to_bottom"
+      app:end_color="@color/color_f8f2bf"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:start_color="@color/color_f6ed90" />
+  <TextView
+      android:id="@id/tv_pk_ranking_last_week_top1_des"
+      android:layout_width="@dimen/sw_254dp"
+      android:layout_height="@dimen/sw_36dp"
+      android:textSize="14dp"
+      android:textColor="@color/color_fde68a"
+      android:gravity="center"
+      android:background="@mipmap/bg_pk_ranking_last_week_top1_des"
+      android:text="@string/text_pk_ranking_pk_support_ranking_top1"
+      android:lineHeight="@dimen/sw_17dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_pk_ranking_last_week_top1_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

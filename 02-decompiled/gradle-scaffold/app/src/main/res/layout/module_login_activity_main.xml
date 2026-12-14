@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_home_main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#fff2eded">
+  <ImageView
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_144dp"
+      android:src="@mipmap/icon_mine_top_1"
+      android:scaleType="fitXY"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.vap.VapAnimView
+      android:id="@id/vap_top_bg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_144dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <FrameLayout
+      android:id="@id/main_fragment"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginBottom="@dimen/_sw_40dp"
+      app:layout_constraintBottom_toTopOf="@id/mainTab"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.wanxing.module_login.widget.MainBottomTabBar
+      android:id="@id/mainTab"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

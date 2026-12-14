@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <TextView
+      android:id="@id/tab_title"
+      android:layout_width="wrap_content"
+      android:layout_height="match_parent"
+      android:textSize="16dp"
+      android:textColor="@color/color_user_backpack_tab"
+      android:gravity="center"
+      android:background="@drawable/user_backpack_tab_bg"
+      android:paddingLeft="18dp"
+      android:paddingTop="6dp"
+      android:paddingRight="18dp"
+      android:paddingBottom="6dp"
+      android:paddingHorizontal="18dp"
+      android:paddingVertical="6dp" />
+</FrameLayout>

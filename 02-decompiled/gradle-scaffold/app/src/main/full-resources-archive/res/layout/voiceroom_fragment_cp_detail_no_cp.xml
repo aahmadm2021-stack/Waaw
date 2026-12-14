@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/voiceroom_cp_detail_bg">
+  <ImageView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@mipmap/bg_cp_ranking"
+      app:layout_constraintDimensionRatio="375:882"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_title"
+      android:layout_width="@dimen/sw_263dp"
+      android:layout_height="@dimen/sw_71dp"
+      android:layout_marginTop="@dimen/sw_46dp"
+      android:src="@mipmap/voiceroom_detail_no_cp_title"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_avatar_blue"
+      android:layout_width="@dimen/sw_86dp"
+      android:layout_height="@dimen/sw_86dp"
+      android:layout_marginTop="@dimen/sw_31dp"
+      android:layout_marginStart="@dimen/sw_51dp"
+      app:layout_constraintStart_toStartOf="@id/iv_avatar_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar_bg" />
+  <ImageView
+      android:id="@id/iv_avatar_red"
+      android:layout_width="@dimen/sw_86dp"
+      android:layout_height="@dimen/sw_86dp"
+      android:layout_marginTop="@dimen/sw_31dp"
+      android:src="@mipmap/voiceroom_cp_avatar_empty"
+      android:layout_marginEnd="@dimen/sw_51dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_avatar_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar_bg" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/iv_avatar_bg"
+      android:layout_width="@dimen/sw_309dp"
+      android:layout_height="@dimen/sw_134dp"
+      android:paddingTop="@dimen/sw_2dp"
+      android:layout_marginTop="@dimen/sw_132dp"
+      android:layoutDirection="0"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_title">
+    <ImageView
+        android:layout_width="@dimen/sw_148dp"
+        android:layout_height="@dimen/sw_132dp"
+        android:src="@mipmap/voiceroom_inite_cp_detail_left_avatar_bg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:layout_width="@dimen/sw_148dp"
+        android:layout_height="@dimen/sw_132dp"
+        android:src="@mipmap/voiceroom_inite_cp_detail_right_avatar_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <ImageView
+      android:layout_width="@dimen/sw_85dp"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/voiceroom_cp_detail_page_day"
+      android:adjustViewBounds="true"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar_red"
+      app:layout_constraintEnd_toStartOf="@id/iv_avatar_red"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar_blue"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar_red" />
+  <ScrollView
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:scrollbars="0x0"
+      android:layout_marginBottom="@dimen/_sw_12dp"
+      app:layout_constraintBottom_toTopOf="@id/bottom_button"
+      app:layout_constraintTop_toBottomOf="@id/iv_avatar_bg">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+      <ImageView
+          android:id="@id/iv_level_rect_bg"
+          android:layout_width="match_parent"
+          android:layout_height="0dp"
+          android:layout_marginLeft="@dimen/sw_10dp"
+          android:layout_marginRight="@dimen/sw_10dp"
+          android:src="@mipmap/voiceroom_cp_detail_cp_level_bg2"
+          android:layout_marginHorizontal="@dimen/sw_10dp"
+          app:layout_constraintDimensionRatio="355:177"
+          app:layout_constraintTop_toTopOf="parent" />
+      <com.example.common.widget.GradientTextView
+          android:id="@id/tv_level_title"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_14dp"
+          android:textStyle="bold"
+          android:textColor="@color/color_FFFFFF"
+          android:gravity="center_vertical"
+          android:layout_marginTop="@dimen/sw_32dp"
+          android:text="@string/voiceroom_nocp_cp_token"
+          android:drawableLeft="@mipmap/voiceroom_level_d_left"
+          android:drawableRight="@mipmap/voiceroom_level_d_right"
+          android:drawablePadding="@dimen/sw_4dp"
+          app:color_angle="top_to_bottom"
+          app:end_color="#ffeab74f"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="@id/iv_level_rect_bg"
+          app:start_color="#ffffea83" />
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_cp_token"
+          android:layout_width="wrap_content"
+          android:layout_height="0dp"
+          android:layout_marginBottom="@dimen/sw_6dp"
+          android:maxWidth="@dimen/sw_343dp"
+          app:layout_constraintBottom_toBottomOf="@id/iv_level_rect_bg"
+          app:layout_constraintEnd_toEndOf="@id/iv_level_rect_bg"
+          app:layout_constraintStart_toStartOf="@id/iv_level_rect_bg"
+          app:layout_constraintTop_toBottomOf="@id/tv_level_title" />
+      <ImageView
+          android:id="@id/iv_bottom_bg"
+          android:layout_width="match_parent"
+          android:layout_height="@dimen/sw_221dp"
+          android:layout_marginTop="@dimen/sw_13dp"
+          android:src="@mipmap/voiceroom_cp_detail_bottom_bg"
+          android:scaleType="fitXY"
+          app:layout_constraintTop_toBottomOf="@id/iv_level_rect_bg" />
+      <com.example.common.widget.GradientTextView
+          android:id="@id/tv_invite"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_14dp"
+          android:textStyle="bold"
+          android:textColor="#ffffffff"
+          android:gravity="center"
+          android:layout_marginTop="@dimen/sw_38dp"
+          android:minHeight="@dimen/sw_17dp"
+          android:text="@string/text_invite"
+          android:drawableLeft="@mipmap/voiceroom_level_d_left"
+          android:drawableRight="@mipmap/voiceroom_level_d_right"
+          android:drawablePadding="@dimen/sw_17dp"
+          app:color_angle="top_to_bottom"
+          app:end_color="#ffeab74f"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="@id/iv_bottom_bg"
+          app:start_color="#ffffea83" />
+      <TextView
+          android:id="@id/tv_search"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textColor="#ffffce4b"
+          android:padding="@dimen/sw_8dp"
+          android:text="@string/voiceroom_text_search"
+          android:layout_marginEnd="@dimen/sw_2dp"
+          app:layout_constraintBottom_toBottomOf="@id/edt_search"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintTop_toTopOf="@id/edt_search" />
+      <EditText
+          android:id="@id/edt_search"
+          android:layout_width="0dp"
+          android:layout_height="@dimen/sw_38dp"
+          android:textSize="@dimen/sw_12dp"
+          android:textColor="@color/color_FFFFFF"
+          android:textColorHint="#66ffffff"
+          android:gravity="center_vertical"
+          android:background="@drawable/bg_round_ff99a2_a20_rsw28"
+          android:paddingLeft="10dp"
+          android:paddingRight="10dp"
+          android:layout_marginTop="@dimen/sw_13dp"
+          android:hint="@string/voiceroom_nocp_search_user"
+          android:singleLine="true"
+          android:drawablePadding="@dimen/sw_4dp"
+          android:drawableStart="@mipmap/voiceroom_no_cp_search_ic"
+          android:layout_marginStart="@dimen/sw_10dp"
+          android:paddingHorizontal="10dp"
+          app:layout_constraintEnd_toStartOf="@id/tv_search"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/tv_invite" />
+      <include
+          android:id="@id/search_user"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:layout_marginLeft="@dimen/sw_10dp"
+          android:layout_marginTop="@dimen/sw_11dp"
+          android:layout_marginRight="@dimen/sw_10dp"
+          android:layout_marginHorizontal="@dimen/sw_10dp"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/edt_search"
+          layout="@layout/voiceroom_item_cp_search_user" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </ScrollView>
+  <FrameLayout
+      android:id="@id/bottom_button"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_100dp"
+      android:background="@mipmap/voiceroom_cp_detail_arrange_room_bg"
+      app:layout_constraintBottom_toTopOf="@id/bottom_line"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent">
+    <TextView
+        android:id="@id/tv_decorate_cp_room"
+        android:layout_width="@dimen/sw_296dp"
+        android:layout_height="@dimen/sw_62dp"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="@color/voiceroom_cp_arrange_room_btn"
+        android:gravity="center"
+        android:layout_gravity="center"
+        android:background="@mipmap/voiceroom_cp_detail_arrange_room"
+        android:text="@string/voiceroom_nocp_arrange_room" />
+  </FrameLayout>
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottom_line"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

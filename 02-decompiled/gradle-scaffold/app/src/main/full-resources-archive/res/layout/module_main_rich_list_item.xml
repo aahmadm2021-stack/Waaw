@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_70dp"
+    android:layout_gravity="center"
+    android:background="@mipmap/bg_ranking_item_gradient_1"
+    android:layout_marginTop="@dimen/sw_10dp">
+  <ImageView
+      android:id="@id/iv_rich_no_bg"
+      android:layout_width="@dimen/sw_45dp"
+      android:layout_height="@dimen/sw_68dp"
+      android:src="@mipmap/icon_ranking_item_arrow_1"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvRankIndex"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_24dp"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="#ff663700"
+      android:gravity="center"
+      android:background="@mipmap/icon_raking_number"
+      app:layout_constraintBottom_toBottomOf="@id/iv_rich_no_bg"
+      app:layout_constraintEnd_toEndOf="@id/iv_rich_no_bg"
+      app:layout_constraintStart_toStartOf="@id/iv_rich_no_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_rich_no_bg" />
+  <ImageView
+      android:id="@id/imgAvatar"
+      android:layout_width="@dimen/sw_40dp"
+      android:layout_height="@dimen/sw_40dp"
+      android:src="@mipmap/icon_default_circular"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_rich_no_bg"
+      app:layout_constraintStart_toEndOf="@id/iv_rich_no_bg"
+      app:layout_constraintTop_toTopOf="@id/iv_rich_no_bg"
+      app:layout_goneMarginStart="@dimen/sw_6dp" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tvMineName"
+      android:layout_width="@dimen/sw_127dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_15dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_fffcb6"
+      android:maxWidth="@dimen/sw_127dp"
+      android:text="撒附件卡加斯asjlkfjas"
+      android:layout_marginStart="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="@id/imgAvatar"
+      app:layout_constraintStart_toEndOf="@id/imgAvatar"
+      app:layout_constraintTop_toTopOf="@id/imgAvatar" />
+  <ImageView
+      android:id="@id/iv_icon_gold"
+      android:layout_width="@dimen/sw_20dp"
+      android:layout_height="@dimen/sw_20dp"
+      android:src="@mipmap/icon_gold"
+      android:layout_marginStart="@dimen/sw_18dp"
+      app:layout_constraintBottom_toBottomOf="@id/tvMineGold"
+      app:layout_constraintStart_toEndOf="@id/tvMineName"
+      app:layout_constraintTop_toTopOf="@id/tvMineGold" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tvMineGold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_ffd74c"
+      android:maxWidth="@dimen/sw_62dp"
+      android:maxLines="1"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_icon_gold"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:src="@mipmap/bg_ranking_item_frame"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

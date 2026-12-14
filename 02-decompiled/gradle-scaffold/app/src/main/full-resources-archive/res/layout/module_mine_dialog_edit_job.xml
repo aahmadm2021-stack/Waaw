@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_FFFFFF">
+  <TextView
+      android:id="@id/tvDismiss"
+      android:layout_width="wrap_content"
+      android:layout_height="59dp"
+      android:textSize="14dp"
+      android:textColor="@color/color_d5d6d7"
+      android:gravity="center_vertical|right"
+      android:text="@string/text_Cancel"
+      android:paddingStart="20dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvCommit"
+      android:layout_width="wrap_content"
+      android:layout_height="59dp"
+      android:textSize="14dp"
+      android:textColor="@color/color_9611ff"
+      android:gravity="center_vertical|right"
+      android:text="@string/text_Confirm"
+      android:paddingEnd="20dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.aigestudio.wheelpicker.WheelPicker
+      android:id="@id/wpJob"
+      android:layout_width="0dp"
+      android:layout_height="200dp"
+      app:layout_constraintEnd_toStartOf="@id/wpJobSon"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tvDismiss"
+      app:wheel_curved="true"
+      app:wheel_cyclic="false"
+      app:wheel_item_text_color="@color/color_d5d6d7"
+      app:wheel_selected_item_text_color="@color/color_black"
+      app:wheel_visible_item_count="5" />
+  <com.aigestudio.wheelpicker.WheelPicker
+      android:id="@id/wpJobSon"
+      android:layout_width="0dp"
+      android:layout_height="200dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/wpJob"
+      app:layout_constraintTop_toBottomOf="@id/tvDismiss"
+      app:wheel_curved="true"
+      app:wheel_cyclic="false"
+      app:wheel_item_text_color="@color/color_d5d6d7"
+      app:wheel_selected_item_text_color="@color/color_black"
+      app:wheel_visible_item_count="5" />
+</androidx.constraintlayout.widget.ConstraintLayout>

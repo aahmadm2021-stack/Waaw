@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/lucky_rebate_view"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:paddingTop="@dimen/sw_90dp">
+  <FrameLayout
+      android:id="@id/static_image_container"
+      android:layout_width="@dimen/sw_282dp"
+      android:layout_height="@dimen/sw_280dp"
+      android:layout_gravity="top|center_horizontal"
+      android:visibility="visible">
+    <ImageView
+        android:id="@id/iv_lucky_background"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="fitXY" />
+    <LinearLayout
+        android:id="@id/ll_coin_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sw_80dp">
+      <TextView
+          android:id="@id/tv_coin_number"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_22sp"
+          android:textStyle="bold"
+          android:textColor="#fffffb26"
+          android:text="1000"
+          android:shadowColor="#6b000000"
+          android:shadowDx="0"
+          android:shadowDy="0"
+          android:shadowRadius="0.7" />
+      <TextView
+          android:id="@id/tv_coin_label"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_22sp"
+          android:textStyle="bold"
+          android:textColor="#fffffb26"
+          android:text="@string/text_lucky_rebate_coins"
+          android:shadowColor="#6b000000"
+          android:shadowDx="0"
+          android:shadowDy="0"
+          android:shadowRadius="0.7" />
+    </LinearLayout>
+    <TextView
+        android:id="@id/tv_magnification"
+        android:layout_width="@dimen/sw_144dp"
+        android:layout_height="@dimen/sw_45dp"
+        android:textSize="17dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_f6ff4e"
+        android:gravity="center"
+        android:layout_gravity="center_horizontal"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sw_180dp"
+        android:text="获得5倍返币"
+        android:shadowColor="#ff000000"
+        android:shadowDx="0"
+        android:shadowDy="0"
+        android:shadowRadius="0.5"
+        android:autoSizeTextType="uniform"
+        android:autoSizeMinTextSize="10dp"
+        android:autoSizeMaxTextSize="17dp" />
+  </FrameLayout>
+</FrameLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/iv_voice_room_background_item_bg"
+      android:layout_width="104dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="H,9:12"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_voice_room_background_item_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="@color/color_voice_black"
+      android:layout_marginTop="8dp"
+      android:maxLines="1"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_voice_room_background_item_bg" />
+  <TextView
+      android:id="@id/voice_room_btn_item_background_confirm"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="@color/voiceroom_color_background_item_confirm"
+      android:gravity="center"
+      android:background="@drawable/voiceroom_bg_selector_background_item_confirm"
+      android:paddingLeft="21dp"
+      android:paddingTop="3dp"
+      android:paddingRight="21dp"
+      android:paddingBottom="3dp"
+      android:layout_marginTop="8dp"
+      android:layout_marginBottom="8dp"
+      android:minWidth="0dp"
+      android:minHeight="0dp"
+      android:text="@string/voiceroom_text_background_confirm"
+      android:textAllCaps="false"
+      android:paddingHorizontal="21dp"
+      android:paddingVertical="3dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_background_item_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <androidx.viewpager2.widget.ViewPager2
+      android:id="@id/vp_voice_room_vip"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:fitsSystemWindows="true"
+      app:layout_constraintTop_toTopOf="parent">
+    <FrameLayout
+        android:id="@id/fl_voice_room_vip_back"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+      <ImageView
+          android:layout_width="24dp"
+          android:layout_height="24dp"
+          android:layout_gravity="center"
+          android:src="@mipmap/icon_voice_room_white_back" />
+    </FrameLayout>
+    <ImageView
+        android:id="@id/img_voice_room_vip_describe"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:src="@mipmap/icon_vip_describe"
+        android:layout_marginEnd="16dp"
+        app:layout_constraintBottom_toBottomOf="@id/fl_voice_room_vip_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fl_voice_room_vip_back" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:text="@string/voiceroom_text_vip"
+        app:layout_constraintBottom_toBottomOf="@id/fl_voice_room_vip_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/fl_voice_room_vip_back" />
+    <com.voiceroom.widgets.CenteringTabLayout
+        android:id="@id/mi_voice_room_vip"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/fl_voice_room_vip_back"
+        app:tabBackground="@color/transparent"
+        app:tabIndicatorHeight="0dp"
+        app:tabMode="scrollable"
+        app:tabRippleColor="@android:color/transparent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

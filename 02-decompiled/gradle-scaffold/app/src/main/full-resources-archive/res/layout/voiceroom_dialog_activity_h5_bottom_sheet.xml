@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/transparent">
+  <ProgressBar
+      android:id="@id/progress_bar"
+      style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_2dp"
+      android:visibility="invisible"
+      android:max="100"
+      android:progress="0"
+      android:indeterminate="false"
+      android:progressDrawable="@drawable/voice_web_progressbar" />
+  <FrameLayout
+      android:id="@id/fl_webview_container"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@android:color/transparent"
+      android:layout_weight="1" />
+</LinearLayout>

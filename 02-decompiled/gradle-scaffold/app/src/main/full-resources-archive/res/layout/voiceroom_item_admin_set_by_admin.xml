@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingLeft="@dimen/sw_16dp"
+    android:paddingTop="@dimen/sw_8dp"
+    android:paddingRight="@dimen/sw_16dp"
+    android:paddingBottom="@dimen/sw_8dp"
+    android:paddingHorizontal="@dimen/sw_16dp"
+    android:paddingVertical="@dimen/sw_8dp">
+  <ImageView
+      android:id="@id/iv_voice_item_admin_set_by_admin_avatar"
+      android:layout_width="@dimen/sw_48dp"
+      android:layout_height="@dimen/sw_48dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/tv_voice_item_admin_set_by_admin_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:maxWidth="@dimen/sw_184dp"
+      android:maxLines="1"
+      android:layout_marginStart="@dimen/sw_10dp"
+      app:layout_constraintStart_toEndOf="@id/iv_voice_item_admin_set_by_admin_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_voice_item_admin_set_by_admin_avatar" />
+  <TextView
+      android:id="@id/tv_voice_item_admin_set_by_admin_id"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white_a80"
+      android:layout_marginTop="@dimen/sw_2dp"
+      app:layout_constraintStart_toStartOf="@id/tv_voice_item_admin_set_by_admin_nickname"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_item_admin_set_by_admin_nickname" />
+  <TextView
+      android:id="@id/tv_set_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/voiceroom_white_50"
+      android:layout_marginTop="@dimen/sw_2dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tv_voice_item_admin_set_by_admin_id"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_item_admin_set_by_admin_id" />
+  <TextView
+      android:id="@id/btn_remove"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_20dp"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:background="@drawable/theme_dark_select_button"
+      android:paddingLeft="@dimen/sw_8dp"
+      android:paddingRight="@dimen/sw_8dp"
+      android:minWidth="@dimen/sw_0dp"
+      android:text="@string/text_admin_set_by_admin_remove"
+      android:textAllCaps="false"
+      android:paddingHorizontal="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_voice_item_admin_set_by_admin_avatar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/iv_voice_item_admin_set_by_admin_avatar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

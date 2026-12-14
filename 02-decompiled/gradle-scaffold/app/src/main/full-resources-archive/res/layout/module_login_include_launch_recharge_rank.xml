@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_recharge"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+  <ImageView
+      android:id="@id/iv_user_recharge_picture"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/sw_110dp"
+      android:layout_height="@dimen/sw_110dp"
+      android:layout_marginTop="@dimen/sw_66dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_frame"
+      app:layout_constraintStart_toStartOf="@id/iv_frame"
+      app:layout_constraintTop_toTopOf="@id/iv_frame" />
+  <ImageView
+      android:id="@id/iv_frame"
+      android:layout_width="@dimen/sw_270dp"
+      android:layout_height="@dimen/sw_229dp"
+      android:layout_marginTop="@dimen/sw_196dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_customized_str"
+      android:layout_width="@dimen/sw_167dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="#ffffd735"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_3dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_frame"
+      app:layout_constraintStart_toStartOf="@id/iv_frame"
+      app:layout_constraintTop_toTopOf="@id/iv_frame" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_user_recharge_name"
+      android:layout_width="@dimen/sw_99dp"
+      android:layout_height="wrap_content"
+      android:textStyle="bold"
+      android:textColor="#ffffe077"
+      android:gravity="center"
+      android:layout_marginBottom="@dimen/sw_35dp"
+      android:maxLines="1"
+      app:layout_constraintBottom_toBottomOf="@id/iv_frame"
+      app:layout_constraintEnd_toEndOf="@id/iv_frame"
+      app:layout_constraintStart_toStartOf="@id/iv_frame" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="40dp">
+  <LinearLayout
+      android:id="@id/lin_num"
+      android:layout_width="match_parent"
+      android:layout_height="40dp"
+      android:gravity="center_vertical"
+      android:background="@drawable/voiceroom_selector_send_lucky_bag_option_coins_bg"
+      android:paddingBottom="4dp"
+      android:minWidth="87dp">
+    <ImageView
+        android:layout_width="18dp"
+        android:layout_height="18dp"
+        android:src="@mipmap/voiceroom_lucky_bag_select_coin_item_ic"
+        android:layout_marginStart="12dp" />
+    <TextView
+        android:id="@id/tv_num"
+        android:layout_width="wrap_content"
+        android:layout_height="36dp"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/send_lucky_bag_option_text"
+        android:gravity="center"
+        android:layout_marginStart="6dp"
+        android:layout_marginEnd="12dp" />
+  </LinearLayout>
+</FrameLayout>

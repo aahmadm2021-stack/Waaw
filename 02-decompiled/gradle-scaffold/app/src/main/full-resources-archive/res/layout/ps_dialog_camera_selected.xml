@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <TextView
+      android:id="@id/ps_tv_photo"
+      android:layout_width="match_parent"
+      android:layout_height="45dp"
+      android:textSize="14sp"
+      android:textColor="@color/ps_color_53575e"
+      android:gravity="center"
+      android:background="@drawable/ps_item_select_bg"
+      android:text="@string/ps_photograph" />
+  <View
+      android:id="@id/top_line"
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:background="@color/ps_color_e"
+      android:layout_below="@id/ps_tv_photo" />
+  <TextView
+      android:id="@id/ps_tv_video"
+      android:layout_width="match_parent"
+      android:layout_height="45dp"
+      android:textSize="14sp"
+      android:textColor="@color/ps_color_53575e"
+      android:gravity="center"
+      android:background="@drawable/ps_item_select_bg"
+      android:text="@string/ps_record_video"
+      android:layout_below="@id/top_line" />
+  <TextView
+      android:id="@id/video_line"
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:background="@color/ps_color_e"
+      android:layout_below="@id/ps_tv_video" />
+  <TextView
+      android:id="@id/bottom_line"
+      android:layout_width="match_parent"
+      android:layout_height="6dp"
+      android:background="@color/ps_color_e"
+      android:layout_below="@id/video_line" />
+  <TextView
+      android:id="@id/ps_tv_cancel"
+      android:layout_width="match_parent"
+      android:layout_height="45dp"
+      android:textSize="14sp"
+      android:textColor="@color/ps_color_53575e"
+      android:gravity="center"
+      android:background="@drawable/ps_item_select_bg"
+      android:text="@string/ps_cancel"
+      android:layout_below="@id/bottom_line" />
+</RelativeLayout>

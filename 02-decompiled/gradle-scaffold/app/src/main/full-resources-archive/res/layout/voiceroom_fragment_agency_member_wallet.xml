@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_184dp"
+      android:background="@drawable/bg_btn_theme_color_gradient_r_8"
+      android:layout_marginLeft="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_10dp"
+      android:layout_marginRight="@dimen/sw_12dp"
+      android:layout_marginHorizontal="@dimen/sw_12dp"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:layout_width="@dimen/sw_76dp"
+        android:layout_height="@dimen/sw_68dp"
+        android:src="@mipmap/voiceroom_icon_agency_info_diamond"
+        android:layout_marginEnd="@dimen/sw_15dp"
+        app:layout_constraintBottom_toBottomOf="@id/diamond"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/diamond" />
+    <TextView
+        android:id="@id/diamondTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_FFFFFF"
+        android:layout_marginTop="@dimen/sw_25dp"
+        android:text="@string/voiceroom_text_agency_diamonds_balance"
+        android:layout_marginStart="@dimen/sw_25dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.GradientTextView
+        android:id="@id/diamond"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_28dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_FFFFFF"
+        android:layout_marginTop="@dimen/sw_6dp"
+        app:end_color="#8fffffff"
+        app:layout_constraintStart_toStartOf="@id/diamondTitle"
+        app:layout_constraintTop_toBottomOf="@id/diamondTitle"
+        app:start_color="#ffffffff" />
+    <com.example.common.widget.GradientTextView
+        android:id="@id/diamond_dollar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_18dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginTop="@dimen/sw_6dp"
+        android:text="0$"
+        app:end_color="#8fffffff"
+        app:layout_constraintStart_toStartOf="@id/diamond"
+        app:layout_constraintTop_toBottomOf="@id/diamond"
+        app:start_color="#ffffffff" />
+    <LinearLayout
+        android:id="@id/btnLin"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_42dp"
+        android:orientation="horizontal"
+        android:paddingLeft="@dimen/sw_11dp"
+        android:paddingRight="@dimen/sw_11dp"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:paddingHorizontal="@dimen/sw_11dp"
+        app:layout_constraintTop_toBottomOf="@id/diamond_dollar">
+      <TextView
+          android:id="@id/withdrawal"
+          android:layout_width="0dp"
+          android:layout_height="@dimen/sw_42dp"
+          android:textSize="@dimen/sw_12dp"
+          android:textColor="@color/theme_color"
+          android:gravity="center"
+          android:background="@drawable/bg_round_ffffff_r8"
+          android:text="@string/voiceroom_agency_data_withdrawal"
+          android:layout_weight="1" />
+      <com.example.common.widget.MarqueeTextView
+          android:id="@id/coins"
+          android:layout_width="0dp"
+          android:layout_height="@dimen/sw_42dp"
+          android:textSize="@dimen/sw_12dp"
+          android:textColor="@color/theme_color"
+          android:gravity="center"
+          android:background="@drawable/bg_round_ffffff_r8"
+          android:layout_marginLeft="@dimen/sw_18dp"
+          android:layout_marginRight="@dimen/sw_18dp"
+          android:text="@string/voiceroom_agency_data_coins"
+          android:lines="1"
+          android:layout_weight="1"
+          android:layout_marginHorizontal="@dimen/sw_18dp" />
+      <TextView
+          android:id="@id/transfer"
+          android:layout_width="0dp"
+          android:layout_height="@dimen/sw_42dp"
+          android:textSize="@dimen/sw_12dp"
+          android:textColor="@color/theme_color"
+          android:gravity="center"
+          android:background="@drawable/bg_round_ffffff_r8"
+          android:text="@string/voiceroom_agency_data_transfer"
+          android:layout_weight="1" />
+    </LinearLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

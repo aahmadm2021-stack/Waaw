@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_mywallet_page">
+  <com.example.common.widget.StatusBarView
+      android:id="@id/sbv_voice_room_wallet_bar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/bg_top"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/bg_wallet_top"
+      android:adjustViewBounds="true"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/img_voice_room_wallet_gold_coin_transfer"
+      android:layout_width="@dimen/sw_79dp"
+      android:layout_height="@dimen/sw_79dp"
+      android:visibility="gone"
+      android:layout_marginTop="@dimen/sw_146dp"
+      android:src="@mipmap/voiceroom_icon_gold_coin_transfer"
+      android:layout_marginEnd="@dimen/sw_22dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/img_gold_icon"
+      android:layout_width="@dimen/sw_79dp"
+      android:layout_height="@dimen/sw_79dp"
+      android:visibility="visible"
+      android:layout_marginTop="@dimen/sw_146dp"
+      android:src="@mipmap/ic_wallet_gold_icon"
+      android:layout_marginEnd="@dimen/sw_18dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_coin"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:src="@mipmap/icon_wallet_golden_coin"
+      android:layout_marginStart="@dimen/sw_24dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_voice_room_wallet_tip"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_voice_room_wallet_gold" />
+  <TextView
+      android:id="@id/tv_voice_room_wallet_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_188dp"
+      android:minHeight="@dimen/sw_18dp"
+      android:text="@string/voiceroom_text_my_gold_balance"
+      app:layout_constraintStart_toStartOf="@id/tv_voice_room_wallet_gold"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_voice_room_wallet_gold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_28dp"
+      android:textStyle="bold"
+      android:textColor="#fff7d343"
+      android:layout_marginBottom="@dimen/_sw_4dp"
+      android:maxLines="1"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_voice_room_wallet_tip"
+      app:layout_constraintStart_toEndOf="@id/iv_coin" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/img_voice_first_recharge"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toBottomOf="@id/bg_top">
+    <ImageView
+        android:id="@id/bg"
+        android:layout_width="@dimen/sw_351dp"
+        android:layout_height="@dimen/sw_66dp"
+        android:src="@mipmap/bg_mine_firstcharge"
+        android:scaleType="fitXY"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/ic_firstcharge"
+        android:layout_width="@dimen/sw_42dp"
+        android:layout_height="@dimen/sw_38dp"
+        android:layout_marginTop="@dimen/sw_13dp"
+        android:src="@mipmap/ic_mine_firstcharge"
+        android:layout_marginStart="@dimen/sw_30dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="#ffffffff"
+        android:text="@string/text_first_recharge"
+        android:layout_marginStart="8dp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_firstcharge"
+        app:layout_constraintStart_toEndOf="@id/ic_firstcharge"
+        app:layout_constraintTop_toTopOf="@id/ic_firstcharge"
+        app:layout_constraintVertical_bias="0.44" />
+    <ImageView
+        android:id="@id/ic_arrow"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@mipmap/ic_mine_white_arrow_right"
+        android:layout_marginEnd="@dimen/sw_14dp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_firstcharge"
+        app:layout_constraintEnd_toEndOf="@id/bg"
+        app:layout_constraintTop_toTopOf="@id/ic_firstcharge" />
+    <TextView
+        android:id="@id/details"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:text="@string/voiceroom_text_details"
+        android:layout_marginEnd="@dimen/sw_2dp"
+        app:layout_constraintBottom_toBottomOf="@id/ic_firstcharge"
+        app:layout_constraintEnd_toStartOf="@id/ic_arrow"
+        app:layout_constraintTop_toTopOf="@id/ic_firstcharge" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <TextView
+      android:id="@id/tv_voice_room_recharge_tip"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="#ffffffff"
+      android:layout_marginTop="@dimen/sw_10dp"
+      android:text="@string/voiceroom_text_voice_recharge_tip"
+      android:layout_marginStart="@dimen/sw_14dp"
+      android:layout_marginEnd="@dimen/sw_14dp"
+      app:layout_constraintTop_toBottomOf="@id/img_voice_first_recharge"
+      app:layout_goneMarginTop="0dp" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rv_voice_room_wallet_top_up_list"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/sw_18dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_recharge_tip" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/goldSellerGroup"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:constraint_referenced_ids="img_gold_icon,img_voice_first_recharge,tv_voice_room_recharge_tip,rv_voice_room_wallet_top_up_list" />
+</androidx.constraintlayout.widget.ConstraintLayout>

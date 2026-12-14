@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="start|center_vertical"
+    android:orientation="horizontal"
+    android:paddingBottom="@dimen/sw_6dp"
+    android:paddingStart="@dimen/sw_12dp"
+    android:paddingEnd="@dimen/sw_60dp">
+  <LinearLayout
+      android:id="@id/llMsg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_50dp"
+      android:gravity="start|center_vertical"
+      android:orientation="horizontal"
+      android:background="@drawable/bg_voice_round_all_black_r8_a30"
+      android:paddingStart="@dimen/sw_4dp">
+    <ImageView
+        android:id="@id/iv_avatar"
+        android:layout_width="@dimen/sw_20dp"
+        android:layout_height="@dimen/sw_20dp" />
+    <com.example.common.widget.GradientMarqueeTextView
+        android:id="@id/tv_nickname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_b1b1b1"
+        android:singleLine="true"
+        android:layout_marginStart="@dimen/sw_4dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_b1b1b1"
+        android:text=":"
+        android:layout_marginStart="@dimen/sw_4dp" />
+    <TextView
+        android:id="@id/tv_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/white"
+        android:singleLine="true"
+        android:layout_marginStart="@dimen/sw_4dp" />
+  </LinearLayout>
+</LinearLayout>

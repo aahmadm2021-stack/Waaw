@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="4dp">
+  <com.example.common.widget.imageView.ScreenRatioImageView
+      android:id="@id/img_emoticons"
+      android:layout_width="wrap_content"
+      android:layout_height="88dp"
+      android:background="@drawable/bg_sr_emoji_item_select"
+      android:layout_marginTop="12dp"
+      app:imgScreenRatio="0.21"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.imageView.ScreenRatioImageView
+      android:id="@id/img_show_room_emoticons_item"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      app:imgScreenRatio="0.15"
+      app:layout_constraintEnd_toEndOf="@id/img_emoticons"
+      app:layout_constraintStart_toStartOf="@id/img_emoticons"
+      app:layout_constraintTop_toTopOf="@id/img_emoticons" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_show_room_emoticons_item"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_marginBottom="6dp"
+      android:maxLines="1"
+      app:layout_constraintBottom_toBottomOf="@id/img_emoticons" />
+</androidx.constraintlayout.widget.ConstraintLayout>

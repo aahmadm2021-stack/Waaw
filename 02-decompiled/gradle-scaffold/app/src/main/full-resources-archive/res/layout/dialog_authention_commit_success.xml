@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="270dp"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center"
+    android:background="@drawable/bg_round_ffffff_r20"
+    android:paddingBottom="20dp">
+  <ImageView
+      android:id="@id/imgAuthenticationBg"
+      android:layout_width="128dp"
+      android:layout_height="128dp"
+      android:background="@mipmap/icon_authentication_commit_success"
+      android:layout_marginTop="20dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvCommitSuccess"
+      android:layout_width="230dp"
+      android:layout_height="wrap_content"
+      android:textSize="17dp"
+      android:textColor="@color/color_212125"
+      android:gravity="center_horizontal"
+      android:layout_marginTop="4dp"
+      android:text="@string/text_submitted_successfully"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/imgAuthenticationBg" />
+  <TextView
+      android:id="@id/tvCommitSuccessTip"
+      android:layout_width="230dp"
+      android:layout_height="wrap_content"
+      android:textSize="13dp"
+      android:textColor="@color/color_212125"
+      android:gravity="center_horizontal"
+      android:layout_marginTop="4dp"
+      android:text="@string/text_submitted_successfully_tip"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tvCommitSuccess" />
+  <TextView
+      android:id="@id/tvCommit"
+      android:layout_width="230dp"
+      android:layout_height="44dp"
+      android:textSize="14dp"
+      android:textColor="@color/color_FFFFFF"
+      android:gravity="center"
+      android:background="@drawable/theme_gradient_button"
+      android:layout_marginTop="20dp"
+      android:text="@string/text_chat_rules_ok"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tvCommitSuccessTip" />
+</androidx.constraintlayout.widget.ConstraintLayout>

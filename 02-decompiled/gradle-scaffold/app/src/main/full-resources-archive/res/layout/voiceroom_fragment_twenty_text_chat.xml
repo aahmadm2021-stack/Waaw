@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_110dp">
+    <TextView
+        android:id="@id/tvAll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:paddingTop="@dimen/sw_12dp"
+        android:paddingBottom="@dimen/sw_12dp"
+        android:text="@string/voiceroom_text_all"
+        android:paddingStart="@dimen/sw_12dp"
+        android:paddingEnd="@dimen/sw_7dp"
+        android:paddingVertical="@dimen/sw_12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tvChat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_white_a50"
+        android:gravity="center"
+        android:paddingLeft="@dimen/sw_7dp"
+        android:paddingTop="@dimen/sw_12dp"
+        android:paddingRight="@dimen/sw_7dp"
+        android:paddingBottom="@dimen/sw_12dp"
+        android:text="@string/voiceroom_text_chat"
+        android:paddingHorizontal="@dimen/sw_7dp"
+        android:paddingVertical="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="@id/tvAll"
+        app:layout_constraintStart_toEndOf="@id/tvAll"
+        app:layout_constraintTop_toTopOf="@id/tvAll" />
+    <TextView
+        android:id="@id/tvGift"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/color_white_a50"
+        android:gravity="center"
+        android:paddingLeft="@dimen/sw_7dp"
+        android:paddingTop="@dimen/sw_12dp"
+        android:paddingRight="@dimen/sw_7dp"
+        android:paddingBottom="@dimen/sw_12dp"
+        android:text="@string/voiceroom_text_gift"
+        android:paddingHorizontal="@dimen/sw_7dp"
+        android:paddingVertical="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="@id/tvAll"
+        app:layout_constraintStart_toEndOf="@id/tvChat"
+        app:layout_constraintTop_toTopOf="@id/tvAll" />
+    <View
+        android:id="@id/bg_view_line"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@drawable/voiceroom_bg_twenty_chat_bubble"
+        android:layout_marginStart="@dimen/sw_12dp"
+        android:layout_marginEnd="@dimen/sw_12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvAll" />
+    <com.voiceroom.widgets.VoiceRoomBaseMsgAvatar
+        android:id="@id/vrVoiceRoomAvatar"
+        android:layout_width="@dimen/sw_30dp"
+        android:layout_height="@dimen/sw_30dp"
+        android:layout_marginStart="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_view_line"
+        app:layout_constraintStart_toStartOf="@id/bg_view_line"
+        app:layout_constraintTop_toTopOf="@id/bg_view_line" />
+    <com.example.common.widget.GradientMarqueeTextView
+        android:id="@id/tv_nickname"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_voice_b1b1b1"
+        android:maxWidth="@dimen/sw_70dp"
+        android:layout_marginStart="@dimen/sw_6dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_view_line"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/vrVoiceRoomAvatar"
+        app:layout_constraintTop_toTopOf="@id/bg_view_line" />
+    <TextView
+        android:id="@id/fl_bubble"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:ellipsize="end"
+        android:layout_gravity="start"
+        android:maxWidth="@dimen/sw_165dp"
+        android:maxLines="1"
+        android:layout_marginStart="@dimen/sw_4dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_view_line"
+        app:layout_constraintStart_toEndOf="@id/tv_nickname"
+        app:layout_constraintTop_toTopOf="@id/bg_view_line" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

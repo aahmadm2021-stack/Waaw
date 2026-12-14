@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/voiceroom_bg_white_a15_r12">
+  <SeekBar
+      android:id="@id/seekbar_music_progress"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@null"
+      android:paddingTop="10dp"
+      android:paddingBottom="10dp"
+      android:layout_marginBottom="22dp"
+      android:progressDrawable="@drawable/voiceroom_seekbar_music_bg"
+      android:thumb="@drawable/voiceroom_seekbar_thumb_white"
+      android:paddingVertical="10dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:gravity="start"
+      android:orientation="horizontal"
+      android:layout_marginTop="16dp"
+      android:layout_marginBottom="10dp"
+      android:paddingStart="16dp"
+      app:layout_constraintBottom_toTopOf="@id/seekbar_music_progress"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/iv_play_and_pause"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:src="@mipmap/voiceroom_control_music_play" />
+    <ImageView
+        android:id="@id/iv_play_next_music"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:src="@mipmap/voiceroom_control_music_next"
+        android:layout_marginStart="16dp" />
+    <TextView
+        android:id="@id/iv_play_mode"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:drawableBottom="@mipmap/voiceroom_control_music_loop_one"
+        android:layout_marginStart="16dp" />
+    <TextView
+        android:id="@id/iv_volume"
+        android:layout_width="38dp"
+        android:layout_height="38dp"
+        android:drawableBottom="@mipmap/voiceroom_control_music_volume"
+        android:layout_marginStart="16dp" />
+  </LinearLayout>
+  <TextView
+      android:id="@id/tv_current_progress_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10dp"
+      android:textColor="@color/white"
+      android:layout_marginTop="-6dp"
+      android:text="00:00"
+      android:layout_marginStart="16dp"
+      app:layout_constraintStart_toStartOf="@id/seekbar_music_progress"
+      app:layout_constraintTop_toBottomOf="@id/seekbar_music_progress" />
+  <TextView
+      android:id="@id/tv_total_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="10dp"
+      android:textColor="@color/white"
+      android:layout_marginTop="-6dp"
+      android:text="00:00"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintEnd_toEndOf="@id/seekbar_music_progress"
+      app:layout_constraintTop_toBottomOf="@id/seekbar_music_progress" />
+</androidx.constraintlayout.widget.ConstraintLayout>

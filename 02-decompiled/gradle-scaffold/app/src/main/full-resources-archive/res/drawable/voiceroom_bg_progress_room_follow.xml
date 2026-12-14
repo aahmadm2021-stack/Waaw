@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rotate xmlns:android="http://schemas.android.com/apk/res/android">
+  <rotate
+      android:interpolator="@android:anim/linear_interpolator"
+      android:visible="true"
+      android:drawable="@mipmap/voiceroom_icon_follow_user_progress"
+      android:fromDegrees="0"
+      android:toDegrees="100"
+      android:pivotX="50%"
+      android:pivotY="50%"
+      android:repeatCount="-1" />
+</rotate>

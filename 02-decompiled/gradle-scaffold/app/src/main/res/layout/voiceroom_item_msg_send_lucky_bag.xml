@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@mipmap/voiceroom_lucky_bag_msg_holder_bg"
+    android:layout_marginTop="@dimen/sw_8dp"
+    android:layout_marginBottom="@dimen/sw_8dp"
+    android:layout_marginVertical="@dimen/sw_8dp">
+  <ImageView
+      android:id="@id/iv_bg1"
+      android:layout_width="@dimen/sw_0dp"
+      android:layout_height="@dimen/sw_0dp"
+      android:visibility="invisible"
+      android:src="@mipmap/voiceroom_lucky_bag_msg_holder_bg1"
+      android:scaleType="centerCrop"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MoreLinesTextView
+      android:id="@id/tv_desc"
+      android:layout_width="@dimen/sw_0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:lineSpacingExtra="@dimen/sw_8dp"
+      android:textDirection="locale"
+      android:layout_marginStart="@dimen/sw_12dp"
+      android:layout_marginEnd="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/svga_lucky_bag"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintWidth_default="wrap" />
+  <ImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/sw_20dp"
+      android:layout_height="@dimen/sw_20dp"
+      app:layout_constraintStart_toStartOf="@id/tv_desc"
+      app:layout_constraintTop_toTopOf="@id/tv_desc" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/svga_lucky_bag"
+      android:layout_width="@dimen/sw_40dp"
+      android:layout_height="@dimen/sw_40dp"
+      android:layout_marginEnd="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

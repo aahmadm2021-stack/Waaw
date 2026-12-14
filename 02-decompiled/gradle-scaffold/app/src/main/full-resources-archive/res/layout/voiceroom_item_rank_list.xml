@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <TextView
+      android:id="@id/voice_room_tv_item_rank_list_position"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:text="10"
+      app:layout_constraintBottom_toBottomOf="@id/rankAvatar"
+      app:layout_constraintEnd_toStartOf="@id/rankAvatar"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/rankAvatar" />
+  <com.voiceroom.widgets.VoiceRoomBaseMsgAvatar
+      android:id="@id/rankAvatar"
+      android:layout_width="@dimen/sw_70dp"
+      android:layout_height="@dimen/sw_70dp"
+      android:layout_marginTop="@dimen/sw_7dp"
+      android:layout_marginStart="@dimen/sw_49dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/voice_room_tv_item_rank_list_nickname"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textColor="@color/white"
+      android:layout_marginTop="@dimen/sw_11dp"
+      android:layout_marginStart="8dp"
+      app:layout_constraintBottom_toTopOf="@id/voice_room_iv_item_rank_list_sex"
+      app:layout_constraintEnd_toStartOf="@id/v_item_rank_list_gold"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintStart_toEndOf="@id/rankAvatar"
+      app:layout_constraintTop_toTopOf="@id/rankAvatar"
+      app:layout_constraintWidth_default="wrap" />
+  <TextView
+      android:id="@id/voice_room_tv_item_rank_list_mystery_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textColor="@color/color_voice_242424"
+      android:visibility="gone"
+      android:layout_marginStart="8dp"
+      app:layout_constraintBottom_toBottomOf="@id/rankAvatar"
+      app:layout_constraintStart_toEndOf="@id/rankAvatar"
+      app:layout_constraintTop_toTopOf="@id/rankAvatar" />
+  <ImageView
+      android:id="@id/voice_room_iv_item_rank_list_sex"
+      android:layout_width="12dp"
+      android:layout_height="12dp"
+      android:src="@drawable/showroom_bg_selector_civ_sex"
+      android:layout_marginEnd="1dp"
+      app:layout_constraintBottom_toBottomOf="@id/voice_room_iv_item_rank_list_medal"
+      app:layout_constraintStart_toStartOf="@id/voice_room_tv_item_rank_list_nickname"
+      app:layout_constraintTop_toTopOf="@id/voice_room_iv_item_rank_list_medal" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/voice_room_iv_item_rank_list_medal"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:layout_marginStart="@dimen/sw_6dp"
+      android:layout_marginEnd="@dimen/sw_1dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/voice_room_iv_item_rank_list_sex"
+      app:layout_constraintTop_toBottomOf="@id/voice_room_tv_item_rank_list_nickname"
+      app:medal_dividerHorizontal="@dimen/sw_4dp"
+      app:medal_dividerVertical="@dimen/sw_2dp" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/voice_room_iv_item_rank_list_medal1"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:layout_marginStart="@dimen/sw_1dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/voice_room_tv_item_rank_list_nickname"
+      app:layout_constraintTop_toBottomOf="@id/voice_room_iv_item_rank_list_medal"
+      app:medal_dividerHorizontal="@dimen/sw_2dp" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/voice_room_iv_item_rank_list_medal2"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_8dp"
+      android:layout_marginStart="@dimen/sw_1dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/voice_room_tv_item_rank_list_nickname"
+      app:layout_constraintTop_toBottomOf="@id/voice_room_iv_item_rank_list_medal1"
+      app:medal_dividerHorizontal="@dimen/sw_2dp"
+      app:medal_dividerVertical="@dimen/sw_2dp" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/v_item_rank_list_gold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      android:layout_marginEnd="12dp"
+      app:layout_constraintBottom_toBottomOf="@id/rankAvatar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/rankAvatar">
+    <ImageView
+        android:id="@id/voice_room_iv_item_rank_list_gold"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:background="@mipmap/voiceroom_icon_rank_list_gold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintRight_toLeftOf="@id/voice_room_tv_item_rank_list_gold"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/voice_room_tv_item_rank_list_gold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="#ffffda6a"
+        android:layout_marginLeft="@dimen/sw_3dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintLeft_toRightOf="@id/voice_room_iv_item_rank_list_gold"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

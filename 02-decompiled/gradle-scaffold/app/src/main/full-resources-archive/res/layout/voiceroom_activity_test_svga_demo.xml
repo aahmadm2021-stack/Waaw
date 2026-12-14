@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <FrameLayout
+      android:id="@id/luckyRebateView"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_500dp"
+      android:background="@color/transparent60"
+      android:paddingTop="@dimen/sw_38dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <Button
+      android:id="@id/interrupt"
+      android:layout_width="@dimen/sw_100dp"
+      android:layout_height="@dimen/sw_50dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:background="@drawable/btn_sure_medal_wall"
+      android:text="连击中断"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/luckyRebateView" />
+  <Button
+      android:id="@id/loading"
+      android:layout_width="@dimen/sw_200dp"
+      android:layout_height="@dimen/sw_100dp"
+      android:textSize="@dimen/sw_20dp"
+      android:textColor="@color/color_white"
+      android:background="@drawable/them_gradient_button"
+      android:layout_marginBottom="@dimen/sw_80dp"
+      android:text="连击大炮"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

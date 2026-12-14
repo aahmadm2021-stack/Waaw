@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item
+      android:gravity="center"
+      android:height="@dimen/sw_15dp"
+      android:width="@dimen/sw_15dp"
+      android:drawable="@mipmap/icon_white_arrow_pointing_dow" />
+</layer-list>

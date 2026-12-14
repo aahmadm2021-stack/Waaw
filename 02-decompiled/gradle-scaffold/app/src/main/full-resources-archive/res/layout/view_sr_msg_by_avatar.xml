@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/avatar"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="@id/frame"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintEnd_toEndOf="@id/frame"
+      app:layout_constraintStart_toStartOf="@id/frame"
+      app:layout_constraintTop_toTopOf="@id/frame"
+      app:layout_constraintWidth_percent="@dimen/showroom_avatar_head_percent" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/frame"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.textview.CircleImageView
+      android:id="@id/region"
+      android:layout_width="10dp"
+      android:layout_height="10dp"
+      android:background="@drawable/bg_voice_civ_93"
+      android:padding="0.63dp"
+      android:visibility="gone"
+      app:civ_border_color="@color/color_white"
+      app:civ_border_width="0.63dp"
+      app:layout_constraintBottom_toBottomOf="@id/avatar"
+      app:layout_constraintEnd_toEndOf="@id/avatar" />
+  <TextView
+      android:id="@id/name"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:textColor="#ffffe077"
+      android:ellipsize="marquee"
+      android:gravity="center"
+      android:singleLine="true"
+      android:marqueeRepeatLimit="-1"
+      app:layout_constraintBottom_toTopOf="@id/bottom_guideline"
+      app:layout_constraintEnd_toEndOf="@id/avatar"
+      app:layout_constraintHeight_percent="0.2"
+      app:layout_constraintStart_toStartOf="@id/avatar"
+      app:layout_constraintWidth_percent="0.5" />
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/bottom_guideline"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintGuide_percent="0.91" />
+</androidx.constraintlayout.widget.ConstraintLayout>

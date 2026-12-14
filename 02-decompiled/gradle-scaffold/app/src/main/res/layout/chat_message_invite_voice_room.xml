@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/sw_238dp"
+    android:layout_height="wrap_content"
+    android:paddingLeft="@dimen/sw_12dp"
+    android:paddingTop="@dimen/sw_12dp"
+    android:paddingRight="@dimen/sw_12dp"
+    android:paddingBottom="@dimen/sw_12dp"
+    android:paddingHorizontal="@dimen/sw_12dp"
+    android:paddingVertical="@dimen/sw_12dp">
+  <com.example.common.widget.RoundImageView
+      android:id="@id/iv_cover"
+      android:layout_width="@dimen/sw_47dp"
+      android:layout_height="@dimen/sw_60dp"
+      android:background="@color/color_white"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:round_image_fill_width="true"
+      app:round_image_radius="@dimen/sw_8dp" />
+  <TextView
+      android:id="@id/tv_room_name"
+      android:layout_width="@dimen/sw_0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:singleLine="true"
+      android:textDirection="ltr"
+      android:layout_marginStart="@dimen/sw_6dp"
+      android:layout_marginEnd="@dimen/sw_12dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_invite"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_cover" />
+  <TextView
+      android:id="@id/tv_invite"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_949494"
+      android:background="@drawable/them_chat_item_room_intro_r4"
+      android:paddingLeft="@dimen/sw_2dp"
+      android:paddingTop="@dimen/sw_3dp"
+      android:paddingRight="@dimen/sw_2dp"
+      android:paddingBottom="@dimen/sw_3dp"
+      android:text="@string/text_invite_into_room"
+      android:textDirection="ltr"
+      android:paddingHorizontal="@dimen/sw_2dp"
+      android:paddingVertical="@dimen/sw_3dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_cover"
+      app:layout_constraintStart_toStartOf="@id/tv_room_name"
+      app:layout_constraintTop_toBottomOf="@id/tv_room_name" />
+  <View
+      android:id="@id/v_line"
+      android:layout_width="@dimen/sw_0dp"
+      android:layout_height="@dimen/sw_1dp"
+      android:background="#ffe4e4e4"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/iv_cover"
+      app:layout_constraintTop_toBottomOf="@id/iv_cover" />
+  <ImageView
+      android:id="@id/iv_click"
+      android:layout_width="@dimen/sw_16dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:src="@mipmap/chat_invite_click_icon"
+      app:layout_constraintBottom_toBottomOf="@id/tv_enter_room"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_enter_room" />
+  <TextView
+      android:id="@id/tv_enter_room"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:text="@string/text_see_detail"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="@id/v_line"
+      app:layout_constraintTop_toBottomOf="@id/v_line" />
+</androidx.constraintlayout.widget.ConstraintLayout>

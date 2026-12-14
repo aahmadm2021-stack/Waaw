@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="24dp"
+    android:background="@drawable/voiceroom_top_bar_ranking_bg"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp">
+  <ImageView
+      android:id="@id/iv_ranking_list"
+      android:layout_width="12dp"
+      android:layout_height="16dp"
+      android:src="@mipmap/voiceroom_rank"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.youth.banner.Banner
+      android:id="@id/banner_ranking"
+      android:layout_width="50dp"
+      android:layout_height="24dp"
+      android:layout_marginStart="2dp"
+      app:banner_auto_loop="true"
+      app:banner_loop_time="5000"
+      app:layout_constraintBottom_toBottomOf="@id/iv_ranking_list"
+      app:layout_constraintStart_toEndOf="@id/iv_ranking_list"
+      app:layout_constraintTop_toTopOf="@id/iv_ranking_list" />
+  <View
+      android:id="@id/iv_ranking_list_fg"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:visibility="visible"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

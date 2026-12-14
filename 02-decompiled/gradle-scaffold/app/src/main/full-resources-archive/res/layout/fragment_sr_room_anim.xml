@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipChildren="false">
+  <androidx.constraintlayout.widget.Guideline
+      android:id="@id/glFragmentAnimForInRoom"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:orientation="horizontal"
+      app:layout_constraintGuide_percent="0.5" />
+  <com.example.common.widget.StatusBarView
+      android:id="@id/sbvTitleBar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.showroom.widgets.trajectory_anim.ShowRoomSendGiftTrajectoryTextureView
+      android:id="@id/sendGiftFromOneToOneView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <fragment
+      android:id="@id/flFragmentAnimBatter"
+      android:name="com.showroom.ui.fragment.anim.SRBatterAnimFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_70dp"
+      app:layout_constraintTop_toBottomOf="@id/sbvTitleBar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <LinearLayout
+      android:id="@id/llFragmentAnimForGiftRepeat"
+      android:layout_width="match_parent"
+      android:layout_height="100dp"
+      android:gravity="bottom"
+      android:orientation="vertical"
+      android:clipChildren="false"
+      android:layout_marginBottom="106dp"
+      app:layout_constraintBottom_toTopOf="@id/glFragmentAnimForInRoom"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <LinearLayout
+      android:id="@id/llFragmentAnimForGift"
+      android:layout_width="match_parent"
+      android:layout_height="100dp"
+      android:gravity="top"
+      android:orientation="vertical"
+      android:clipChildren="false"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/llFragmentAnimForGiftRepeat" />
+  <fragment
+      android:id="@id/fragmentWelcome"
+      android:name="com.showroom.ui.fragment.anim.SREnterWelcomeFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/llFragmentAnimForGift" />
+  <com.example.common.widget.anim.RoomFullScreenAnimView
+      android:id="@id/resourcePlayView"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <fragment
+      android:id="@id/flFragmentAnimForGiftBySystem"
+      android:name="com.showroom.ui.fragment.anim.SRSystemAnimFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <fragment
+      android:id="@id/fragmentSendLuckyBagAnim"
+      android:name="com.showroom.ui.fragment.anim.SRSendLuckyBagAnimFragment"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <com.showroom.widgets.combo_hit_gift.SRComboHitSendGiftView
+      android:id="@id/flBottomBarGift"
+      android:layout_width="@dimen/sw_150dp"
+      android:layout_height="@dimen/sw_150dp"
+      android:layout_marginBottom="@dimen/sw_119dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <com.showroom.widgets.SRHitGiftGoldBalanceView
+      android:id="@id/hitGiftGoldBalanceView"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:layout_marginBottom="@dimen/sw_20dp"
+      app:layout_constraintBottom_toTopOf="@id/flBottomBarGift"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <fragment
+      android:id="@id/fragmentLuckyRebate"
+      android:name="com.showroom.ui.fragment.anim.SRLuckyRebateFragment"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

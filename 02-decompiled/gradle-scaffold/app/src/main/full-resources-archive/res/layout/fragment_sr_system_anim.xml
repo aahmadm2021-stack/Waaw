@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.example.common.widget.constraintLayout.AspectRatioConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:aspectRatio="1.8">
+  <View
+      android:id="@id/click_view"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginLeft="@dimen/sw_40dp"
+      android:layout_marginTop="@dimen/sw_10dp"
+      android:layout_marginRight="@dimen/sw_40dp"
+      android:layout_marginHorizontal="@dimen/sw_40dp"
+      app:layout_constraintBottom_toBottomOf="@id/vap_voice_room_system_anim"
+      app:layout_constraintDimensionRatio="750:200"
+      app:layout_constraintTop_toTopOf="@id/vap_voice_room_system_anim" />
+  <com.example.common.widget.vap.VapAnimView
+      android:id="@id/vap_voice_room_system_anim"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="750:415"
+      app:layout_constraintTop_toTopOf="parent" />
+</com.example.common.widget.constraintLayout.AspectRatioConstraintLayout>

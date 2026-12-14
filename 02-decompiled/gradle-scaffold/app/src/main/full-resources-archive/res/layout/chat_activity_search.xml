@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/color_f2f2f2">
+  <com.example.common.widget.StatusBarView
+      android:id="@id/sbv_title_bar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@color/white"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/imgTitleBack"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_24dp"
+      android:layout_marginTop="@dimen/sw_10dp"
+      android:layout_marginBottom="@dimen/sw_10dp"
+      android:src="@mipmap/icon_back_black"
+      android:layout_marginStart="@dimen/sw_16dp"
+      android:layout_marginVertical="@dimen/sw_10dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv_title_bar" />
+  <TextView
+      android:id="@id/tv_search"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textColor="@color/theme_color"
+      android:gravity="center"
+      android:paddingLeft="@dimen/sw_12dp"
+      android:paddingRight="@dimen/sw_12dp"
+      android:text="@string/search"
+      android:paddingHorizontal="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/imgTitleBack"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/imgTitleBack" />
+  <EditText
+      android:id="@id/search_input"
+      android:layout_width="@dimen/sw_0dp"
+      android:layout_height="@dimen/sw_36dp"
+      android:textColor="@color/color_b1b1b1"
+      android:textColorHint="@color/color_b1b1b1"
+      android:hint="@string/search"
+      android:paddingStart="@dimen/sw_36dp"
+      android:paddingEnd="@dimen/sw_12dp"
+      android:layout_marginStart="@dimen/sw_3dp"
+      app:layout_constraintBottom_toBottomOf="@id/imgTitleBack"
+      app:layout_constraintEnd_toStartOf="@id/tv_search"
+      app:layout_constraintStart_toEndOf="@id/imgTitleBack"
+      app:layout_constraintTop_toTopOf="@id/imgTitleBack" />
+  <View
+      android:id="@id/line"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_1dp"
+      android:layout_marginTop="@dimen/sw_10dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/imgTitleBack" />
+  <View
+      android:id="@id/title_bg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_0dp"
+      android:background="@color/white"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@drawable/bg_white_r8"
+      android:layout_marginLeft="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_12dp"
+      android:layout_marginHorizontal="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/line" />
+</androidx.constraintlayout.widget.ConstraintLayout>

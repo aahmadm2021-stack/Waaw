@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/theme_bg_page2">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:fitsSystemWindows="false"
+      app:layout_constraintBottom_toTopOf="@id/bottom_line"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/view_voice_room_agency_info_top"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:src="@mipmap/bg_agency_info_top"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.BlurView2
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="#80000000"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout
+        android:id="@id/srl_voice_room_agency_info_agency_room_list"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srlEnableLoadMore="false">
+      <androidx.core.widget.NestedScrollView
+          android:id="@id/scrollView"
+          android:layout_width="match_parent"
+          android:layout_height="wrap_content">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingTop="@dimen/sw_149dp">
+          <fragment
+              android:id="@id/agency_top"
+              android:name="com.voiceroom.ui.fragment.agency.AgencyInfoTopFragment"
+              android:layout_width="match_parent"
+              android:layout_height="wrap_content" />
+          <FrameLayout
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:background="@color/color_f2f2f2">
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@id/rv_voice_room_agency_info_agency_room_list"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_round_white_bottom_r8"
+                android:paddingBottom="@dimen/sw_12dp"
+                android:layout_marginLeft="@dimen/sw_12dp"
+                android:layout_marginRight="@dimen/sw_12dp"
+                android:layout_marginHorizontal="@dimen/sw_12dp" />
+          </FrameLayout>
+        </LinearLayout>
+      </androidx.core.widget.NestedScrollView>
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/topBar"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_88dp"
+      android:paddingTop="@dimen/sw_44dp"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageButton
+        android:id="@id/ib_voice_room_agency_info_back"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@null"
+        android:src="@mipmap/icon_voice_room_white_back"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageButton
+        android:id="@id/ib_voice_room_agency_info_notify"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@null"
+        android:visibility="gone"
+        android:src="@mipmap/voiceroom_icon_voice_room_agency_info_notify"
+        app:layout_constraintBottom_toBottomOf="@id/ib_voice_room_agency_info_back"
+        app:layout_constraintEnd_toStartOf="@id/ib_voice_room_agency_info_edit"
+        app:layout_constraintTop_toTopOf="@id/ib_voice_room_agency_info_back" />
+    <View
+        android:id="@id/img_mine_agency_un_read"
+        android:layout_width="@dimen/sw_6dp"
+        android:layout_height="@dimen/sw_6dp"
+        android:background="@drawable/bg_civ_round_red_1"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:layout_marginEnd="@dimen/sw_12dp"
+        app:layout_constraintEnd_toEndOf="@id/ib_voice_room_agency_info_notify"
+        app:layout_constraintTop_toTopOf="@id/ib_voice_room_agency_info_notify" />
+    <ImageButton
+        android:id="@id/ib_voice_room_agency_info_edit"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@null"
+        android:visibility="gone"
+        android:src="@mipmap/voiceroom_icon_voice_room_agency_info_edit"
+        app:layout_constraintBottom_toBottomOf="@id/ib_voice_room_agency_info_back"
+        app:layout_constraintEnd_toStartOf="@id/ib_voice_room_agency_info_settings"
+        app:layout_constraintTop_toTopOf="@id/ib_voice_room_agency_info_back" />
+    <ImageButton
+        android:id="@id/ib_voice_room_agency_info_settings"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@null"
+        android:src="@mipmap/voiceroom_icon_voice_room_agency_info_settings"
+        android:layout_marginEnd="@dimen/sw_6dp"
+        app:layout_constraintBottom_toBottomOf="@id/ib_voice_room_agency_info_back"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/ib_voice_room_agency_info_back" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_voice_room_agency_info_title"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:fitsSystemWindows="true"
+      app:layout_constraintTop_toTopOf="parent">
+    <TextView
+        android:id="@id/tv_voice_room_agency_info_title_name"
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:textSize="22dp"
+        android:textColor="@color/color_212125"
+        android:gravity="center"
+        android:visibility="invisible"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/img_voice_room_agency_info_title_back"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:visibility="invisible"
+        android:src="@mipmap/icon_voice_room_back"
+        android:layout_marginStart="16dp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_voice_room_agency_info_title_name"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_voice_room_agency_info_title_name" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottom_line"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

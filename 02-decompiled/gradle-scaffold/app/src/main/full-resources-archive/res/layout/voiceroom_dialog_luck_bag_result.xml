@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/iv_luck_bag_result"
+      android:layout_width="@dimen/sw_290dp"
+      android:layout_height="@dimen/sw_415dp"
+      android:src="@mipmap/bg_luck_bag_result"
+      android:scaleType="fitXY"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/svga_lucky_bag_result"
+      android:layout_width="@dimen/sw_147dp"
+      android:layout_height="@dimen/sw_147dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_luck_bag_result"
+      app:layout_constraintStart_toStartOf="@id/iv_luck_bag_result"
+      app:layout_constraintTop_toTopOf="@id/iv_luck_bag_result" />
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="#fffffb86"
+      android:gravity="center"
+      android:text="@string/voiceroom_text_lucky_bag_result_details"
+      android:lineHeight="@dimen/sw_20dp"
+      app:layout_constraintBottom_toBottomOf="@id/svga_lucky_bag_result"
+      app:layout_constraintEnd_toEndOf="@id/iv_luck_bag_result"
+      app:layout_constraintStart_toStartOf="@id/iv_luck_bag_result" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rv_lucky_bag_result_list"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginLeft="@dimen/sw_30dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_30dp"
+      android:layout_marginHorizontal="@dimen/sw_30dp"
+      app:layout_constraintBottom_toTopOf="@id/view_luck_bag_result_bottom"
+      app:layout_constraintEnd_toEndOf="@id/iv_luck_bag_result"
+      app:layout_constraintStart_toStartOf="@id/iv_luck_bag_result"
+      app:layout_constraintTop_toBottomOf="@id/svga_lucky_bag_result" />
+  <View
+      android:id="@id/view_luck_bag_result_bottom"
+      android:layout_width="@dimen/sw_278dp"
+      android:layout_height="@dimen/sw_126dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="@id/iv_luck_bag_result"
+      app:layout_constraintStart_toStartOf="@id/iv_luck_bag_result" />
+  <ImageView
+      android:id="@id/iv_luck_bag_result_avatar"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:background="@mipmap/bg_luck_bag_result_avatar"
+      android:padding="@dimen/sw_1dp"
+      android:layout_marginBottom="@dimen/sw_59dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="@id/iv_luck_bag_result"
+      app:layout_constraintStart_toStartOf="@id/iv_luck_bag_result" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_lucky_bag_result_name"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:paddingLeft="@dimen/sw_10dp"
+      android:paddingRight="@dimen/sw_10dp"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:lines="1"
+      android:paddingHorizontal="@dimen/sw_10dp"
+      app:layout_constraintEnd_toEndOf="@id/view_luck_bag_result_bottom"
+      app:layout_constraintStart_toStartOf="@id/view_luck_bag_result_bottom"
+      app:layout_constraintTop_toBottomOf="@id/iv_luck_bag_result_avatar" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_lucky_bag_result_des"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="#fffff836"
+      android:gravity="center"
+      android:paddingLeft="@dimen/sw_10dp"
+      android:paddingRight="@dimen/sw_10dp"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:maxWidth="@dimen/sw_221dp"
+      android:lines="1"
+      android:paddingHorizontal="@dimen/sw_10dp"
+      android:lineHeight="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="@id/view_luck_bag_result_bottom"
+      app:layout_constraintStart_toStartOf="@id/view_luck_bag_result_bottom"
+      app:layout_constraintTop_toBottomOf="@id/tv_lucky_bag_result_name" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_100dp">
+  <androidx.legacy.widget.Space
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_100dp"
+      app:layout_constraintTop_toTopOf="parent" />
+  <FrameLayout
+      android:id="@id/iv_click_open_layout"
+      android:layout_width="@dimen/sw_67dp"
+      android:layout_height="@dimen/sw_36dp"
+      android:background="@mipmap/voiceroom_valentines_close_bg"
+      android:layout_marginEnd="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/iv_close_view_box"
+        android:layout_width="@dimen/sw_32dp"
+        android:layout_height="@dimen/sw_32dp"
+        android:layout_gravity="end|center_vertical"
+        android:layout_marginEnd="@dimen/sw_6dp" />
+  </FrameLayout>
+  <ImageView
+      android:id="@id/iv_click_close_view"
+      android:layout_width="@dimen/sw_28dp"
+      android:layout_height="@dimen/sw_28dp"
+      android:padding="@dimen/sw_6dp"
+      android:src="@mipmap/voiceroom_valentines_close_arrow"
+      android:scaleType="fitXY"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_valentines_layout"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:layout_marginEnd="@dimen/sw_28dp"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/iv_bg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_55dp"
+        android:src="@mipmap/voiceroom_valentines_bg"
+        android:scaleType="fitXY"
+        android:layout_marginStart="@dimen/sw_50dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/iv_box"
+        android:layout_width="@dimen/sw_48dp"
+        android:layout_height="@dimen/sw_48dp"
+        android:scaleType="fitXY"
+        android:layout_marginEnd="@dimen/sw_3dp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/iv_bg" />
+    <ImageView
+        android:id="@id/iv_icon_love"
+        android:layout_width="@dimen/sw_118dp"
+        android:layout_height="@dimen/sw_100dp"
+        android:src="@mipmap/voiceroom_valentines_love"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_content"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_ffda5b"
+        android:gravity="center_horizontal"
+        android:maxLines="2"
+        android:shadowColor="#f5ff0062"
+        android:shadowRadius="4"
+        app:layout_constrainedWidth="true"
+        app:layout_constraintBottom_toTopOf="@id/cl_progress_parent"
+        app:layout_constraintEnd_toStartOf="@id/iv_box"
+        app:layout_constraintHorizontal_bias="0"
+        app:layout_constraintStart_toEndOf="@id/iv_icon_love"
+        app:layout_constraintTop_toTopOf="@id/iv_bg"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@id/cl_progress_parent"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="@id/iv_bg"
+        app:layout_constraintEnd_toStartOf="@id/iv_box"
+        app:layout_constraintStart_toEndOf="@id/iv_icon_love"
+        app:layout_constraintTop_toBottomOf="@id/tv_content">
+      <ProgressBar
+          android:id="@id/progress_bar_cp"
+          style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+          android:layout_width="match_parent"
+          android:layout_height="@dimen/sw_4dp"
+          android:progressDrawable="@drawable/voiceroom_valentines_progress"
+          android:paddingStart="0dp"
+          android:paddingEnd="0dp"
+          app:layout_constraintTop_toTopOf="parent" />
+      <TextView
+          android:id="@id/tv_current_level"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_10dp"
+          android:textColor="@color/color_ffff8bc"
+          app:layout_constraintStart_toStartOf="@id/progress_bar_cp"
+          app:layout_constraintTop_toBottomOf="@id/progress_bar_cp" />
+      <TextView
+          android:id="@id/tv_next_level"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_10dp"
+          android:textColor="@color/color_ffff8bc"
+          app:layout_constraintEnd_toEndOf="@id/progress_bar_cp"
+          app:layout_constraintTop_toBottomOf="@id/progress_bar_cp" />
+      <TextView
+          android:id="@id/tv_level_progress"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:textSize="@dimen/sw_10dp"
+          android:textColor="@color/color_ffff8bc"
+          app:layout_constraintEnd_toEndOf="@id/progress_bar_cp"
+          app:layout_constraintStart_toStartOf="@id/progress_bar_cp"
+          app:layout_constraintTop_toBottomOf="@id/progress_bar_cp" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

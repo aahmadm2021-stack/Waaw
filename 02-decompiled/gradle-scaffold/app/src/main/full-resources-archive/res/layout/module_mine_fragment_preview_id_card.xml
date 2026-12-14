@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/transparent">
+  <ImageView
+      android:id="@id/preview_ic_card"
+      android:layout_width="160dp"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/user_backpack_cute_id"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientTextView
+      android:id="@id/tv_preview_user_backpack_wear_cute_id"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:textSize="17dp"
+      android:textStyle="bold|italic"
+      android:ellipsize="marquee"
+      android:gravity="center"
+      android:visibility="gone"
+      android:textScaleX="1.5"
+      android:singleLine="true"
+      android:marqueeRepeatLimit="-1"
+      android:layoutDirection="0"
+      android:paddingStart="51dp"
+      android:paddingEnd="16dp"
+      app:center_color="@color/color_fffcf2"
+      app:color_angle="top_to_bottom"
+      app:end_color="@color/color_ffcc46"
+      app:layout_constraintBottom_toBottomOf="@id/preview_ic_card"
+      app:layout_constraintEnd_toEndOf="@id/preview_ic_card"
+      app:layout_constraintStart_toStartOf="@id/preview_ic_card"
+      app:layout_constraintTop_toTopOf="@id/preview_ic_card"
+      app:start_color="@color/color_fbdd43" />
+</androidx.constraintlayout.widget.ConstraintLayout>

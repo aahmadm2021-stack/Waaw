@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#ffffffff">
+  <RelativeLayout android:layout_width="match_parent" android:layout_height="50dp">
+    <FrameLayout
+        android:id="@id/flTitleBack"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent">
+      <ImageView
+          android:id="@id/ivTitleBack"
+          android:layout_width="24dp"
+          android:layout_height="24dp"
+          android:layout_gravity="center_vertical"
+          android:background="@mipmap/icon_back_black"
+          android:clickable="false"
+          android:layout_marginStart="18dp"
+          android:layout_marginEnd="8dp" />
+    </FrameLayout>
+    <TextView
+        android:id="@id/tvTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ff19191a"
+        android:text="Region"
+        android:layout_centerVertical="true"
+        android:layout_toEndOf="@id/flTitleBack" />
+  </RelativeLayout>
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="31dp"
+      android:background="@drawable/bg_round_all_line_a7_w1_r155"
+      android:visibility="gone"
+      android:layout_marginTop="7dp"
+      android:layout_marginBottom="7dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginEnd="16dp">
+    <EditText
+        android:id="@id/et_search"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="12sp"
+        android:textColor="#ff2d2d2d"
+        android:background="@null"
+        android:hint="Search"
+        android:layout_weight="1"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp" />
+    <ImageButton
+        android:layout_width="36dp"
+        android:layout_height="25dp"
+        android:layout_gravity="center_vertical"
+        android:background="@drawable/bg_round_all_a7_r125"
+        android:src="@mipmap/icon_pick_search"
+        android:layout_marginEnd="3dp" />
+  </LinearLayout>
+  <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_pick"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+    <com.sahooz.library.countrypicker.SideBar
+        android:id="@id/side"
+        android:layout_width="20dp"
+        android:layout_height="400dp"
+        android:layout_centerVertical="true"
+        android:layout_alignParentEnd="true"
+        app:letterColor="#ff888888"
+        app:letterSize="12sp"
+        app:selectColor="#ff33cc33" />
+    <TextView
+        android:id="@id/tv_letter"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:textSize="24sp"
+        android:textColor="#ffffffff"
+        android:gravity="center"
+        android:background="#80000000"
+        android:visibility="gone"
+        android:layout_centerInParent="true" />
+  </RelativeLayout>
+</LinearLayout>

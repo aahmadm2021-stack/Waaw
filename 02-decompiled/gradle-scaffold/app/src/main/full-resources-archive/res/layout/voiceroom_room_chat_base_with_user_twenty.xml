@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/sw_44dp">
+  <com.voiceroom.widgets.VoiceRoomBaseMsgAvatar
+      android:id="@id/vr_voice_room_avatar"
+      android:layout_width="@dimen/sw_30dp"
+      android:layout_height="@dimen/sw_30dp"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/tv_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_voice_b1b1b1"
+      android:maxWidth="@dimen/sw_70dp"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintStart_toEndOf="@id/vr_voice_room_avatar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/fl_bubble"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:ellipsize="end"
+      android:layout_gravity="start"
+      android:maxWidth="@dimen/sw_165dp"
+      android:maxLines="1"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/tv_nickname"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

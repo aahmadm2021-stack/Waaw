@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_round_white_top_r8"
+    android:paddingBottom="20dp"
+    android:paddingStart="20dp"
+    android:paddingEnd="20dp">
+  <TextView
+      android:id="@id/tvNike"
+      android:layout_width="match_parent"
+      android:layout_height="44dp"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:gravity="center"
+      android:text="@string/text_nime"
+      app:layout_constraintTop_toTopOf="parent" />
+  <EditText
+      android:id="@id/edNike"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="14dp"
+      android:textColor="@color/color_333333"
+      android:textColorHint="@color/color_b1b1b1"
+      android:gravity="start|center_vertical"
+      android:background="@drawable/bg_f2f2f2_r8"
+      android:paddingLeft="8dp"
+      android:paddingTop="10dp"
+      android:paddingRight="8dp"
+      android:paddingBottom="10dp"
+      android:layout_marginTop="10dp"
+      android:minHeight="50dp"
+      android:hint="@string/text_enter_your_nickname"
+      android:maxLength="20"
+      android:paddingHorizontal="8dp"
+      android:paddingVertical="10dp"
+      app:layout_constraintTop_toBottomOf="@id/tvNike" />
+  <TextView
+      android:id="@id/tvNikeNumber"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="@color/theme_color"
+      android:text="0/20"
+      android:layout_marginEnd="8dp"
+      app:layout_constraintBottom_toBottomOf="@id/edNike"
+      app:layout_constraintEnd_toEndOf="@id/edNike"
+      app:layout_constraintTop_toTopOf="@id/edNike" />
+  <TextView
+      android:id="@id/tvEditNike"
+      android:layout_width="match_parent"
+      android:layout_height="54dp"
+      android:textSize="18dp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:background="@drawable/bg_btn_theme_commit"
+      android:layout_marginTop="68dp"
+      android:text="@string/text_save"
+      android:layout_marginStart="26dp"
+      android:layout_marginEnd="26dp"
+      app:layout_constraintTop_toBottomOf="@id/edNike" />
+</androidx.constraintlayout.widget.ConstraintLayout>

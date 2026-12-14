@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingBottom="16dp">
+  <View
+      android:id="@id/line"
+      android:layout_width="0dp"
+      android:layout_height="1dp"
+      android:background="@color/voiceroom_white_10"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tv_nickname"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="59dp"
+      android:layout_height="59dp"
+      android:layout_marginTop="20dp"
+      android:layout_marginStart="16dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/tv_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14dp"
+      android:textColor="@color/color_white"
+      android:maxWidth="95dp"
+      android:layout_marginStart="16dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_user_id"
+      app:layout_constraintStart_toEndOf="@id/iv_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_avatar" />
+  <ImageView
+      android:id="@id/iv_sex"
+      android:layout_width="17dp"
+      android:layout_height="17dp"
+      android:src="@drawable/voiceroom_bg_selector_civ_sex"
+      android:layout_marginStart="4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_nickname"
+      app:layout_constraintStart_toEndOf="@id/tv_nickname"
+      app:layout_constraintTop_toTopOf="@id/tv_nickname" />
+  <ImageView
+      android:id="@id/iv_role"
+      android:layout_width="17dp"
+      android:layout_height="17dp"
+      android:layout_marginStart="4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_nickname"
+      app:layout_constraintStart_toEndOf="@id/iv_sex"
+      app:layout_constraintTop_toTopOf="@id/tv_nickname" />
+  <ImageView
+      android:id="@id/iv_agent"
+      style="@style/view_guild_name_icon"
+      android:layout_marginStart="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_nickname"
+      app:layout_constraintStart_toEndOf="@id/iv_role"
+      app:layout_constraintTop_toTopOf="@id/tv_nickname" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_agent"
+      style="@style/view_guild_name_text"
+      android:text="公会名字"
+      app:layout_constraintBottom_toBottomOf="@id/iv_agent"
+      app:layout_constraintRight_toRightOf="@id/iv_agent"
+      app:layout_constraintTop_toTopOf="@id/iv_agent"
+      app:textBold="true" />
+  <com.example.common.widget.UserIdView
+      android:id="@id/tv_user_id"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:gradient_cute_with="24dp"
+      app:gradient_item_padding="4dp"
+      app:gradient_text_size="14dp"
+      app:layout_constraintBottom_toTopOf="@id/medal_view_level"
+      app:layout_constraintStart_toStartOf="@id/tv_nickname"
+      app:layout_constraintTop_toBottomOf="@id/tv_nickname" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/medal_view_level"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="4dp"
+      android:layout_marginEnd="36dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tv_user_id"
+      app:layout_constraintTop_toBottomOf="@id/tv_user_id"
+      app:medal_dividerHorizontal="8dp"
+      app:medal_dividerVertical="4dp"
+      app:medal_max_lines="1" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/medal_view_nameplate"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="4dp"
+      android:layout_marginEnd="36dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tv_nickname"
+      app:layout_constraintTop_toBottomOf="@id/medal_view_level"
+      app:medal_dividerHorizontal="4dp"
+      app:medal_dividerVertical="4dp"
+      app:medal_max_lines="1" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/medal_view_square_medal"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="4dp"
+      android:layout_marginEnd="36dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="@id/tv_nickname"
+      app:layout_constraintTop_toBottomOf="@id/medal_view_nameplate"
+      app:layout_goneMarginTop="5dp"
+      app:medal_dividerHorizontal="8dp"
+      app:medal_dividerVertical="4dp"
+      app:medal_max_lines="1" />
+  <ImageView
+      android:id="@id/iv_on_mic"
+      android:layout_width="17dp"
+      android:layout_height="17dp"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_user_id"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_user_id" />
+</androidx.constraintlayout.widget.ConstraintLayout>

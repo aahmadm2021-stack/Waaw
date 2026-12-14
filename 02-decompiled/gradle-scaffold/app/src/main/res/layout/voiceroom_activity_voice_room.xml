@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <fragment
+      android:id="@id/voice_room_background_fragment"
+      android:name="com.voiceroom.ui.fragment.voiceroombackground.VoiceRoomBackgroundFragment"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent" />
+  <fragment
+      android:id="@id/voice_room_fragment"
+      android:name="com.voiceroom.ui.fragment.VoiceRoomTopBarFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <fragment
+      android:id="@id/fl_voice_room_fragment_by_mic"
+      android:name="com.voiceroom.ui.fragment.VoiceRoomSeatWrapperFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toBottomOf="@id/voice_room_fragment" />
+  <fragment
+      android:id="@id/fl_voice_room_fragment_by_chat"
+      android:name="com.voiceroom.ui.fragment.chat.VoiceRoomShrinkChatMsgFragment"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toTopOf="@id/fl_voice_room_fragment_by_bottom_bar"
+      app:layout_constraintTop_toBottomOf="@id/fl_voice_room_fragment_by_mic" />
+  <fragment
+      android:id="@id/fl_voice_room_fragment_by_bottom_bar"
+      android:name="com.voiceroom.ui.fragment.VoiceRoomBottomBarFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="4dp"
+      app:layout_constraintBottom_toBottomOf="parent" />
+  <fragment
+      android:id="@id/voice_room_barrage_fragment"
+      android:name="com.voiceroom.ui.fragment.VoiceRoomBarrageFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="20dp"
+      app:layout_constraintTop_toBottomOf="@id/voice_room_fragment" />
+  <FrameLayout
+      android:id="@id/voice_room_floating_button"
+      android:layout_width="wrap_content"
+      android:layout_height="0dp"
+      app:layout_constraintBottom_toTopOf="@id/fl_voice_room_fragment_by_bottom_bar"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/fl_voice_room_fragment_by_mic" />
+  <fragment
+      android:id="@id/fl_voice_room_fragment_by_anim"
+      android:name="com.voiceroom.ui.fragment.VoiceRoomAnimFragment"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="visible" />
+</androidx.constraintlayout.widget.ConstraintLayout>

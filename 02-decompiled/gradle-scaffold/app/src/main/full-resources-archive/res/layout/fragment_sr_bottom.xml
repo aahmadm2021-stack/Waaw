@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/color_a10_black"
+    android:clipChildren="false">
+  <LinearLayout
+      android:id="@id/llChat"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_32dp"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:background="@drawable/bg_sr_round_translate_a10"
+      android:paddingStart="@dimen/sw_12dp"
+      android:layout_marginStart="@dimen/sw_10dp"
+      app:layout_constraintBottom_toBottomOf="@id/svgaSendGift"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/svgaSendGift">
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textColor="@color/color_white"
+        android:text="@string/showroom_text_say_something"
+        android:singleLine="true"
+        android:layout_weight="1" />
+    <ImageView
+        android:id="@id/ivChatEmoji"
+        android:layout_width="@dimen/sw_32dp"
+        android:layout_height="match_parent"
+        android:src="@mipmap/icon_sr_emoticons"
+        android:scaleType="centerInside"
+        android:layout_marginStart="@dimen/sw_10dp" />
+  </LinearLayout>
+  <ImageView
+      android:id="@id/ivInteraction"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:background="@drawable/icon_sr_interaction_mode"
+      android:visibility="gone"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/svgaSendGift"
+      app:layout_constraintStart_toEndOf="@id/llChat"
+      app:layout_constraintTop_toTopOf="@id/svgaSendGift" />
+  <TextView
+      android:id="@id/tvInteraction"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_8dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/chat_unread_red_point"
+      android:paddingLeft="@dimen/sw_3dp"
+      android:paddingTop="@dimen/sw_2dp"
+      android:paddingRight="@dimen/sw_3dp"
+      android:paddingBottom="@dimen/sw_2dp"
+      android:layout_marginTop="@dimen/_sw_8dp"
+      android:minWidth="@dimen/sw_16dp"
+      android:text="9"
+      android:layout_marginEnd="@dimen/_sw_3dp"
+      android:paddingHorizontal="@dimen/sw_3dp"
+      android:paddingVertical="@dimen/sw_2dp"
+      app:layout_constraintEnd_toEndOf="@id/ivInteraction"
+      app:layout_constraintTop_toTopOf="@id/ivInteraction" />
+  <ImageView
+      android:id="@id/ivBeauty"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:visibility="gone"
+      android:src="@mipmap/icon_sr_beauty"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/svgaSendGift"
+      app:layout_constraintStart_toEndOf="@id/ivInteraction"
+      app:layout_constraintTop_toTopOf="@id/svgaSendGift" />
+  <ImageView
+      android:id="@id/ivFun"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:src="@mipmap/icon_sr_bottom_system"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/svgaSendGift"
+      app:layout_constraintStart_toEndOf="@id/ivBeauty"
+      app:layout_constraintTop_toTopOf="@id/svgaSendGift" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/svgaSendGift"
+      android:layout_width="@dimen/sw_50dp"
+      android:layout_height="@dimen/sw_50dp"
+      android:visibility="visible"
+      android:layout_marginEnd="@dimen/sw_16dp"
+      app:clearsAfterDetached="true"
+      app:layout_constraintBottom_toTopOf="@id/bottomLine"
+      app:layout_constraintEnd_toEndOf="parent" />
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottomLine"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

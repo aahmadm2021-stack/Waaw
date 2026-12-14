@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:paddingTop="6dp"
+    android:paddingBottom="6dp"
+    android:clipChildren="false"
+    android:clipToPadding="false"
+    android:paddingVertical="6dp">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/bg_view"
+      android:layout_width="wrap_content"
+      android:layout_height="52dp"
+      android:background="@drawable/voiceroom_bg_mini_float_room"
+      android:paddingLeft="6dp"
+      android:paddingRight="6dp"
+      android:elevation="3dp"
+      android:paddingHorizontal="6dp">
+    <ImageView
+        android:id="@id/iv_avatar"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:foreground="@drawable/bg_voice_mimi_avatar_float"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_close_room"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/vwv_voice"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+        app:layout_constraintEnd_toEndOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="@id/iv_avatar" />
+    <ImageView
+        android:id="@id/iv_close_room"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:paddingLeft="6dp"
+        android:paddingRight="6dp"
+        android:src="@mipmap/voiceroom_float_view_close"
+        android:scaleType="center"
+        android:paddingHorizontal="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/iv_avatar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

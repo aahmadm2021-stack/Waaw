@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_44dp"
+    android:background="@drawable/bg_luck_bag_result_list_item"
+    android:layout_marginBottom="@dimen/sw_6dp">
+  <ImageView
+      android:id="@id/iv_luck_bag_result_item_avatar"
+      android:layout_width="@dimen/sw_30dp"
+      android:layout_height="@dimen/sw_30dp"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_luck_bag_result_item_nike"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="#fffffb86"
+      android:maxWidth="@dimen/sw_83dp"
+      android:layout_marginStart="@dimen/sw_8dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_luck_bag_result_item_id"
+      app:layout_constraintStart_toEndOf="@id/iv_luck_bag_result_item_avatar"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_luck_bag_result_item_id"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textColor="@color/white"
+      android:layout_marginStart="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toEndOf="@id/iv_luck_bag_result_item_avatar"
+      app:layout_constraintTop_toBottomOf="@id/tv_luck_bag_result_item_nike" />
+  <ImageView
+      android:id="@id/iv_luck_bag_result_item_icon"
+      android:layout_width="@dimen/sw_16dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:layout_marginEnd="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/tv_luck_bag_result_item_des"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_luck_bag_result_item_des"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="#ffffb627"
+      android:maxWidth="@dimen/sw_69dp"
+      android:layout_marginEnd="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

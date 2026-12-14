@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/sw_307dp"
+    android:layout_height="wrap_content">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_root"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_435dp"
+      android:background="@mipmap/bg_voice_room_medals"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/iv_medals_avatar"
+        android:layout_width="@dimen/sw_68dp"
+        android:layout_height="@dimen/sw_68dp"
+        android:background="@drawable/bg_civ_stroke_d5b269"
+        android:layout_marginTop="@dimen/sw_40dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.MarqueeTextView
+        android:id="@id/tv_medals_nike"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginTop="@dimen/sw_8dp"
+        android:maxWidth="@dimen/sw_72dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_medals_avatar" />
+    <TextView
+        android:id="@id/tv_medals_tip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginTop="@dimen/sw_20dp"
+        android:text="@string/voiceroom_text_medal"
+        android:layout_marginStart="@dimen/sw_20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_medals_nike" />
+    <com.example.common.widget.GradientTextView
+        android:id="@id/tv_medals_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_c7b08e"
+        android:layout_marginStart="@dimen/sw_20dp"
+        android:layout_marginEnd="@dimen/sw_20dp"
+        app:center_color="#fff3b300"
+        app:end_color="#fffefea3"
+        app:layout_constraintBottom_toBottomOf="@id/tv_medals_tip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tv_medals_tip"
+        app:start_color="#fffefea3" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_voice_room_medals_list"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/sw_12dp"
+        android:layout_marginRight="@dimen/sw_12dp"
+        android:layout_marginBottom="@dimen/sw_6dp"
+        android:layout_marginHorizontal="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_medals_tip" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <ImageView
+      android:id="@id/close"
+      android:layout_width="40dp"
+      android:layout_height="40dp"
+      android:layout_marginTop="@dimen/sw_10dp"
+      android:src="@mipmap/icon_voice_room_pk_ranking_del"
+      android:scaleType="centerInside"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/cl_root" />
+</androidx.constraintlayout.widget.ConstraintLayout>

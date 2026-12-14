@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/theme_bg_page2">
+  <View
+      android:id="@id/bg_top"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_120dp"
+      android:background="@drawable/bg_white_r8"
+      android:layout_marginLeft="@dimen/sw_10dp"
+      android:layout_marginTop="12dp"
+      android:layout_marginRight="@dimen/sw_10dp"
+      android:layout_marginHorizontal="@dimen/sw_10dp"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_user_details_week_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:layout_marginTop="26dp"
+      android:text="@string/voiceroom_invitations_this_week"
+      android:layout_marginStart="16dp"
+      app:layout_constraintStart_toStartOf="@id/bg_top"
+      app:layout_constraintTop_toTopOf="@id/bg_top" />
+  <TextView
+      android:id="@id/tv_user_details_week"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="24dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:layout_marginStart="12dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_user_details_week_tip"
+      app:layout_constraintStart_toEndOf="@id/tv_user_details_week_tip"
+      app:layout_constraintTop_toTopOf="@id/tv_user_details_week_tip" />
+  <TextView
+      android:id="@id/tv_user_details_total_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14dp"
+      android:textColor="#ffafb1b3"
+      android:layout_marginTop="14dp"
+      android:text="@string/voiceroom_invitations_this_total"
+      app:layout_constraintStart_toStartOf="@id/tv_user_details_week_tip"
+      app:layout_constraintTop_toBottomOf="@id/tv_user_details_week_tip" />
+  <TextView
+      android:id="@id/tv_user_details_total"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="24dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      app:layout_constraintStart_toStartOf="@id/tv_user_details_total_tip"
+      app:layout_constraintTop_toBottomOf="@id/tv_user_details_total_tip" />
+  <TextView
+      android:id="@id/tv_user_details_month_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="14dp"
+      android:textColor="#ffafb1b3"
+      android:text="@string/voiceroom_invitations_this_month"
+      android:layout_marginEnd="@dimen/sw_18dp"
+      app:layout_constraintEnd_toEndOf="@id/bg_top"
+      app:layout_constraintTop_toTopOf="@id/tv_user_details_total_tip" />
+  <TextView
+      android:id="@id/tv_user_details_month"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="24dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      app:layout_constraintStart_toStartOf="@id/tv_user_details_month_tip"
+      app:layout_constraintTop_toBottomOf="@id/tv_user_details_month_tip" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_invite_users"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@drawable/bg_white_r8"
+      android:padding="@dimen/sw_12dp"
+      android:layout_marginLeft="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_12dp"
+      android:layout_marginHorizontal="@dimen/sw_12dp"
+      app:layout_constraintTop_toBottomOf="@id/bg_top">
+    <View
+        android:id="@id/view_user_details"
+        android:layout_width="4dp"
+        android:layout_height="14dp"
+        android:background="@drawable/theme_color_btn"
+        android:layout_marginTop="24dp" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_333333"
+        android:text="@string/voiceroom_invited_users"
+        android:layout_marginStart="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/view_user_details"
+        app:layout_constraintStart_toStartOf="@id/view_user_details"
+        app:layout_constraintTop_toTopOf="@id/view_user_details" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_content_bottom"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@drawable/bg_white_r8"
+      android:padding="@dimen/sw_12dp"
+      android:layout_marginLeft="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_12dp"
+      android:layout_marginHorizontal="@dimen/sw_12dp"
+      app:layout_constraintTop_toBottomOf="@id/cl_invite_users">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_333333"
+        android:layout_marginTop="16dp"
+        android:text="@string/voiceroom_user"
+        app:layout_constraintStart_toStartOf="parent" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_333333"
+        android:layout_marginTop="16dp"
+        android:text="@string/voiceroom_time"
+        app:layout_constraintEnd_toEndOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.scwang.smart.refresh.layout.SmartRefreshLayout
+      android:id="@id/srl_user_details"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="10dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/cl_content_bottom">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rv_user_details"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+  </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

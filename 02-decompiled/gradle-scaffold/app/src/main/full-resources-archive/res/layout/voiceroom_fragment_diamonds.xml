@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_mywallet_page">
+  <com.example.common.widget.StatusBarView
+      android:id="@id/sbv_voice_room_wallet_bar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/bg_wallet_top"
+      android:adjustViewBounds="true"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_diamond"
+      android:layout_width="@dimen/sw_30dp"
+      android:layout_height="@dimen/sw_30dp"
+      android:layout_marginTop="@dimen/sw_171dp"
+      android:src="@mipmap/icon_wallet_green_diamond"
+      android:layout_marginStart="@dimen/sw_26dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_voice_room_diamond"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_24dp"
+      android:textStyle="bold"
+      android:textColor="#ff40efff"
+      android:layout_marginStart="@dimen/sw_14dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_diamond"
+      app:layout_constraintStart_toEndOf="@id/iv_diamond"
+      app:layout_constraintTop_toTopOf="@id/iv_diamond" />
+  <ImageView
+      android:id="@id/iv_dollar"
+      android:layout_width="@dimen/sw_30dp"
+      android:layout_height="@dimen/sw_18dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:src="@mipmap/icon_wallet_green_dollar"
+      app:layout_constraintEnd_toEndOf="@id/iv_diamond"
+      app:layout_constraintStart_toStartOf="@id/iv_diamond"
+      app:layout_constraintTop_toBottomOf="@id/iv_diamond" />
+  <TextView
+      android:id="@id/tv_voice_room_diamond_dollar"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_24dp"
+      android:textStyle="bold"
+      android:textColor="#ffa3ff40"
+      android:layout_marginStart="@dimen/sw_14dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_dollar"
+      app:layout_constraintStart_toEndOf="@id/iv_dollar"
+      app:layout_constraintTop_toTopOf="@id/iv_dollar" />
+  <ImageView
+      android:id="@id/img_gold_icon"
+      android:layout_width="@dimen/sw_100dp"
+      android:layout_height="@dimen/sw_100dp"
+      android:visibility="visible"
+      android:layout_marginTop="@dimen/sw_129dp"
+      android:layout_marginBottom="-20dp"
+      android:src="@mipmap/ic_wallet_diamond_icon"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rv_voice_room_diamond_top_up_list"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/sw_18dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_diamond_dollar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

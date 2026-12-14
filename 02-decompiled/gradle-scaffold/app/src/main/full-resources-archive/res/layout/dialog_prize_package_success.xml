@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <ImageView
+      android:id="@id/imgPrizePackageBg"
+      android:layout_width="match_parent"
+      android:layout_height="308dp"
+      android:background="@mipmap/icon_prize_package_bg"
+      android:layout_marginStart="52dp"
+      android:layout_marginEnd="52dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tvPrizePackageTitle"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="20dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_FFFFFF"
+      android:gravity="center"
+      android:text="@string/text_prize_congratulations_get"
+      android:shadowColor="#ffe05418"
+      android:shadowDx="8"
+      android:shadowDy="10"
+      android:shadowRadius="10"
+      android:layout_marginStart="62dp"
+      android:layout_marginEnd="62dp"
+      app:layout_constraintBottom_toTopOf="@id/viewGold"
+      app:layout_constraintTop_toTopOf="@id/imgPrizePackageBg" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/viewGold"
+      android:layout_width="100dp"
+      android:layout_height="100dp"
+      android:background="@mipmap/icon_prize_package_gold"
+      android:layout_marginTop="82dp"
+      app:layout_constraintEnd_toStartOf="@id/viewMatch"
+      app:layout_constraintStart_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/imgPrizePackageBg">
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="12dp"
+        android:src="@mipmap/icon_prize_package_gold_number"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="@color/color_FFFFFF"
+        android:gravity="center"
+        android:layout_marginTop="66dp"
+        android:text="@string/text_gold_coins"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tvGold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="@color/color_FFFFFF"
+        android:gravity="center"
+        android:layout_marginBottom="3dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/viewMatch"
+      android:layout_width="100dp"
+      android:layout_height="100dp"
+      android:background="@mipmap/icon_prize_package_gold"
+      android:layout_marginStart="20dp"
+      app:layout_constraintEnd_toStartOf="parent"
+      app:layout_constraintStart_toEndOf="@id/viewGold"
+      app:layout_constraintTop_toTopOf="@id/viewGold">
+    <ImageView
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="12dp"
+        android:src="@mipmap/icon_prize_package_math"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="@color/color_FFFFFF"
+        android:gravity="center"
+        android:layout_marginTop="66dp"
+        android:text="@string/text_match_card"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tvMathCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="@color/color_FFFFFF"
+        android:gravity="center"
+        android:layout_marginBottom="3dp"
+        app:layout_constraintBottom_toBottomOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <FrameLayout
+      android:id="@id/flOk"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:background="@mipmap/icon_prize_package_go"
+      android:layout_marginBottom="20dp"
+      android:layout_marginStart="72dp"
+      android:layout_marginEnd="72dp"
+      app:layout_constraintBottom_toBottomOf="@id/imgPrizePackageBg" />
+  <TextView
+      android:id="@id/tvPrizePackagePrice"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="18dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_FFFFFF"
+      android:gravity="center"
+      android:layout_marginTop="14dp"
+      android:text="@string/text_ok"
+      app:layout_constraintEnd_toEndOf="@id/flOk"
+      app:layout_constraintStart_toStartOf="@id/flOk"
+      app:layout_constraintTop_toTopOf="@id/flOk" />
+</androidx.constraintlayout.widget.ConstraintLayout>

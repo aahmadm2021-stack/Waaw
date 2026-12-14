@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_dialog_edit_user_info">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/topCl"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_44dp"
+      app:layout_constraintTop_toTopOf="parent">
+    <TextView
+        android:id="@id/mTvDismiss"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="@color/black"
+        android:gravity="center_vertical"
+        android:text="@string/text_Cancel"
+        android:paddingStart="@dimen/sw_10dp"
+        app:layout_constraintStart_toStartOf="parent" />
+    <TextView
+        android:id="@id/mTvCommit"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_179995"
+        android:gravity="center_vertical"
+        android:text="@string/text_Confirm"
+        android:paddingEnd="@dimen/sw_10dp"
+        app:layout_constraintEnd_toEndOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <RadioGroup
+      android:id="@id/radioGroup"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_35dp"
+      android:orientation="horizontal"
+      android:paddingLeft="@dimen/sw_18dp"
+      android:paddingRight="@dimen/sw_18dp"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:paddingHorizontal="@dimen/sw_18dp"
+      app:layout_constraintTop_toBottomOf="@id/topCl">
+    <RadioButton
+        android:id="@id/startText"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        android:textColor="@color/selector_two_date_tab_color"
+        android:gravity="center"
+        android:background="@drawable/selector_two_date_tab_indicator"
+        android:checked="true"
+        android:button="@null"
+        android:layout_weight="1" />
+    <TextView
+        android:id="@id/toText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14dp"
+        android:textColor="@color/color_333333"
+        android:layout_marginLeft="@dimen/sw_12dp"
+        android:layout_marginRight="@dimen/sw_12dp"
+        android:text="@string/choose_date_to"
+        android:layout_marginHorizontal="@dimen/sw_12dp" />
+    <RadioButton
+        android:id="@id/endText"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="18dp"
+        android:textStyle="bold"
+        android:textColor="@color/selector_two_date_tab_color"
+        android:gravity="center"
+        android:background="@drawable/selector_two_date_tab_indicator"
+        android:button="@null"
+        android:layout_weight="1" />
+  </RadioGroup>
+  <FrameLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_18dp"
+      app:layout_constraintTop_toBottomOf="@id/radioGroup">
+    <com.example.common.widget.DateView
+        android:id="@id/startDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:dateType="startDate" />
+    <com.example.common.widget.DateView
+        android:id="@id/endDate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:visibility="invisible"
+        app:dateType="endDate" />
+  </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

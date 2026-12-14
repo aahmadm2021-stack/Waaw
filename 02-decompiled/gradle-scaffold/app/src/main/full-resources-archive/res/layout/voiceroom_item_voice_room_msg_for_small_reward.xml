@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_round_black_r8_a10"
+    android:padding="@dimen/sw_8dp"
+    android:layout_marginTop="@dimen/sw_8dp"
+    android:layout_marginBottom="@dimen/sw_8dp"
+    android:minHeight="@dimen/sw_40dp"
+    android:layout_marginVertical="@dimen/sw_8dp">
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_white"
+      android:maxWidth="@dimen/sw_82dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_win"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="#ffffb627"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:text="@string/text_lucky_gift_holder_win"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_nickname" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_coin"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="#ffffb627"
+      android:maxWidth="@dimen/sw_100dp"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_win"
+      app:layout_constraintStart_toEndOf="@id/tv_win"
+      app:layout_constraintTop_toTopOf="@id/tv_win" />
+  <TextView
+      android:id="@id/tv_lucky_gift"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_white"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_win"
+      app:layout_constraintStart_toEndOf="@id/tv_coin"
+      app:layout_constraintTop_toTopOf="@id/tv_win" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,1965 @@
+// Consolidated R8/ProGuard Obfuscated Classes — Group [g-m] (part 7)
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rcdynqst.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.JSONException;
+import com.alibaba.fastjson.serializer.SerializerFeature;
+import java.io.IOException;
+import java.io.Writer;
+
+/* JADX INFO: compiled from: SerializeWriter.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public final class rcdynqst extends Writer {
+
+    /* JADX INFO: renamed from: icdkqoxt, reason: collision with root package name */
+    public static final int f١٠٦١٢icdkqoxt;
+
+    /* JADX INFO: renamed from: myweqsfj, reason: collision with root package name */
+    public static final ThreadLocal<char[]> f١٠٦١٣myweqsfj = new ThreadLocal<>();
+
+    /* JADX INFO: renamed from: rmkwqpsb, reason: collision with root package name */
+    public static final int f١٠٦١٤rmkwqpsb;
+
+    /* JADX INFO: renamed from: adhwqgfj, reason: collision with root package name */
+    public final int f١٠٦١٥adhwqgfj;
+
+    /* JADX INFO: renamed from: cdhnwfbx, reason: collision with root package name */
+    public char f١٠٦١٦cdhnwfbx;
+
+    /* JADX INFO: renamed from: cmdkheqj, reason: collision with root package name */
+    public boolean f١٠٦١٧cmdkheqj;
+
+    /* JADX INFO: renamed from: ihpsofjb, reason: collision with root package name */
+    public boolean f١٠٦١٨ihpsofjb;
+
+    /* JADX INFO: renamed from: ikhwpfjl, reason: collision with root package name */
+    public final Writer f١٠٦١٩ikhwpfjl;
+
+    /* JADX INFO: renamed from: ircmdwst, reason: collision with root package name */
+    public boolean f١٠٦٢٠ircmdwst;
+
+    /* JADX INFO: renamed from: irdyhqob, reason: collision with root package name */
+    public boolean f١٠٦٢١irdyhqob;
+
+    /* JADX INFO: renamed from: ivramyku, reason: collision with root package name */
+    public int f١٠٦٢٢ivramyku;
+
+    /* JADX INFO: renamed from: rachnptu, reason: collision with root package name */
+    public final int f١٠٦٢٣rachnptu;
+
+    /* JADX INFO: renamed from: rayksgxt, reason: collision with root package name */
+    public char[] f١٠٦٢٤rayksgxt;
+
+    /* JADX INFO: renamed from: rcmdsgjl, reason: collision with root package name */
+    public long f١٠٦٢٥rcmdsgjl;
+
+    /* JADX INFO: renamed from: rmdnweqx, reason: collision with root package name */
+    public boolean f١٠٦٢٦rmdnweqx;
+
+    /* JADX INFO: renamed from: rmykpgbt, reason: collision with root package name */
+    public boolean f١٠٦٢٧rmykpgbt;
+
+    /* JADX INFO: renamed from: vrdkhpbx, reason: collision with root package name */
+    public boolean f١٠٦٢٨vrdkhpbx;
+
+    /* JADX INFO: renamed from: vrmdykex, reason: collision with root package name */
+    public boolean f١٠٦٢٩vrmdykex;
+
+    /* JADX INFO: renamed from: vryhnwqf, reason: collision with root package name */
+    public boolean f١٠٦٣٠vryhnwqf;
+
+    static {
+        int i;
+        new ThreadLocal();
+        f١٠٦١٢icdkqoxt = 131072;
+        try {
+            String strIvramyku = cyhsgfjx.adhwqgfj.ivramyku("fastjson.serializer_buffer_threshold");
+            if (strIvramyku != null && strIvramyku.length() > 0 && (i = Integer.parseInt(strIvramyku)) >= 64 && i <= 65536) {
+                f١٠٦١٢icdkqoxt = i * 1024;
+            }
+        } catch (Throwable unused) {
+        }
+        f١٠٦١٤rmkwqpsb = SerializerFeature.UseSingleQuotes.f٥٣٥٠rayksgxt | SerializerFeature.BrowserCompatible.f٥٣٥٠rayksgxt | SerializerFeature.PrettyFormat.f٥٣٥٠rayksgxt | SerializerFeature.WriteEnumUsingToString.f٥٣٥٠rayksgxt | SerializerFeature.WriteNonStringValueAsString.f٥٣٥٠rayksgxt | SerializerFeature.WriteSlashAsSpecial.f٥٣٥٠rayksgxt | SerializerFeature.IgnoreErrorGetter.f٥٣٥٠rayksgxt | SerializerFeature.WriteClassName.f٥٣٥٠rayksgxt | SerializerFeature.NotWriteDefaultValue.f٥٣٥٠rayksgxt;
+    }
+
+    public rcdynqst() {
+        this((Writer) null);
+    }
+
+    public final void adhwqgfj(int i) {
+        int i2 = this.f١٠٦٢٣rachnptu;
+        if (i2 != -1 && i >= i2) {
+            throw new JSONException("serialize exceeded MAX_OUTPUT_LENGTH=" + i2 + ", minimumCapacity=" + i);
+        }
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        int length = cArr.length + (cArr.length >> 1) + 1;
+        if (length >= i) {
+            i = length;
+        }
+        char[] cArr2 = new char[i];
+        System.arraycopy(cArr, 0, cArr2, 0, this.f١٠٦٢٢ivramyku);
+        if (this.f١٠٦٢٤rayksgxt.length < f١٠٦١٢icdkqoxt) {
+            ThreadLocal<char[]> threadLocal = f١٠٦١٣myweqsfj;
+            char[] cArr3 = (char[]) threadLocal.get();
+            if (cArr3 == null || cArr3.length < this.f١٠٦٢٤rayksgxt.length) {
+                threadLocal.set(this.f١٠٦٢٤rayksgxt);
+            }
+        }
+        this.f١٠٦٢٤rayksgxt = cArr2;
+    }
+
+    public final void ameqpsol(CharSequence charSequence) {
+        String string = charSequence == null ? "null" : charSequence.toString();
+        write(string, 0, string.length());
+    }
+
+    public final /* bridge */ /* synthetic */ Writer append(CharSequence charSequence) throws IOException {
+        ameqpsol(charSequence);
+        return this;
+    }
+
+    public final void close() {
+        if (this.f١٠٦١٩ikhwpfjl != null && this.f١٠٦٢٢ivramyku > 0) {
+            flush();
+        }
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        if (cArr.length <= f١٠٦١٢icdkqoxt) {
+            f١٠٦١٣myweqsfj.set(cArr);
+        }
+        this.f١٠٦٢٤rayksgxt = null;
+    }
+
+    public final void cmhnepox() {
+        write("null");
+    }
+
+    public final void cmkwpsfu(String str) {
+        if (this.f١٠٦٢٩vrmdykex) {
+            rhqgofbl(str);
+        } else {
+            imynpbxt(str, (char) 0);
+        }
+    }
+
+    public final void cmykqsjt(byte[] bArr) {
+        int length = (bArr.length * 2) + this.f١٠٦٢٢ivramyku + 3;
+        if (length > this.f١٠٦٢٤rayksgxt.length) {
+            adhwqgfj(length);
+        }
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        int i = this.f١٠٦٢٢ivramyku;
+        int i2 = i + 1;
+        this.f١٠٦٢٢ivramyku = i2;
+        cArr[i] = 'x';
+        this.f١٠٦٢٢ivramyku = i + 2;
+        cArr[i2] = '\'';
+        for (byte b : bArr) {
+            int i3 = (b & 255) >> 4;
+            int i4 = b & 15;
+            char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+            int i5 = this.f١٠٦٢٢ivramyku;
+            int i6 = i5 + 1;
+            this.f١٠٦٢٢ivramyku = i6;
+            int i7 = 55;
+            cArr2[i5] = (char) (i3 + (i3 < 10 ? 48 : 55));
+            this.f١٠٦٢٢ivramyku = i5 + 2;
+            if (i4 < 10) {
+                i7 = 48;
+            }
+            cArr2[i6] = (char) (i4 + i7);
+        }
+        char[] cArr3 = this.f١٠٦٢٤rayksgxt;
+        int i8 = this.f١٠٦٢٢ivramyku;
+        this.f١٠٦٢٢ivramyku = i8 + 1;
+        cArr3[i8] = '\'';
+    }
+
+    public final void flush() {
+        Writer writer = this.f١٠٦١٩ikhwpfjl;
+        if (writer == null) {
+            return;
+        }
+        try {
+            writer.write(this.f١٠٦٢٤rayksgxt, 0, this.f١٠٦٢٢ivramyku);
+            writer.flush();
+            this.f١٠٦٢٢ivramyku = 0;
+        } catch (IOException e) {
+            throw new JSONException(e.getMessage(), e);
+        }
+    }
+
+    public final void icmdnblx(SerializerFeature serializerFeature) {
+        ivmyhnfx(0, serializerFeature.f٥٣٥٠rayksgxt);
+    }
+
+    /* JADX WARN: Code duplicated, block: B:161:0x02fe  */
+    /* JADX WARN: Code duplicated, block: B:58:0x0151  */
+    public final void imynpbxt(String str, char c) {
+        int i;
+        if (str == null) {
+            cmhnepox();
+            if (c != 0) {
+                write(c);
+                return;
+            }
+            return;
+        }
+        int length = str.length();
+        int i2 = this.f١٠٦٢٢ivramyku + length;
+        int i3 = i2 + 2;
+        if (c != 0) {
+            i3 = i2 + 3;
+        }
+        char c2 = '>';
+        if (i3 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(34);
+                int i4 = 0;
+                while (i4 < str.length()) {
+                    char cCharAt = str.charAt(i4);
+                    if (rmykpgbt(SerializerFeature.BrowserSecure) && (cCharAt == '(' || cCharAt == ')' || cCharAt == '<' || cCharAt == c2)) {
+                        write(92);
+                        write(117);
+                        char[] cArr = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        write(cArr[(cCharAt >>> '\f') & 15]);
+                        write(cArr[(cCharAt >>> '\b') & 15]);
+                        write(cArr[(cCharAt >>> 4) & 15]);
+                        write(cArr[cCharAt & 15]);
+                    } else if (!rmykpgbt(SerializerFeature.BrowserCompatible)) {
+                        byte[] bArr = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                        if ((cCharAt >= bArr.length || bArr[cCharAt] == 0) && !(cCharAt == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                            write(cCharAt);
+                        } else {
+                            write(92);
+                            if (bArr[cCharAt] == 4) {
+                                write(117);
+                                char[] cArr2 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                                write(cArr2[(cCharAt >>> '\f') & 15]);
+                                write(cArr2[(cCharAt >>> '\b') & 15]);
+                                write(cArr2[(cCharAt >>> 4) & 15]);
+                                write(cArr2[cCharAt & 15]);
+                            } else {
+                                write(cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt]);
+                            }
+                        }
+                    } else if (cCharAt == '\b' || cCharAt == '\f' || cCharAt == '\n' || cCharAt == '\r' || cCharAt == '\t' || cCharAt == '\"' || cCharAt == '/' || cCharAt == '\\') {
+                        write(92);
+                        write(cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt]);
+                    } else if (cCharAt < ' ') {
+                        write(92);
+                        write(117);
+                        write(48);
+                        write(48);
+                        char[] cArr3 = cyhsgfjx.adhwqgfj.f٩٢٧٧cmdkheqj;
+                        int i5 = cCharAt * 2;
+                        write(cArr3[i5]);
+                        write(cArr3[i5 + 1]);
+                    } else if (cCharAt >= 127) {
+                        write(92);
+                        write(117);
+                        char[] cArr4 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        write(cArr4[(cCharAt >>> '\f') & 15]);
+                        write(cArr4[(cCharAt >>> '\b') & 15]);
+                        write(cArr4[(cCharAt >>> 4) & 15]);
+                        write(cArr4[cCharAt & 15]);
+                    } else {
+                        write(cCharAt);
+                    }
+                    i4++;
+                    c2 = '>';
+                }
+                write(34);
+                if (c != 0) {
+                    write(c);
+                    return;
+                }
+                return;
+            }
+            adhwqgfj(i3);
+        }
+        int i6 = this.f١٠٦٢٢ivramyku;
+        int i7 = i6 + 1;
+        int i8 = i7 + length;
+        char[] cArr5 = this.f١٠٦٢٤rayksgxt;
+        cArr5[i6] = '\"';
+        int i9 = 0;
+        str.getChars(0, length, cArr5, i7);
+        this.f١٠٦٢٢ivramyku = i3;
+        int i10 = -1;
+        if (rmykpgbt(SerializerFeature.BrowserCompatible)) {
+            for (int i11 = i7; i11 < i8; i11++) {
+                char c3 = this.f١٠٦٢٤rayksgxt[i11];
+                if (c3 == '\"' || c3 == '/' || c3 == '\\' || c3 == '\b' || c3 == '\f' || c3 == '\n' || c3 == '\r' || c3 == '\t') {
+                    i3++;
+                } else {
+                    if (c3 < ' ' || c3 >= 127) {
+                        i3 += 5;
+                    }
+                }
+                i10 = i11;
+            }
+            if (i3 > this.f١٠٦٢٤rayksgxt.length) {
+                adhwqgfj(i3);
+            }
+            this.f١٠٦٢٢ivramyku = i3;
+            while (i10 >= i7) {
+                char[] cArr6 = this.f١٠٦٢٤rayksgxt;
+                char c4 = cArr6[i10];
+                if (c4 == '\b' || c4 == '\f' || c4 == '\n' || c4 == '\r' || c4 == '\t') {
+                    int i12 = i10 + 1;
+                    System.arraycopy(cArr6, i12, cArr6, i10 + 2, (i8 - i10) - 1);
+                    char[] cArr7 = this.f١٠٦٢٤rayksgxt;
+                    cArr7[i10] = '\\';
+                    cArr7[i12] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c4];
+                } else {
+                    if (c4 == '\"' || c4 == '/' || c4 == '\\') {
+                        int i13 = i10 + 1;
+                        System.arraycopy(cArr6, i13, cArr6, i10 + 2, (i8 - i10) - 1);
+                        char[] cArr8 = this.f١٠٦٢٤rayksgxt;
+                        cArr8[i10] = '\\';
+                        cArr8[i13] = c4;
+                    } else {
+                        if (c4 < ' ') {
+                            int i14 = i10 + 1;
+                            System.arraycopy(cArr6, i14, cArr6, i10 + 6, (i8 - i10) - 1);
+                            char[] cArr9 = this.f١٠٦٢٤rayksgxt;
+                            cArr9[i10] = '\\';
+                            cArr9[i14] = 'u';
+                            cArr9[i10 + 2] = '0';
+                            cArr9[i10 + 3] = '0';
+                            char[] cArr10 = cyhsgfjx.adhwqgfj.f٩٢٧٧cmdkheqj;
+                            int i15 = c4 * 2;
+                            cArr9[i10 + 4] = cArr10[i15];
+                            cArr9[i10 + 5] = cArr10[i15 + 1];
+                        } else if (c4 >= 127) {
+                            int i16 = i10 + 1;
+                            System.arraycopy(cArr6, i16, cArr6, i10 + 6, (i8 - i10) - 1);
+                            char[] cArr11 = this.f١٠٦٢٤rayksgxt;
+                            cArr11[i10] = '\\';
+                            cArr11[i16] = 'u';
+                            char[] cArr12 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                            cArr11[i10 + 2] = cArr12[(c4 >>> '\f') & 15];
+                            cArr11[i10 + 3] = cArr12[(c4 >>> '\b') & 15];
+                            cArr11[i10 + 4] = cArr12[(c4 >>> 4) & 15];
+                            cArr11[i10 + 5] = cArr12[c4 & 15];
+                        }
+                        i8 += 5;
+                    }
+                    i10--;
+                }
+                i8++;
+                i10--;
+            }
+            if (c == 0) {
+                this.f١٠٦٢٤rayksgxt[this.f١٠٦٢٢ivramyku - 1] = '\"';
+                return;
+            }
+            char[] cArr13 = this.f١٠٦٢٤rayksgxt;
+            int i17 = this.f١٠٦٢٢ivramyku;
+            cArr13[i17 - 2] = '\"';
+            cArr13[i17 - 1] = c;
+            return;
+        }
+        char c5 = 0;
+        int i18 = -1;
+        int i19 = -1;
+        int i20 = i7;
+        while (i20 < i8) {
+            char c6 = this.f١٠٦٢٤rayksgxt[i20];
+            if (c6 < ']') {
+                i = i20;
+                if ((c6 < '@' && (this.f١٠٦٢٥rcmdsgjl & (1 << c6)) != 0) || c6 == '\\') {
+                    i9++;
+                    if (c6 == '(' || c6 == ')' || c6 == '<' || c6 == '>') {
+                        i3 += 4;
+                    } else {
+                        byte[] bArr2 = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                        if (c6 < bArr2.length && bArr2[c6] == 4) {
+                            i3 += 4;
+                        }
+                    }
+                    c5 = c6;
+                    if (i18 == -1) {
+                        i18 = i;
+                        i19 = i18;
+                    } else {
+                        i19 = i;
+                    }
+                }
+            } else if (c6 < 127 || !(c6 == 8232 || c6 == 8233 || c6 < 160)) {
+                i = i20;
+            } else {
+                if (i18 == -1) {
+                    i18 = i20;
+                }
+                i9++;
+                i3 += 4;
+                i19 = i20;
+                i = i19;
+                c5 = c6;
+            }
+            i20 = i + 1;
+        }
+        if (i9 > 0) {
+            int i21 = i3 + i9;
+            if (i21 > this.f١٠٦٢٤rayksgxt.length) {
+                adhwqgfj(i21);
+            }
+            this.f١٠٦٢٢ivramyku = i21;
+            if (i9 == 1) {
+                if (c5 == 8232) {
+                    int i22 = i19 + 1;
+                    char[] cArr14 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr14, i22, cArr14, i19 + 6, (i8 - i19) - 1);
+                    char[] cArr15 = this.f١٠٦٢٤rayksgxt;
+                    cArr15[i19] = '\\';
+                    cArr15[i22] = 'u';
+                    cArr15[i19 + 2] = '2';
+                    cArr15[i19 + 3] = '0';
+                    cArr15[i19 + 4] = '2';
+                    cArr15[i19 + 5] = '8';
+                } else if (c5 == 8233) {
+                    int i23 = i19 + 1;
+                    char[] cArr16 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr16, i23, cArr16, i19 + 6, (i8 - i19) - 1);
+                    char[] cArr17 = this.f١٠٦٢٤rayksgxt;
+                    cArr17[i19] = '\\';
+                    cArr17[i23] = 'u';
+                    cArr17[i19 + 2] = '2';
+                    cArr17[i19 + 3] = '0';
+                    cArr17[i19 + 4] = '2';
+                    cArr17[i19 + 5] = '9';
+                } else if (c5 == '(' || c5 == ')' || c5 == '<' || c5 == '>') {
+                    int i24 = i19 + 1;
+                    char[] cArr18 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr18, i24, cArr18, i19 + 6, (i8 - i19) - 1);
+                    char[] cArr19 = this.f١٠٦٢٤rayksgxt;
+                    cArr19[i19] = '\\';
+                    cArr19[i24] = 'u';
+                    char[] cArr20 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                    cArr19[i19 + 2] = cArr20[(c5 >>> '\f') & 15];
+                    cArr19[i19 + 3] = cArr20[(c5 >>> '\b') & 15];
+                    cArr19[i19 + 4] = cArr20[(c5 >>> 4) & 15];
+                    cArr19[i19 + 5] = cArr20[c5 & 15];
+                } else {
+                    byte[] bArr3 = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                    if (c5 >= bArr3.length || bArr3[c5] != 4) {
+                        int i25 = i19 + 1;
+                        char[] cArr21 = this.f١٠٦٢٤rayksgxt;
+                        System.arraycopy(cArr21, i25, cArr21, i19 + 2, (i8 - i19) - 1);
+                        char[] cArr22 = this.f١٠٦٢٤rayksgxt;
+                        cArr22[i19] = '\\';
+                        cArr22[i25] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c5];
+                    } else {
+                        int i26 = i19 + 1;
+                        char[] cArr23 = this.f١٠٦٢٤rayksgxt;
+                        System.arraycopy(cArr23, i26, cArr23, i19 + 6, (i8 - i19) - 1);
+                        char[] cArr24 = this.f١٠٦٢٤rayksgxt;
+                        cArr24[i19] = '\\';
+                        cArr24[i26] = 'u';
+                        char[] cArr25 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        cArr24[i19 + 2] = cArr25[(c5 >>> '\f') & 15];
+                        cArr24[i19 + 3] = cArr25[(c5 >>> '\b') & 15];
+                        cArr24[i19 + 4] = cArr25[(c5 >>> 4) & 15];
+                        cArr24[i19 + 5] = cArr25[c5 & 15];
+                    }
+                }
+            } else if (i9 > 1) {
+                for (int i27 = i18 - i7; i27 < str.length(); i27++) {
+                    char cCharAt2 = str.charAt(i27);
+                    if (this.f١٠٦٢٠ircmdwst) {
+                        if (cCharAt2 != '(' && cCharAt2 != ')') {
+                            if (cCharAt2 == '<' || cCharAt2 == '>') {
+                            }
+                        }
+                        char[] cArr26 = this.f١٠٦٢٤rayksgxt;
+                        cArr26[i18] = '\\';
+                        cArr26[i18 + 1] = 'u';
+                        char[] cArr27 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        cArr26[i18 + 2] = cArr27[(cCharAt2 >>> '\f') & 15];
+                        cArr26[i18 + 3] = cArr27[(cCharAt2 >>> '\b') & 15];
+                        int i28 = i18 + 5;
+                        cArr26[i18 + 4] = cArr27[(cCharAt2 >>> 4) & 15];
+                        i18 += 6;
+                        cArr26[i28] = cArr27[cCharAt2 & 15];
+                    }
+                    byte[] bArr4 = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                    if ((cCharAt2 >= bArr4.length || bArr4[cCharAt2] == 0) && !(cCharAt2 == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                        if (cCharAt2 == 8232 || cCharAt2 == 8233) {
+                            char[] cArr28 = this.f١٠٦٢٤rayksgxt;
+                            cArr28[i18] = '\\';
+                            cArr28[i18 + 1] = 'u';
+                            char[] cArr29 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                            cArr28[i18 + 2] = cArr29[(cCharAt2 >>> '\f') & 15];
+                            cArr28[i18 + 3] = cArr29[(cCharAt2 >>> '\b') & 15];
+                            int i29 = i18 + 5;
+                            cArr28[i18 + 4] = cArr29[(cCharAt2 >>> 4) & 15];
+                            i18 += 6;
+                            cArr28[i29] = cArr29[cCharAt2 & 15];
+                        } else {
+                            this.f١٠٦٢٤rayksgxt[i18] = cCharAt2;
+                            i18++;
+                        }
+                    } else {
+                        char[] cArr30 = this.f١٠٦٢٤rayksgxt;
+                        int i30 = i18 + 1;
+                        cArr30[i18] = '\\';
+                        if (bArr4[cCharAt2] == 4) {
+                            cArr30[i30] = 'u';
+                            char[] cArr31 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                            cArr30[i18 + 2] = cArr31[(cCharAt2 >>> '\f') & 15];
+                            cArr30[i18 + 3] = cArr31[(cCharAt2 >>> '\b') & 15];
+                            int i31 = i18 + 5;
+                            cArr30[i18 + 4] = cArr31[(cCharAt2 >>> 4) & 15];
+                            i18 += 6;
+                            cArr30[i31] = cArr31[cCharAt2 & 15];
+                        } else {
+                            i18 += 2;
+                            cArr30[i30] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt2];
+                        }
+                    }
+                }
+            }
+        }
+        if (c == 0) {
+            this.f١٠٦٢٤rayksgxt[this.f١٠٦٢٢ivramyku - 1] = '\"';
+            return;
+        }
+        char[] cArr32 = this.f١٠٦٢٤rayksgxt;
+        int i32 = this.f١٠٦٢٢ivramyku;
+        cArr32[i32 - 2] = '\"';
+        cArr32[i32 - 1] = c;
+    }
+
+    public final void imynwpfb(String str, int i, char c) {
+        if (i == Integer.MIN_VALUE || !this.f١٠٦٢١irdyhqob) {
+            write(c);
+            rcmdsgjl(str);
+            irayejlu(i);
+            return;
+        }
+        int iAdhwqgfj = i < 0 ? cyhsgfjx.adhwqgfj.adhwqgfj(-i) + 1 : cyhsgfjx.adhwqgfj.adhwqgfj(i);
+        int length = str.length();
+        int i2 = this.f١٠٦٢٢ivramyku + length + 4 + iAdhwqgfj;
+        if (i2 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(c);
+                rcmdsgjl(str);
+                irayejlu(i);
+                return;
+            }
+            adhwqgfj(i2);
+        }
+        int i3 = this.f١٠٦٢٢ivramyku;
+        this.f١٠٦٢٢ivramyku = i2;
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        cArr[i3] = c;
+        int i4 = i3 + length;
+        cArr[i3 + 1] = this.f١٠٦١٦cdhnwfbx;
+        str.getChars(0, length, cArr, i3 + 2);
+        char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+        cArr2[i4 + 2] = this.f١٠٦١٦cdhnwfbx;
+        cArr2[i4 + 3] = ':';
+        cyhsgfjx.adhwqgfj.rayksgxt(cArr2, i, this.f١٠٦٢٢ivramyku);
+    }
+
+    public final void irayejlu(int i) {
+        if (i == Integer.MIN_VALUE) {
+            write("-2147483648");
+            return;
+        }
+        int iAdhwqgfj = i < 0 ? cyhsgfjx.adhwqgfj.adhwqgfj(-i) + 1 : cyhsgfjx.adhwqgfj.adhwqgfj(i);
+        int i2 = this.f١٠٦٢٢ivramyku + iAdhwqgfj;
+        if (i2 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                char[] cArr = new char[iAdhwqgfj];
+                cyhsgfjx.adhwqgfj.rayksgxt(cArr, i, iAdhwqgfj);
+                write(cArr, 0, iAdhwqgfj);
+                return;
+            }
+            adhwqgfj(i2);
+        }
+        cyhsgfjx.adhwqgfj.rayksgxt(this.f١٠٦٢٤rayksgxt, i, i2);
+        this.f١٠٦٢٢ivramyku = i2;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public final void ircmdwst(double d, boolean z) throws IllegalArgumentException {
+        if (Double.isNaN(d) || Double.isInfinite(d)) {
+            cmhnepox();
+            return;
+        }
+        int i = this.f١٠٦٢٢ivramyku + 24;
+        if (i > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                char[] cArr = new char[24];
+                String str = new String(cArr, 0, cyhsgfjx.cmdkheqj.vmkneqpo(d, cArr, 0));
+                write(str, 0, str.length());
+                if (z && rmykpgbt(SerializerFeature.WriteClassName)) {
+                    write(68);
+                    return;
+                }
+                return;
+            }
+            adhwqgfj(i);
+        }
+        this.f١٠٦٢٢ivramyku += cyhsgfjx.cmdkheqj.vmkneqpo(d, this.f١٠٦٢٤rayksgxt, this.f١٠٦٢٢ivramyku);
+        if (z && rmykpgbt(SerializerFeature.WriteClassName)) {
+            write(68);
+        }
+    }
+
+    public final boolean irdyhqob(int i) {
+        return (i & this.f١٠٦١٥adhwqgfj) != 0;
+    }
+
+    public final void ivhgbltu(char c, String str, String str2) {
+        if (!this.f١٠٦٢١irdyhqob) {
+            write(c);
+            rcmdsgjl(str);
+            if (str2 == null) {
+                cmhnepox();
+                return;
+            } else {
+                cmkwpsfu(str2);
+                return;
+            }
+        }
+        if (this.f١٠٦٢٩vrmdykex) {
+            write(c);
+            rcmdsgjl(str);
+            if (str2 == null) {
+                cmhnepox();
+                return;
+            } else {
+                cmkwpsfu(str2);
+                return;
+            }
+        }
+        if (!rmykpgbt(SerializerFeature.BrowserCompatible)) {
+            keqpflxu(c, str, str2);
+            return;
+        }
+        write(c);
+        imynpbxt(str, ':');
+        imynpbxt(str2, (char) 0);
+    }
+
+    public final void ivmyhnfx(int i, int i2) {
+        if ((i & i2) == 0 && (this.f١٠٦١٥adhwqgfj & i2) == 0) {
+            cmhnepox();
+            return;
+        }
+        int i3 = SerializerFeature.WriteMapNullValue.f٥٣٥٠rayksgxt;
+        if ((i & i3) != 0 && (i & (~i3) & SerializerFeature.f٥٣٣٧keqpflxu) == 0) {
+            cmhnepox();
+            return;
+        }
+        if (i2 == SerializerFeature.WriteNullListAsEmpty.f٥٣٥٠rayksgxt) {
+            write("[]");
+            return;
+        }
+        if (i2 == SerializerFeature.WriteNullStringAsEmpty.f٥٣٥٠rayksgxt) {
+            cmkwpsfu("");
+            return;
+        }
+        if (i2 == SerializerFeature.WriteNullBooleanAsFalse.f٥٣٥٠rayksgxt) {
+            write("false");
+        } else if (i2 == SerializerFeature.WriteNullNumberAsZero.f٥٣٥٠rayksgxt) {
+            write(48);
+        } else {
+            cmhnepox();
+        }
+    }
+
+    /* JADX WARN: Code duplicated, block: B:54:0x00df  */
+    public final void keqpflxu(char c, String str, String str2) {
+        int i;
+        int i2;
+        char c2;
+        char c3;
+        int i3;
+        int length = str.length();
+        int i4 = this.f١٠٦٢٢ivramyku;
+        if (str2 == null) {
+            i = length + 8 + i4;
+            i2 = 4;
+        } else {
+            int length2 = str2.length();
+            i = i4 + length + length2 + 6;
+            i2 = length2;
+        }
+        int i5 = 0;
+        if (i > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(c);
+                imynpbxt(str, ':');
+                imynpbxt(str2, (char) 0);
+                return;
+            }
+            adhwqgfj(i);
+        }
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        int i6 = this.f١٠٦٢٢ivramyku;
+        cArr[i6] = c;
+        int i7 = i6 + 2;
+        int i8 = i7 + length;
+        char c4 = '\"';
+        cArr[i6 + 1] = '\"';
+        str.getChars(0, length, cArr, i7);
+        this.f١٠٦٢٢ivramyku = i;
+        char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+        cArr2[i8] = '\"';
+        int i9 = i8 + 2;
+        cArr2[i8 + 1] = ':';
+        char c5 = 'u';
+        if (str2 == null) {
+            cArr2[i9] = 'n';
+            cArr2[i8 + 3] = 'u';
+            cArr2[i8 + 4] = 'l';
+            cArr2[i8 + 5] = 'l';
+            return;
+        }
+        int i10 = i8 + 3;
+        cArr2[i9] = '\"';
+        int i11 = i10 + i2;
+        str2.getChars(0, i2, cArr2, i10);
+        int i12 = -1;
+        int i13 = -1;
+        int i14 = -1;
+        char c6 = 0;
+        int i15 = i10;
+        while (true) {
+            c2 = c5;
+            c3 = c4;
+            if (i15 >= i11) {
+                break;
+            }
+            char c7 = this.f١٠٦٢٤rayksgxt[i15];
+            if (c7 >= ']') {
+                if (c7 < 127 || !(c7 == 8232 || c7 == 8233 || c7 < 160)) {
+                    i3 = i12;
+                } else {
+                    if (i13 == i12) {
+                        i13 = i15;
+                    }
+                    i5++;
+                    i += 4;
+                    i3 = i12;
+                    i14 = i15;
+                    c6 = c7;
+                }
+            } else if ((c7 >= '@' || (this.f١٠٦٢٥rcmdsgjl & (1 << c7)) == 0) && c7 != '\\') {
+                i3 = -1;
+            } else {
+                i5++;
+                if (c7 == '(' || c7 == ')' || c7 == '<' || c7 == '>') {
+                    i += 4;
+                } else {
+                    byte[] bArr = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                    if (c7 < bArr.length && bArr[c7] == 4) {
+                        i += 4;
+                    }
+                }
+                i3 = -1;
+                if (i13 == -1) {
+                    i13 = i15;
+                    i14 = i13;
+                } else {
+                    i14 = i15;
+                }
+                c6 = c7;
+            }
+            i15++;
+            c5 = c2;
+            i12 = i3;
+            c4 = c3;
+        }
+        if (i5 > 0) {
+            int i16 = i + i5;
+            if (i16 > this.f١٠٦٢٤rayksgxt.length) {
+                adhwqgfj(i16);
+            }
+            this.f١٠٦٢٢ivramyku = i16;
+            if (i5 == 1) {
+                if (c6 == 8232) {
+                    int i17 = i14 + 1;
+                    char[] cArr3 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr3, i17, cArr3, i14 + 6, (i11 - i14) - 1);
+                    char[] cArr4 = this.f١٠٦٢٤rayksgxt;
+                    cArr4[i14] = '\\';
+                    cArr4[i17] = c2;
+                    cArr4[i14 + 2] = '2';
+                    cArr4[i14 + 3] = '0';
+                    cArr4[i14 + 4] = '2';
+                    cArr4[i14 + 5] = '8';
+                } else if (c6 == 8233) {
+                    int i18 = i14 + 1;
+                    char[] cArr5 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr5, i18, cArr5, i14 + 6, (i11 - i14) - 1);
+                    char[] cArr6 = this.f١٠٦٢٤rayksgxt;
+                    cArr6[i14] = '\\';
+                    cArr6[i18] = c2;
+                    cArr6[i14 + 2] = '2';
+                    cArr6[i14 + 3] = '0';
+                    cArr6[i14 + 4] = '2';
+                    cArr6[i14 + 5] = '9';
+                } else if (c6 == '(' || c6 == ')' || c6 == '<' || c6 == '>') {
+                    int i19 = i14 + 1;
+                    char[] cArr7 = this.f١٠٦٢٤rayksgxt;
+                    System.arraycopy(cArr7, i19, cArr7, i14 + 6, (i11 - i14) - 1);
+                    char[] cArr8 = this.f١٠٦٢٤rayksgxt;
+                    cArr8[i14] = '\\';
+                    cArr8[i19] = c2;
+                    char[] cArr9 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                    cArr8[i14 + 2] = cArr9[(c6 >>> '\f') & 15];
+                    cArr8[i14 + 3] = cArr9[(c6 >>> '\b') & 15];
+                    cArr8[i14 + 4] = cArr9[(c6 >>> 4) & 15];
+                    cArr8[i14 + 5] = cArr9[c6 & 15];
+                } else {
+                    byte[] bArr2 = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                    if (c6 >= bArr2.length || bArr2[c6] != 4) {
+                        int i20 = i14 + 1;
+                        char[] cArr10 = this.f١٠٦٢٤rayksgxt;
+                        System.arraycopy(cArr10, i20, cArr10, i14 + 2, (i11 - i14) - 1);
+                        char[] cArr11 = this.f١٠٦٢٤rayksgxt;
+                        cArr11[i14] = '\\';
+                        cArr11[i20] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c6];
+                    } else {
+                        int i21 = i14 + 1;
+                        char[] cArr12 = this.f١٠٦٢٤rayksgxt;
+                        System.arraycopy(cArr12, i21, cArr12, i14 + 6, (i11 - i14) - 1);
+                        char[] cArr13 = this.f١٠٦٢٤rayksgxt;
+                        cArr13[i14] = '\\';
+                        cArr13[i21] = c2;
+                        char[] cArr14 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        cArr13[i14 + 2] = cArr14[(c6 >>> '\f') & 15];
+                        cArr13[i14 + 3] = cArr14[(c6 >>> '\b') & 15];
+                        cArr13[i14 + 4] = cArr14[(c6 >>> 4) & 15];
+                        cArr13[i14 + 5] = cArr14[c6 & 15];
+                    }
+                }
+            } else if (i5 > 1) {
+                for (int i22 = i13 - i10; i22 < str2.length(); i22++) {
+                    char cCharAt = str2.charAt(i22);
+                    if (this.f١٠٦٢٠ircmdwst) {
+                        if (cCharAt != '(' && cCharAt != ')') {
+                            if (cCharAt == '<' || cCharAt == '>') {
+                            }
+                        }
+                        char[] cArr15 = this.f١٠٦٢٤rayksgxt;
+                        cArr15[i13] = '\\';
+                        cArr15[i13 + 1] = c2;
+                        char[] cArr16 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        cArr15[i13 + 2] = cArr16[(cCharAt >>> '\f') & 15];
+                        cArr15[i13 + 3] = cArr16[(cCharAt >>> '\b') & 15];
+                        int i23 = i13 + 5;
+                        cArr15[i13 + 4] = cArr16[(cCharAt >>> 4) & 15];
+                        i13 += 6;
+                        cArr15[i23] = cArr16[cCharAt & 15];
+                    }
+                    byte[] bArr3 = cyhsgfjx.adhwqgfj.f٩٢٨٢ivramyku;
+                    if ((cCharAt < bArr3.length && bArr3[cCharAt] != 0) || (cCharAt == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                        char[] cArr17 = this.f١٠٦٢٤rayksgxt;
+                        int i24 = i13 + 1;
+                        cArr17[i13] = '\\';
+                        if (bArr3[cCharAt] == 4) {
+                            cArr17[i24] = c2;
+                            char[] cArr18 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                            cArr17[i13 + 2] = cArr18[(cCharAt >>> '\f') & 15];
+                            cArr17[i13 + 3] = cArr18[(cCharAt >>> '\b') & 15];
+                            int i25 = i13 + 5;
+                            cArr17[i13 + 4] = cArr18[(cCharAt >>> 4) & 15];
+                            i13 += 6;
+                            cArr17[i25] = cArr18[cCharAt & 15];
+                        } else {
+                            i13 += 2;
+                            cArr17[i24] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt];
+                        }
+                    } else if (cCharAt == 8232 || cCharAt == 8233) {
+                        char[] cArr19 = this.f١٠٦٢٤rayksgxt;
+                        cArr19[i13] = '\\';
+                        cArr19[i13 + 1] = c2;
+                        char[] cArr20 = cyhsgfjx.adhwqgfj.f٩٢٧٨cmnpsoju;
+                        cArr19[i13 + 2] = cArr20[(cCharAt >>> '\f') & 15];
+                        cArr19[i13 + 3] = cArr20[(cCharAt >>> '\b') & 15];
+                        int i26 = i13 + 5;
+                        cArr19[i13 + 4] = cArr20[(cCharAt >>> 4) & 15];
+                        i13 += 6;
+                        cArr19[i26] = cArr20[cCharAt & 15];
+                    } else {
+                        this.f١٠٦٢٤rayksgxt[i13] = cCharAt;
+                        i13++;
+                    }
+                }
+            }
+        }
+        this.f١٠٦٢٤rayksgxt[this.f١٠٦٢٢ivramyku - 1] = c3;
+    }
+
+    public final void myweqsfj(char c, String str, long j) {
+        if (j == Long.MIN_VALUE || !this.f١٠٦٢١irdyhqob || irdyhqob(SerializerFeature.BrowserCompatible.f٥٣٥٠rayksgxt)) {
+            write(c);
+            rcmdsgjl(str);
+            rcwepsjb(j);
+            return;
+        }
+        int iIkhwpfjl = j < 0 ? cyhsgfjx.adhwqgfj.ikhwpfjl(-j) + 1 : cyhsgfjx.adhwqgfj.ikhwpfjl(j);
+        int length = str.length();
+        int i = this.f١٠٦٢٢ivramyku + length + 4 + iIkhwpfjl;
+        if (i > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(c);
+                rcmdsgjl(str);
+                rcwepsjb(j);
+                return;
+            }
+            adhwqgfj(i);
+        }
+        int i2 = this.f١٠٦٢٢ivramyku;
+        this.f١٠٦٢٢ivramyku = i;
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        cArr[i2] = c;
+        int i3 = i2 + length;
+        cArr[i2 + 1] = this.f١٠٦١٦cdhnwfbx;
+        str.getChars(0, length, cArr, i2 + 2);
+        char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+        cArr2[i3 + 2] = this.f١٠٦١٦cdhnwfbx;
+        cArr2[i3 + 3] = ':';
+        cyhsgfjx.adhwqgfj.ameqpsol(j, this.f١٠٦٢٢ivramyku, cArr2);
+    }
+
+    public final void rachnptu(byte[] bArr) {
+        if (irdyhqob(SerializerFeature.WriteClassName.f٥٣٥٠rayksgxt)) {
+            cmykqsjt(bArr);
+            return;
+        }
+        int length = bArr.length;
+        boolean z = this.f١٠٦٢٩vrmdykex;
+        char c = z ? '\'' : '\"';
+        if (length == 0) {
+            write(z ? "''" : "\"\"");
+            return;
+        }
+        char[] cArr = cyhsgfjx.adhwqgfj.f٩٢٨٩vryhnwqf;
+        int i = (length / 3) * 3;
+        int i2 = length - 1;
+        int i3 = this.f١٠٦٢٢ivramyku;
+        int i4 = (((i2 / 3) + 1) << 2) + i3;
+        int i5 = i4 + 2;
+        if (i5 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(c);
+                int i6 = 0;
+                while (i6 < i) {
+                    int i7 = i6 + 2;
+                    int i8 = ((bArr[i6 + 1] & 255) << 8) | ((bArr[i6] & 255) << 16);
+                    i6 += 3;
+                    int i9 = i8 | (bArr[i7] & 255);
+                    write(cArr[(i9 >>> 18) & 63]);
+                    write(cArr[(i9 >>> 12) & 63]);
+                    write(cArr[(i9 >>> 6) & 63]);
+                    write(cArr[i9 & 63]);
+                }
+                int i10 = length - i;
+                if (i10 > 0) {
+                    int i11 = ((bArr[i] & 255) << 10) | (i10 == 2 ? (bArr[i2] & 255) << 2 : 0);
+                    write(cArr[i11 >> 12]);
+                    write(cArr[(i11 >>> 6) & 63]);
+                    write(i10 == 2 ? cArr[i11 & 63] : '=');
+                    write(61);
+                }
+                write(c);
+                return;
+            }
+            adhwqgfj(i5);
+        }
+        this.f١٠٦٢٢ivramyku = i5;
+        int i12 = i3 + 1;
+        this.f١٠٦٢٤rayksgxt[i3] = c;
+        int i13 = 0;
+        while (i13 < i) {
+            int i14 = i13 + 2;
+            int i15 = ((bArr[i13 + 1] & 255) << 8) | ((bArr[i13] & 255) << 16);
+            i13 += 3;
+            int i16 = i15 | (bArr[i14] & 255);
+            char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+            cArr2[i12] = cArr[(i16 >>> 18) & 63];
+            cArr2[i12 + 1] = cArr[(i16 >>> 12) & 63];
+            int i17 = i12 + 3;
+            cArr2[i12 + 2] = cArr[(i16 >>> 6) & 63];
+            i12 += 4;
+            cArr2[i17] = cArr[i16 & 63];
+        }
+        int i18 = length - i;
+        if (i18 > 0) {
+            int i19 = ((bArr[i] & 255) << 10) | (i18 == 2 ? (bArr[i2] & 255) << 2 : 0);
+            char[] cArr3 = this.f١٠٦٢٤rayksgxt;
+            cArr3[i4 - 3] = cArr[i19 >> 12];
+            cArr3[i4 - 2] = cArr[(i19 >>> 6) & 63];
+            cArr3[i4 - 1] = i18 == 2 ? cArr[i19 & 63] : '=';
+            cArr3[i4] = '=';
+        }
+        this.f١٠٦٢٤rayksgxt[i4 + 1] = c;
+    }
+
+    public final void rayksgxt() {
+        long j;
+        int i = this.f١٠٦١٥adhwqgfj;
+        boolean z = (SerializerFeature.QuoteFieldNames.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢١irdyhqob = z;
+        boolean z2 = (SerializerFeature.UseSingleQuotes.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢٩vrmdykex = z2;
+        this.f١٠٦١٧cmdkheqj = (SerializerFeature.SortField.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢٦rmdnweqx = (SerializerFeature.DisableCircularReferenceDetect.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢٧rmykpgbt = (SerializerFeature.BeanToArray.f٥٣٥٠rayksgxt & i) != 0;
+        int i2 = SerializerFeature.WriteNonStringValueAsString.f٥٣٥٠rayksgxt;
+        this.f١٠٦١٨ihpsofjb = (SerializerFeature.NotWriteDefaultValue.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢٨vrdkhpbx = (SerializerFeature.WriteEnumUsingName.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٣٠vryhnwqf = (SerializerFeature.WriteEnumUsingToString.f٥٣٥٠rayksgxt & i) != 0;
+        if (z) {
+            int i3 = f١٠٦١٤rmkwqpsb & i;
+        }
+        this.f١٠٦١٦cdhnwfbx = z2 ? '\'' : '\"';
+        boolean z3 = (SerializerFeature.BrowserSecure.f٥٣٥٠rayksgxt & i) != 0;
+        this.f١٠٦٢٠ircmdwst = z3;
+        if (z3) {
+            j = 5764610843043954687L;
+        } else {
+            j = (i & SerializerFeature.WriteSlashAsSpecial.f٥٣٥٠rayksgxt) != 0 ? 140758963191807L : 21474836479L;
+        }
+        this.f١٠٦٢٥rcmdsgjl = j;
+    }
+
+    public final void rcmdsgjl(String str) {
+        boolean z;
+        int i;
+        if (str == null) {
+            write("null:");
+            return;
+        }
+        int i2 = 1;
+        int i3 = 0;
+        if (!this.f١٠٦٢٩vrmdykex) {
+            if (this.f١٠٦٢١irdyhqob) {
+                imynpbxt(str, ':');
+                return;
+            }
+            boolean z2 = str.length() == 0;
+            while (true) {
+                if (i3 >= str.length()) {
+                    z = z2;
+                    break;
+                }
+                char cCharAt = str.charAt(i3);
+                if ((cCharAt < '@' && (this.f١٠٦٢٥rcmdsgjl & (1 << cCharAt)) != 0) || cCharAt == '\\') {
+                    z = true;
+                    break;
+                }
+                i3++;
+            }
+            if (z) {
+                imynpbxt(str, ':');
+                return;
+            } else {
+                write(str);
+                write(58);
+                return;
+            }
+        }
+        if (this.f١٠٦٢١irdyhqob) {
+            rhqgofbl(str);
+            write(58);
+            return;
+        }
+        byte[] bArr = cyhsgfjx.adhwqgfj.f٩٢٧٤adhwqgfj;
+        int length = str.length();
+        int i4 = this.f١٠٦٢٢ivramyku + length + 1;
+        if (i4 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                if (length == 0) {
+                    write(39);
+                    write(39);
+                    write(58);
+                    return;
+                }
+                int i5 = 0;
+                while (true) {
+                    if (i5 < length) {
+                        char cCharAt2 = str.charAt(i5);
+                        if (cCharAt2 < bArr.length && bArr[cCharAt2] != 0) {
+                            break;
+                        } else {
+                            i5++;
+                        }
+                    } else {
+                        i2 = 0;
+                        break;
+                    }
+                }
+                if (i2 != 0) {
+                    write(39);
+                }
+                while (i3 < length) {
+                    char cCharAt3 = str.charAt(i3);
+                    if (cCharAt3 >= bArr.length || bArr[cCharAt3] == 0) {
+                        write(cCharAt3);
+                    } else {
+                        write(92);
+                        write(cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt3]);
+                    }
+                    i3++;
+                }
+                if (i2 != 0) {
+                    write(39);
+                }
+                write(58);
+                return;
+            }
+            adhwqgfj(i4);
+        }
+        if (length == 0) {
+            int i6 = this.f١٠٦٢٢ivramyku + 3;
+            if (i6 > this.f١٠٦٢٤rayksgxt.length) {
+                adhwqgfj(i6);
+            }
+            char[] cArr = this.f١٠٦٢٤rayksgxt;
+            int i7 = this.f١٠٦٢٢ivramyku;
+            int i8 = i7 + 1;
+            this.f١٠٦٢٢ivramyku = i8;
+            cArr[i7] = '\'';
+            int i9 = i7 + 2;
+            this.f١٠٦٢٢ivramyku = i9;
+            cArr[i8] = '\'';
+            this.f١٠٦٢٢ivramyku = i7 + 3;
+            cArr[i9] = ':';
+            return;
+        }
+        int i10 = this.f١٠٦٢٢ivramyku;
+        int i11 = i10 + length;
+        str.getChars(0, length, this.f١٠٦٢٤rayksgxt, i10);
+        this.f١٠٦٢٢ivramyku = i4;
+        int i12 = 0;
+        int i13 = i10;
+        while (i13 < i11) {
+            char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+            char c = cArr2[i13];
+            if (c >= bArr.length || bArr[c] == 0) {
+                i = i2;
+            } else if (i12 == 0) {
+                i4 += 3;
+                if (i4 > cArr2.length) {
+                    adhwqgfj(i4);
+                }
+                this.f١٠٦٢٢ivramyku = i4;
+                char[] cArr3 = this.f١٠٦٢٤rayksgxt;
+                int i14 = i13 + 1;
+                System.arraycopy(cArr3, i14, cArr3, i13 + 3, (i11 - i13) - i2);
+                char[] cArr4 = this.f١٠٦٢٤rayksgxt;
+                System.arraycopy(cArr4, 0, cArr4, i2, i13);
+                char[] cArr5 = this.f١٠٦٢٤rayksgxt;
+                cArr5[i10] = '\'';
+                cArr5[i14] = '\\';
+                i13 += 2;
+                cArr5[i13] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c];
+                i11 += 2;
+                cArr5[this.f١٠٦٢٢ivramyku - 2] = '\'';
+                i12 = i2;
+                i = i12;
+            } else {
+                i4++;
+                if (i4 > cArr2.length) {
+                    adhwqgfj(i4);
+                }
+                this.f١٠٦٢٢ivramyku = i4;
+                char[] cArr6 = this.f١٠٦٢٤rayksgxt;
+                int i15 = i13 + 1;
+                i = i2;
+                System.arraycopy(cArr6, i15, cArr6, i13 + 2, i11 - i13);
+                char[] cArr7 = this.f١٠٦٢٤rayksgxt;
+                cArr7[i13] = '\\';
+                cArr7[i15] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c];
+                i11++;
+                i13 = i15;
+            }
+            i13++;
+            i2 = i;
+        }
+        this.f١٠٦٢٤rayksgxt[i4 - 1] = ':';
+    }
+
+    public final void rcwepsjb(long j) {
+        boolean z = rmykpgbt(SerializerFeature.BrowserCompatible) && !rmykpgbt(SerializerFeature.WriteClassName) && (j > 9007199254740991L || j < -9007199254740991L);
+        if (j == Long.MIN_VALUE) {
+            if (z) {
+                write("\"-9223372036854775808\"");
+                return;
+            } else {
+                write("-9223372036854775808");
+                return;
+            }
+        }
+        int iIkhwpfjl = j < 0 ? cyhsgfjx.adhwqgfj.ikhwpfjl(-j) + 1 : cyhsgfjx.adhwqgfj.ikhwpfjl(j);
+        int i = this.f١٠٦٢٢ivramyku + iIkhwpfjl;
+        if (z) {
+            i += 2;
+        }
+        if (i > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                char[] cArr = new char[iIkhwpfjl];
+                cyhsgfjx.adhwqgfj.ameqpsol(j, iIkhwpfjl, cArr);
+                if (!z) {
+                    write(cArr, 0, iIkhwpfjl);
+                    return;
+                }
+                write(34);
+                write(cArr, 0, iIkhwpfjl);
+                write(34);
+                return;
+            }
+            adhwqgfj(i);
+        }
+        if (z) {
+            char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+            cArr2[this.f١٠٦٢٢ivramyku] = '\"';
+            int i2 = i - 1;
+            cyhsgfjx.adhwqgfj.ameqpsol(j, i2, cArr2);
+            this.f١٠٦٢٤rayksgxt[i2] = '\"';
+        } else {
+            cyhsgfjx.adhwqgfj.ameqpsol(j, i, this.f١٠٦٢٤rayksgxt);
+        }
+        this.f١٠٦٢٢ivramyku = i;
+    }
+
+    public final void rhqgofbl(String str) {
+        int i = 0;
+        if (str == null) {
+            int i2 = this.f١٠٦٢٢ivramyku + 4;
+            if (i2 > this.f١٠٦٢٤rayksgxt.length) {
+                adhwqgfj(i2);
+            }
+            "null".getChars(0, 4, this.f١٠٦٢٤rayksgxt, this.f١٠٦٢٢ivramyku);
+            this.f١٠٦٢٢ivramyku = i2;
+            return;
+        }
+        int length = str.length();
+        int i3 = this.f١٠٦٢٢ivramyku + length + 2;
+        if (i3 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl != null) {
+                write(39);
+                while (i < str.length()) {
+                    char cCharAt = str.charAt(i);
+                    if (cCharAt <= '\r' || cCharAt == '\\' || cCharAt == '\'' || (cCharAt == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                        write(92);
+                        write(cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[cCharAt]);
+                    } else {
+                        write(cCharAt);
+                    }
+                    i++;
+                }
+                write(39);
+                return;
+            }
+            adhwqgfj(i3);
+        }
+        int i4 = this.f١٠٦٢٢ivramyku;
+        int i5 = i4 + 1;
+        int i6 = i5 + length;
+        char[] cArr = this.f١٠٦٢٤rayksgxt;
+        cArr[i4] = '\'';
+        str.getChars(0, length, cArr, i5);
+        this.f١٠٦٢٢ivramyku = i3;
+        int i7 = -1;
+        char c = 0;
+        for (int i8 = i5; i8 < i6; i8++) {
+            char c2 = this.f١٠٦٢٤rayksgxt[i8];
+            if (c2 <= '\r' || c2 == '\\' || c2 == '\'' || (c2 == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                i++;
+                i7 = i8;
+                c = c2;
+            }
+        }
+        int i9 = i3 + i;
+        if (i9 > this.f١٠٦٢٤rayksgxt.length) {
+            adhwqgfj(i9);
+        }
+        this.f١٠٦٢٢ivramyku = i9;
+        if (i == 1) {
+            char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+            int i10 = i7 + 1;
+            System.arraycopy(cArr2, i10, cArr2, i7 + 2, (i6 - i7) - 1);
+            char[] cArr3 = this.f١٠٦٢٤rayksgxt;
+            cArr3[i7] = '\\';
+            cArr3[i10] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c];
+        } else if (i > 1) {
+            char[] cArr4 = this.f١٠٦٢٤rayksgxt;
+            int i11 = i7 + 1;
+            System.arraycopy(cArr4, i11, cArr4, i7 + 2, (i6 - i7) - 1);
+            char[] cArr5 = this.f١٠٦٢٤rayksgxt;
+            cArr5[i7] = '\\';
+            cArr5[i11] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c];
+            int i12 = i6 + 1;
+            for (int i13 = i7 - 1; i13 >= i5; i13--) {
+                char c3 = this.f١٠٦٢٤rayksgxt[i13];
+                if (c3 <= '\r' || c3 == '\\' || c3 == '\'' || (c3 == '/' && rmykpgbt(SerializerFeature.WriteSlashAsSpecial))) {
+                    char[] cArr6 = this.f١٠٦٢٤rayksgxt;
+                    int i14 = i13 + 1;
+                    System.arraycopy(cArr6, i14, cArr6, i13 + 2, (i12 - i13) - 1);
+                    char[] cArr7 = this.f١٠٦٢٤rayksgxt;
+                    cArr7[i13] = '\\';
+                    cArr7[i14] = cyhsgfjx.adhwqgfj.f٩٢٨١irdyhqob[c3];
+                    i12++;
+                }
+            }
+        }
+        this.f١٠٦٢٤rayksgxt[this.f١٠٦٢٢ivramyku - 1] = '\'';
+    }
+
+    public final boolean rmykpgbt(SerializerFeature serializerFeature) {
+        return (serializerFeature.f٥٣٥٠rayksgxt & this.f١٠٦١٥adhwqgfj) != 0;
+    }
+
+    public final String toString() {
+        return new String(this.f١٠٦٢٤rayksgxt, 0, this.f١٠٦٢٢ivramyku);
+    }
+
+    public final void write(int i) {
+        int i2 = 1;
+        int i3 = this.f١٠٦٢٢ivramyku + 1;
+        if (i3 <= this.f١٠٦٢٤rayksgxt.length) {
+            i2 = i3;
+        } else if (this.f١٠٦١٩ikhwpfjl == null) {
+            adhwqgfj(i3);
+            i2 = i3;
+        } else {
+            flush();
+        }
+        this.f١٠٦٢٤rayksgxt[this.f١٠٦٢٢ivramyku] = (char) i;
+        this.f١٠٦٢٢ivramyku = i2;
+    }
+
+    public rcdynqst(Writer writer) {
+        this(writer, com.alibaba.fastjson.vmkneqpo.f٥٣٧٣cmdkheqj, SerializerFeature.f٥٣٣٣irneqjbt);
+    }
+
+    /* JADX INFO: renamed from: append, reason: collision with other method in class */
+    public final /* bridge */ /* synthetic */ Appendable m١٥٤append(CharSequence charSequence) throws IOException {
+        ameqpsol(charSequence);
+        return this;
+    }
+
+    public rcdynqst(SerializerFeature... serializerFeatureArr) {
+        this((Writer) null, serializerFeatureArr);
+    }
+
+    public final Writer append(CharSequence charSequence, int i, int i2) throws IOException {
+        if (charSequence == null) {
+            charSequence = "null";
+        }
+        String string = charSequence.subSequence(i, i2).toString();
+        write(string, 0, string.length());
+        return this;
+    }
+
+    public rcdynqst(Writer writer, SerializerFeature... serializerFeatureArr) {
+        this(writer, 0, serializerFeatureArr);
+    }
+
+    public rcdynqst(Writer writer, int i, SerializerFeature... serializerFeatureArr) {
+        this.f١٠٦٢٣rachnptu = -1;
+        this.f١٠٦١٩ikhwpfjl = writer;
+        ThreadLocal<char[]> threadLocal = f١٠٦١٣myweqsfj;
+        char[] cArr = (char[]) threadLocal.get();
+        this.f١٠٦٢٤rayksgxt = cArr;
+        if (cArr != null) {
+            threadLocal.set((Object) null);
+        } else {
+            this.f١٠٦٢٤rayksgxt = new char[2048];
+        }
+        for (SerializerFeature serializerFeature : serializerFeatureArr) {
+            i |= serializerFeature.f٥٣٥٠rayksgxt;
+        }
+        this.f١٠٦١٥adhwqgfj = i;
+        rayksgxt();
+    }
+
+    /* JADX INFO: renamed from: append, reason: collision with other method in class */
+    public final Appendable m١٥٥append(CharSequence charSequence, int i, int i2) throws IOException {
+        if (charSequence == null) {
+            charSequence = "null";
+        }
+        String string = charSequence.subSequence(i, i2).toString();
+        write(string, 0, string.length());
+        return this;
+    }
+
+    public final Writer append(char c) throws IOException {
+        write(c);
+        return this;
+    }
+
+    /* JADX INFO: renamed from: append, reason: collision with other method in class */
+    public final Appendable m١٥٣append(char c) throws IOException {
+        write(c);
+        return this;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IndexOutOfBoundsException */
+    public final void write(char[] cArr, int i, int i2) throws IndexOutOfBoundsException {
+        int i3;
+        if (i < 0 || i > cArr.length || i2 < 0 || (i3 = i + i2) > cArr.length || i3 < 0) {
+            throw new IndexOutOfBoundsException();
+        }
+        if (i2 == 0) {
+            return;
+        }
+        int i4 = this.f١٠٦٢٢ivramyku + i2;
+        if (i4 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl == null) {
+                adhwqgfj(i4);
+            } else {
+                do {
+                    char[] cArr2 = this.f١٠٦٢٤rayksgxt;
+                    int length = cArr2.length;
+                    int i5 = this.f١٠٦٢٢ivramyku;
+                    int i6 = length - i5;
+                    System.arraycopy(cArr, i, cArr2, i5, i6);
+                    this.f١٠٦٢٢ivramyku = this.f١٠٦٢٤rayksgxt.length;
+                    flush();
+                    i2 -= i6;
+                    i += i6;
+                } while (i2 > this.f١٠٦٢٤rayksgxt.length);
+                i4 = i2;
+            }
+        }
+        System.arraycopy(cArr, i, this.f١٠٦٢٤rayksgxt, this.f١٠٦٢٢ivramyku, i2);
+        this.f١٠٦٢٢ivramyku = i4;
+    }
+
+    public rcdynqst(int i) {
+        this((Writer) null, i);
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    public rcdynqst(Writer writer, int i) throws IllegalArgumentException {
+        this.f١٠٦٢٣rachnptu = -1;
+        this.f١٠٦١٩ikhwpfjl = writer;
+        if (i > 0) {
+            this.f١٠٦٢٤rayksgxt = new char[i];
+            rayksgxt();
+            return;
+        }
+        throw new IllegalArgumentException(rweobxtu.ameqpsol.adhwqgfj(i, "Negative initial size: "));
+    }
+
+    public final void write(String str, int i, int i2) {
+        int i3;
+        int i4 = this.f١٠٦٢٢ivramyku + i2;
+        if (i4 > this.f١٠٦٢٤rayksgxt.length) {
+            if (this.f١٠٦١٩ikhwpfjl == null) {
+                adhwqgfj(i4);
+            } else {
+                while (true) {
+                    char[] cArr = this.f١٠٦٢٤rayksgxt;
+                    int length = cArr.length;
+                    int i5 = this.f١٠٦٢٢ivramyku;
+                    int i6 = length - i5;
+                    i3 = i + i6;
+                    str.getChars(i, i3, cArr, i5);
+                    this.f١٠٦٢٢ivramyku = this.f١٠٦٢٤rayksgxt.length;
+                    flush();
+                    i2 -= i6;
+                    if (i2 <= this.f١٠٦٢٤rayksgxt.length) {
+                        break;
+                    } else {
+                        i = i3;
+                    }
+                }
+                i4 = i2;
+                i = i3;
+            }
+        }
+        str.getChars(i, i2 + i, this.f١٠٦٢٤rayksgxt, this.f١٠٦٢٢ivramyku);
+        this.f١٠٦٢٢ivramyku = i4;
+    }
+
+    public final void write(String str) {
+        if (str == null) {
+            cmhnepox();
+        } else {
+            write(str, 0, str.length());
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rcmdsgjl.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.JSONException;
+import java.io.IOException;
+import java.io.Reader;
+import java.lang.reflect.Type;
+import java.sql.Clob;
+import java.sql.SQLException;
+
+/* JADX INFO: compiled from: ClobSeriliazer.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public class rcmdsgjl implements acyesfbt {
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public static final rcmdsgjl f١٠٦٣١vmkneqpo = new rcmdsgjl();
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.io.IOException */
+    @Override // irwesfbx.acyesfbt
+    public final void ivramyku(ivknsgbu ivknsgbuVar, Object obj, Object obj2, Type type, int i) throws IOException {
+        try {
+            if (obj == null) {
+                ivknsgbuVar.rachnptu();
+                return;
+            }
+            Reader characterStream = ((Clob) obj).getCharacterStream();
+            StringBuilder sb = new StringBuilder();
+            try {
+                char[] cArr = new char[2048];
+                while (true) {
+                    int i2 = characterStream.read(cArr, 0, 2048);
+                    if (i2 < 0) {
+                        String string = sb.toString();
+                        characterStream.close();
+                        ivknsgbuVar.cdhnwfbx(string);
+                        return;
+                    }
+                    sb.append(cArr, 0, i2);
+                }
+            } catch (Exception e) {
+                throw new JSONException("read string from reader error", e);
+            }
+        } catch (SQLException e2) {
+            throw new IOException("write clob error", e2);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rcwepsjb.java
+// ============================================================================
+package irwesfbx;
+
+/* JADX INFO: compiled from: LabelFilter.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public interface rcwepsjb extends idwesgbx {
+    boolean vmkneqpo();
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rhqgofbl.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.serializer.SerializerFeature;
+import java.text.DecimalFormat;
+import java.util.ArrayList;
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: SerializeFilterable.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class rhqgofbl {
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public ArrayList f١٠٦٣٨vmkneqpo = null;
+
+    /* JADX INFO: renamed from: cmnpsoju, reason: collision with root package name */
+    public ArrayList f١٠٦٣٤cmnpsoju = null;
+
+    /* JADX INFO: renamed from: ameqpsol, reason: collision with root package name */
+    public ArrayList f١٠٦٣٣ameqpsol = null;
+
+    /* JADX INFO: renamed from: rayksgxt, reason: collision with root package name */
+    public ArrayList f١٠٦٣٧rayksgxt = null;
+
+    /* JADX INFO: renamed from: ivramyku, reason: collision with root package name */
+    public ArrayList f١٠٦٣٦ivramyku = null;
+
+    /* JADX INFO: renamed from: adhwqgfj, reason: collision with root package name */
+    public ArrayList f١٠٦٣٢adhwqgfj = null;
+
+    /* JADX INFO: renamed from: ikhwpfjl, reason: collision with root package name */
+    public ArrayList f١٠٦٣٥ikhwpfjl = null;
+
+    /* JADX INFO: renamed from: vrmdykex, reason: collision with root package name */
+    public ArrayList f١٠٦٣٩vrmdykex = null;
+
+    public final boolean adhwqgfj(ivknsgbu ivknsgbuVar, Object obj, String str) {
+        ArrayList arrayList = ivknsgbuVar.f١٠٦٣٢adhwqgfj;
+        if (arrayList != null) {
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                if (!((iykwgfbx) it.next()).ivramyku()) {
+                    return false;
+                }
+            }
+        }
+        ArrayList arrayList2 = this.f١٠٦٣٢adhwqgfj;
+        if (arrayList2 == null) {
+            return true;
+        }
+        Iterator it2 = arrayList2.iterator();
+        while (it2.hasNext()) {
+            if (!((iykwgfbx) it2.next()).ivramyku()) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public final boolean ameqpsol(ivknsgbu ivknsgbuVar, Object obj, String str, Object obj2) {
+        ArrayList arrayList = ivknsgbuVar.f١٠٦٣٣ameqpsol;
+        if (arrayList != null) {
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                if (!((vhneqgbt) it.next()).rayksgxt()) {
+                    return false;
+                }
+            }
+        }
+        ArrayList arrayList2 = this.f١٠٦٣٣ameqpsol;
+        if (arrayList2 == null) {
+            return true;
+        }
+        Iterator it2 = arrayList2.iterator();
+        while (it2.hasNext()) {
+            if (!((vhneqgbt) it2.next()).rayksgxt()) {
+                return false;
+            }
+        }
+        return true;
+    }
+
+    public final void cmnpsoju(idwesgbx idwesgbxVar) {
+        if (idwesgbxVar == null) {
+            return;
+        }
+        if (idwesgbxVar instanceof iykwgfbx) {
+            if (this.f١٠٦٣٢adhwqgfj == null) {
+                this.f١٠٦٣٢adhwqgfj = new ArrayList();
+            }
+            this.f١٠٦٣٢adhwqgfj.add((iykwgfbx) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof hnqsgjbt) {
+            if (this.f١٠٦٣٦ivramyku == null) {
+                this.f١٠٦٣٦ivramyku = new ArrayList();
+            }
+            this.f١٠٦٣٦ivramyku.add((hnqsgjbt) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof rcdeqgof) {
+            if (this.f١٠٦٣٧rayksgxt == null) {
+                this.f١٠٦٣٧rayksgxt = new ArrayList();
+            }
+            this.f١٠٦٣٧rayksgxt.add((rcdeqgof) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof rmkwqpsb) {
+            if (this.f١٠٦٣٩vrmdykex == null) {
+                this.f١٠٦٣٩vrmdykex = new ArrayList();
+            }
+            this.f١٠٦٣٩vrmdykex.add((rmkwqpsb) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof vhneqgbt) {
+            if (this.f١٠٦٣٣ameqpsol == null) {
+                this.f١٠٦٣٣ameqpsol = new ArrayList();
+            }
+            this.f١٠٦٣٣ameqpsol.add((vhneqgbt) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof rmdnweqx) {
+            if (this.f١٠٦٣٨vmkneqpo == null) {
+                this.f١٠٦٣٨vmkneqpo = new ArrayList();
+            }
+            this.f١٠٦٣٨vmkneqpo.add((rmdnweqx) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof ameqpsol) {
+            if (this.f١٠٦٣٤cmnpsoju == null) {
+                this.f١٠٦٣٤cmnpsoju = new ArrayList();
+            }
+            this.f١٠٦٣٤cmnpsoju.add((ameqpsol) idwesgbxVar);
+        }
+        if (idwesgbxVar instanceof rcwepsjb) {
+            if (this.f١٠٦٣٥ikhwpfjl == null) {
+                this.f١٠٦٣٥ikhwpfjl = new ArrayList();
+            }
+            this.f١٠٦٣٥ikhwpfjl.add((rcwepsjb) idwesgbxVar);
+        }
+    }
+
+    public final String ikhwpfjl(ivknsgbu ivknsgbuVar, Object obj, String str, Object obj2) {
+        ArrayList arrayList = ivknsgbuVar.f١٠٦٣٦ivramyku;
+        if (arrayList != null) {
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                str = ((hnqsgjbt) it.next()).cmnpsoju();
+            }
+        }
+        ArrayList arrayList2 = this.f١٠٦٣٦ivramyku;
+        if (arrayList2 != null) {
+            Iterator it2 = arrayList2.iterator();
+            while (it2.hasNext()) {
+                str = ((hnqsgjbt) it2.next()).cmnpsoju();
+            }
+        }
+        return str;
+    }
+
+    public final Object vrmdykex(ivknsgbu ivknsgbuVar, cmdkheqj cmdkheqjVar, Object obj, String str, Object obj2, int i) {
+        boolean z;
+        if (obj2 != null) {
+            int i2 = ivknsgbuVar.f١٠٥٩١cmdkheqj.f١٠٦١٥adhwqgfj;
+            SerializerFeature serializerFeature = SerializerFeature.WriteNonStringValueAsString;
+            if ((SerializerFeature.vmkneqpo(i2, i, serializerFeature) || !(cmdkheqjVar == null || (cmdkheqjVar.f١٠٥٣٤vmkneqpo.f٩٣٠٤rmykpgbt & serializerFeature.f٥٣٥٠rayksgxt) == 0)) && (((z = obj2 instanceof Number)) || (obj2 instanceof Boolean))) {
+                String str2 = (!z || cmdkheqjVar == null) ? null : cmdkheqjVar.f١٠٥٣٣cmnpsoju;
+                obj2 = str2 != null ? new DecimalFormat(str2).format(obj2) : obj2.toString();
+            } else if (cmdkheqjVar != null && cmdkheqjVar.f١٠٥٣٤vmkneqpo.f٩٢٩٦ircmdwst) {
+                obj2 = com.alibaba.fastjson.vmkneqpo.ivramyku((String) obj2);
+            }
+        }
+        ArrayList arrayList = ivknsgbuVar.f١٠٦٣٧rayksgxt;
+        if (arrayList != null) {
+            Iterator it = arrayList.iterator();
+            while (it.hasNext()) {
+                obj2 = ((rcdeqgof) it.next()).ameqpsol();
+            }
+        }
+        ArrayList arrayList2 = this.f١٠٦٣٧rayksgxt;
+        if (arrayList2 != null) {
+            Iterator it2 = arrayList2.iterator();
+            while (it2.hasNext()) {
+                obj2 = ((rcdeqgof) it2.next()).ameqpsol();
+            }
+        }
+        ArrayList arrayList3 = ivknsgbuVar.f١٠٦٣٩vrmdykex;
+        if (arrayList3 != null) {
+            Iterator it3 = arrayList3.iterator();
+            while (it3.hasNext()) {
+                obj2 = ((rmkwqpsb) it3.next()).cmnpsoju();
+            }
+        }
+        ArrayList arrayList4 = this.f١٠٦٣٩vrmdykex;
+        if (arrayList4 != null) {
+            Iterator it4 = arrayList4.iterator();
+            while (it4.hasNext()) {
+                obj2 = ((rmkwqpsb) it4.next()).cmnpsoju();
+            }
+        }
+        return obj2;
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rkepsjbu.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.serializer.SerializerFeature;
+import java.io.IOException;
+import java.lang.reflect.Type;
+import java.text.DecimalFormat;
+
+/* JADX INFO: compiled from: DoubleSerializer.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public class rkepsjbu implements acyesfbt {
+
+    /* JADX INFO: renamed from: cmnpsoju, reason: collision with root package name */
+    public static final rkepsjbu f١٠٦٤٠cmnpsoju = new rkepsjbu();
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public final DecimalFormat f١٠٦٤١vmkneqpo;
+
+    public rkepsjbu() {
+        this.f١٠٦٤١vmkneqpo = null;
+    }
+
+    /* JADX INFO: Thrown type has an unknown type hierarchy: java.lang.IllegalArgumentException */
+    @Override // irwesfbx.acyesfbt
+    public final void ivramyku(ivknsgbu ivknsgbuVar, Object obj, Object obj2, Type type, int i) throws IOException, IllegalArgumentException {
+        rcdynqst rcdynqstVar = ivknsgbuVar.f١٠٥٩١cmdkheqj;
+        if (obj == null) {
+            rcdynqstVar.icmdnblx(SerializerFeature.WriteNullNumberAsZero);
+            return;
+        }
+        double dDoubleValue = ((Double) obj).doubleValue();
+        if (Double.isNaN(dDoubleValue) || Double.isInfinite(dDoubleValue)) {
+            rcdynqstVar.cmhnepox();
+            return;
+        }
+        DecimalFormat decimalFormat = this.f١٠٦٤١vmkneqpo;
+        if (decimalFormat == null) {
+            rcdynqstVar.ircmdwst(dDoubleValue, true);
+        } else {
+            rcdynqstVar.write(decimalFormat.format(dDoubleValue));
+        }
+    }
+
+    public rkepsjbu(DecimalFormat decimalFormat) {
+        this.f١٠٦٤١vmkneqpo = decimalFormat;
+    }
+
+    public rkepsjbu(String str) {
+        this(new DecimalFormat(str));
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rmdnweqx.java
+// ============================================================================
+package irwesfbx;
+
+/* JADX INFO: compiled from: BeforeFilter.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public abstract class rmdnweqx implements idwesgbx {
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public static final ThreadLocal<ivknsgbu> f١٠٦٤٣vmkneqpo = new ThreadLocal<>();
+
+    /* JADX INFO: renamed from: cmnpsoju, reason: collision with root package name */
+    public static final ThreadLocal<Character> f١٠٦٤٢cmnpsoju = new ThreadLocal<>();
+
+    public final char adhwqgfj(ivknsgbu ivknsgbuVar, Object obj, char c) {
+        ThreadLocal<ivknsgbu> threadLocal = f١٠٦٤٣vmkneqpo;
+        threadLocal.set(ivknsgbuVar);
+        ThreadLocal<Character> threadLocal2 = f١٠٦٤٢cmnpsoju;
+        threadLocal2.set(Character.valueOf(c));
+        ikhwpfjl();
+        threadLocal.set((Object) null);
+        return ((Character) threadLocal2.get()).charValue();
+    }
+
+    public abstract void ikhwpfjl();
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rmkwqpsb.java
+// ============================================================================
+package irwesfbx;
+
+/* JADX INFO: compiled from: ContextValueFilter.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public interface rmkwqpsb extends idwesgbx {
+    Object cmnpsoju();
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rmykpgbt.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.JSONException;
+import com.alibaba.fastjson.serializer.SerializerFeature;
+import java.io.IOException;
+import java.lang.reflect.Type;
+import java.math.BigDecimal;
+
+/* JADX INFO: compiled from: BigDecimalCodec.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public class rmykpgbt implements acyesfbt, vdneqflu.icdkqoxt {
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public static final BigDecimal f١٠٦٤٦vmkneqpo = BigDecimal.valueOf(-9007199254740991L);
+
+    /* JADX INFO: renamed from: cmnpsoju, reason: collision with root package name */
+    public static final BigDecimal f١٠٦٤٥cmnpsoju = BigDecimal.valueOf(9007199254740991L);
+
+    /* JADX INFO: renamed from: ameqpsol, reason: collision with root package name */
+    public static final rmykpgbt f١٠٦٤٤ameqpsol = new rmykpgbt();
+
+    @Override // vdneqflu.icdkqoxt
+    public final <T> T ameqpsol(mdyhesol.vmkneqpo vmkneqpoVar, Type type, Object obj) {
+        try {
+            mdyhesol.cmnpsoju cmnpsojuVar = vmkneqpoVar.f١١٦١٣irdyhqob;
+            if (cmnpsojuVar.iamdjlxu() == 2) {
+                T t = (T) cmnpsojuVar.iamhqsgx();
+                cmnpsojuVar.idywqpfx(16);
+                return t;
+            }
+            if (cmnpsojuVar.iamdjlxu() == 3) {
+                T t2 = (T) cmnpsojuVar.iamhqsgx();
+                cmnpsojuVar.idywqpfx(16);
+                return t2;
+            }
+            Object objImynwpfb = vmkneqpoVar.imynwpfb(null);
+            if (objImynwpfb == null) {
+                return null;
+            }
+            return (T) cyhsgfjx.ihpsofjb.ivramyku(objImynwpfb);
+        } catch (Exception e) {
+            throw new JSONException(cmpsfbxt.vrmdykex.irdyhqob(obj, "parseDecimal error, field : "), e);
+        }
+    }
+
+    @Override // vdneqflu.icdkqoxt
+    public final int cmnpsoju() {
+        return 2;
+    }
+
+    @Override // irwesfbx.acyesfbt
+    public final void ivramyku(ivknsgbu ivknsgbuVar, Object obj, Object obj2, Type type, int i) throws IOException {
+        rcdynqst rcdynqstVar = ivknsgbuVar.f١٠٥٩١cmdkheqj;
+        if (obj == null) {
+            rcdynqstVar.icmdnblx(SerializerFeature.WriteNullNumberAsZero);
+            return;
+        }
+        BigDecimal bigDecimal = (BigDecimal) obj;
+        int iScale = bigDecimal.scale();
+        String string = (!SerializerFeature.vmkneqpo(i, rcdynqstVar.f١٠٦١٥adhwqgfj, SerializerFeature.WriteBigDecimalAsPlain) || iScale < -100 || iScale >= 100) ? bigDecimal.toString() : bigDecimal.toPlainString();
+        if (iScale == 0 && string.length() >= 16 && SerializerFeature.vmkneqpo(i, rcdynqstVar.f١٠٦١٥adhwqgfj, SerializerFeature.BrowserCompatible) && (bigDecimal.compareTo(f١٠٦٤٦vmkneqpo) < 0 || bigDecimal.compareTo(f١٠٦٤٥cmnpsoju) > 0)) {
+            rcdynqstVar.cmkwpsfu(string);
+            return;
+        }
+        rcdynqstVar.write(string);
+        if (rcdynqstVar.rmykpgbt(SerializerFeature.WriteClassName) && type != BigDecimal.class && bigDecimal.scale() == 0) {
+            rcdynqstVar.write(46);
+        }
+    }
+}
+
+// ============================================================================
+// ORIGINAL PATH: irwesfbx/rweobxtu.java
+// ============================================================================
+package irwesfbx;
+
+import com.alibaba.fastjson.serializer.SerializerFeature;
+import java.io.IOException;
+import java.lang.reflect.Type;
+
+/* JADX INFO: compiled from: EnumSerializer.java */
+/* JADX INFO: loaded from: /data/user/0/ahmad.com.Professor/cache/decompile_work/1797268718605/_staging/jadx_dex_extract_0/classes.dex */
+public class rweobxtu implements acyesfbt {
+
+    /* JADX INFO: renamed from: vmkneqpo, reason: collision with root package name */
+    public static final rweobxtu f١٠٦٤٧vmkneqpo = new rweobxtu();
+
+    @Override // irwesfbx.acyesfbt
+    public final void ivramyku(ivknsgbu ivknsgbuVar, Object obj, Object obj2, Type type, int i) throws IOException {
+        String string;
+        Enum r2 = (Enum) obj;
+        rcdynqst rcdynqstVar = ivknsgbuVar.f١٠٥٩١cmdkheqj;
+        if (r2 == null) {
+            rcdynqstVar.cmhnepox();
+            return;
+        }
+        if (!rcdynqstVar.f١٠٦٢٨vrdkhpbx || rcdynqstVar.f١٠٦٣٠vryhnwqf) {
+            string = rcdynqstVar.f١٠٦٣٠vryhnwqf ? r2.toString() : null;
+        } else {
+            string = r2.name();
+        }
+        if (string == null) {
+            rcdynqstVar.irayejlu(r2.ordinal());
+            return;
+        }
+        int i2 = rcdynqstVar.rmykpgbt(SerializerFeature.UseSingleQuotes) ? 39 : 34;
+        rcdynqstVar.write(i2);
+        rcdynqstVar.write(string);
+        rcdynqstVar.write(i2);
+    }
+}

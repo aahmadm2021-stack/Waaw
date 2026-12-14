@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_my_level_all"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#ff001f17">
+  <View
+      android:id="@id/v_top_bg"
+      android:layout_width="match_parent"
+      android:layout_height="244dp"
+      android:background="@mipmap/voiceroom_bg_my_level_wealth_top"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.StatusBarView
+      android:id="@id/sbv_voice_room_my_level_bar"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <FrameLayout
+      android:id="@id/fl_voice_room_my_level_back"
+      android:layout_width="44dp"
+      android:layout_height="44dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/sbv_voice_room_my_level_bar">
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="center"
+        android:src="@mipmap/icon_voice_room_white_back" />
+  </FrameLayout>
+  <RadioGroup
+      android:id="@id/rg_voice_room_my_level"
+      android:layout_width="wrap_content"
+      android:layout_height="44dp"
+      android:orientation="horizontal"
+      android:padding="2dp"
+      app:layout_constraintBottom_toBottomOf="@id/fl_voice_room_my_level_back"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/fl_voice_room_my_level_back">
+    <RadioButton
+        android:id="@id/rb_voice_room_my_level_wealth"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="16dp"
+        android:textColor="@color/voiceroom_color_my_level"
+        android:gravity="center"
+        android:checked="true"
+        android:button="@null"
+        android:text="@string/voiceroom_text_wealth" />
+    <RadioButton
+        android:id="@id/rb_voice_room_my_level_charm"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:textSize="16dp"
+        android:textColor="@color/voiceroom_color_my_level"
+        android:gravity="center"
+        android:checked="false"
+        android:button="@null"
+        android:text="@string/voiceroom_text_charm"
+        android:layout_marginStart="40dp" />
+  </RadioGroup>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_voice_room_my_level_top"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:background="@mipmap/voiceroom_my_level_wealth_top"
+      android:layout_marginTop="15dp"
+      app:layout_constraintDimensionRatio="335:121"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/rg_voice_room_my_level"
+      app:layout_constraintWidth_percent="0.8933">
+    <ImageView
+        android:id="@id/img_voice_room_my_level_avatar"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.1195"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_percent="0.1627" />
+    <TextView
+        android:id="@id/tv_voice_room_my_level_start"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="#ffffffff"
+        android:minHeight="20dp"
+        android:layout_marginStart="40dp"
+        app:layout_constraintBottom_toTopOf="@id/pb_voice_room_my_level"
+        app:layout_constraintStart_toEndOf="@id/img_voice_room_my_level_avatar"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <ImageView
+        android:id="@id/img_voice_room_my_level_icon"
+        android:layout_width="48dp"
+        android:layout_height="24dp"
+        android:adjustViewBounds="true"
+        android:layout_marginStart="10dp"
+        app:layout_constraintBottom_toBottomOf="@id/tv_voice_room_my_level_start"
+        app:layout_constraintStart_toEndOf="@id/tv_voice_room_my_level_start"
+        app:layout_constraintTop_toTopOf="@id/tv_voice_room_my_level_start" />
+    <ProgressBar
+        android:id="@id/pb_voice_room_my_level"
+        style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+        android:layout_width="0dp"
+        android:layout_height="6dp"
+        android:layout_marginTop="8dp"
+        android:max="100"
+        android:progressDrawable="@drawable/voiceroom_progress_my_wealth_level"
+        android:layout_marginEnd="20dp"
+        app:layout_constraintBottom_toTopOf="@id/tv_voice_room_my_level_tip"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tv_voice_room_my_level_start"
+        app:layout_constraintTop_toBottomOf="@id/tv_voice_room_my_level_start" />
+    <TextView
+        android:id="@id/tv_voice_room_my_level_tip"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="12dp"
+        android:textColor="#ffffffff"
+        android:layout_marginTop="12dp"
+        android:layout_marginEnd="20dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tv_voice_room_my_level_start"
+        app:layout_constraintTop_toBottomOf="@id/pb_voice_room_my_level" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <View
+      android:id="@id/v_bt_level_bg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@drawable/voiceroom_bg_bottom_my_wealth_level"
+      android:layout_marginTop="20dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/cl_voice_room_my_level_top" />
+  <TextView
+      android:id="@id/tv_voice_room_my_level_description_tip"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:textColor="#ffffffff"
+      android:layout_marginTop="20dp"
+      android:text="@string/voiceroom_text_level_escription"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/v_bt_level_bg" />
+  <TextView
+      android:id="@id/tv_voice_room_my_level_description"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="#80ffffff"
+      android:gravity="center"
+      android:layout_marginTop="8dp"
+      android:text="@string/voiceroom_text_level_tip"
+      android:layout_marginStart="30dp"
+      android:layout_marginEnd="30dp"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_my_level_description_tip" />
+  <androidx.core.widget.NestedScrollView
+      android:id="@id/scroll_view"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@mipmap/bg_mylevel_rectangle"
+      android:layout_marginTop="12dp"
+      android:layout_marginBottom="@dimen/sw_44dp"
+      android:layout_marginStart="16dp"
+      android:layout_marginEnd="16dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_my_level_description">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+      <com.example.common.widget.GradientTextView
+          android:id="@id/tv_voice_room_my_level_level"
+          android:layout_width="0dp"
+          android:layout_height="56dp"
+          android:textSize="16dp"
+          android:textStyle="bold"
+          android:textColor="@color/white"
+          android:gravity="center"
+          android:text="@string/voiceroom_text_level"
+          app:color_angle="top_to_bottom"
+          app:end_color="#ffd3932d"
+          app:layout_constraintEnd_toStartOf="@id/tv_voice_room_my_level_icon"
+          app:layout_constraintStart_toStartOf="parent"
+          app:layout_constraintTop_toTopOf="parent"
+          app:start_color="#ffffe3ad" />
+      <com.example.common.widget.GradientTextView
+          android:id="@id/tv_voice_room_my_level_icon"
+          android:layout_width="0dp"
+          android:layout_height="56dp"
+          android:textSize="16dp"
+          android:textStyle="bold"
+          android:textColor="@color/white"
+          android:gravity="center"
+          android:text="@string/voiceroom_text_icon"
+          app:color_angle="top_to_bottom"
+          app:end_color="#ffd3932d"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toEndOf="@id/tv_voice_room_my_level_level"
+          app:layout_constraintTop_toTopOf="parent"
+          app:start_color="#ffffe3ad" />
+      <View
+          android:id="@id/v_top_divider"
+          android:layout_width="0.5dp"
+          android:layout_height="46dp"
+          android:background="#80ffd773"
+          app:layout_constraintBottom_toBottomOf="@id/tv_voice_room_my_level_level"
+          app:layout_constraintEnd_toEndOf="parent"
+          app:layout_constraintStart_toStartOf="parent" />
+      <androidx.recyclerview.widget.RecyclerView
+          android:id="@id/rv_voice_room_my_level_list"
+          android:layout_width="match_parent"
+          android:layout_height="match_parent"
+          app:layout_constraintBottom_toBottomOf="parent"
+          app:layout_constraintTop_toBottomOf="@id/tv_voice_room_my_level_icon" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+  </androidx.core.widget.NestedScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

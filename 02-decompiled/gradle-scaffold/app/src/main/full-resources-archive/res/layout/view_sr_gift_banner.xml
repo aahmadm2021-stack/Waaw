@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/item_view"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_70dp"
+    android:clipChildren="false"
+    android:clipToPadding="false">
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:layout_marginStart="@dimen/sw_9dp"
+      app:layout_constraintBottom_toBottomOf="@id/background"
+      app:layout_constraintStart_toStartOf="@id/background"
+      app:layout_constraintTop_toTopOf="@id/background" />
+  <com.example.common.widget.vap.VapAnimView
+      android:id="@id/background"
+      android:layout_width="@dimen/sw_250dp"
+      android:layout_height="@dimen/sw_58dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_gift_view_repeat_nickname"
+      android:layout_width="@dimen/sw_100dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_FFD400"
+      android:gravity="start|center_vertical"
+      android:layout_marginTop="@dimen/sw_15dp"
+      android:singleLine="true"
+      android:layout_marginStart="@dimen/sw_48dp"
+      app:layout_constraintStart_toStartOf="@id/background"
+      app:layout_constraintTop_toTopOf="@id/background" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_gift_view_repeat_name"
+      android:layout_width="@dimen/sw_100dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_10dp"
+      android:textColor="@color/color_FFD400"
+      android:gravity="start|center_vertical"
+      android:layout_marginTop="@dimen/sw_35dp"
+      app:layout_constraintStart_toStartOf="@id/tv_gift_view_repeat_nickname"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.appcompat.widget.AppCompatImageView
+      android:id="@id/iv_gift_view_repeat_icon"
+      android:layout_width="@dimen/sw_49dp"
+      android:layout_height="@dimen/sw_70dp"
+      android:layout_marginStart="@dimen/sw_156dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_gift_week_star"
+      style="@style/bg_gift_week_star_h16"
+      android:layout_marginStart="@dimen/sw_9dp"
+      app:layout_constraintStart_toStartOf="@id/iv_gift_view_repeat_icon"
+      app:layout_constraintTop_toTopOf="@id/iv_gift_view_repeat_icon" />
+  <com.example.common.widget.PersonalizationTextView
+      android:id="@id/tv_gift_view_repeat_count"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:layout_marginStart="@dimen/sw_25dp"
+      app:fontHeight="@dimen/sw_21dp"
+      app:fontSpace="@dimen/sw_1dp"
+      app:fontWidth="@dimen/sw_15dp"
+      app:layout_constraintStart_toEndOf="@id/iv_gift_view_repeat_icon"
+      app:layout_constraintTop_toTopOf="@id/iv_gift_view_repeat_icon" />
+  <com.showroom.widgets.GiftBannerWinView
+      android:id="@id/gift_banner_win"
+      android:layout_width="@dimen/sw_128dp"
+      android:layout_height="@dimen/sw_28dp"
+      android:background="@mipmap/icon_gift_banner_win"
+      android:visibility="visible"
+      android:layout_marginBottom="@dimen/sw_6dp"
+      android:layout_marginStart="@dimen/sw_2dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_gift_view_repeat_icon"
+      app:layout_constraintStart_toEndOf="@id/iv_gift_view_repeat_icon" />
+  <com.example.common.widget.vap.VapAnimView
+      android:id="@id/vap_coin_explosion"
+      android:layout_width="@dimen/sw_124dp"
+      android:layout_height="@dimen/sw_65dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_gift_view_repeat_icon"
+      app:layout_constraintEnd_toEndOf="@id/gift_banner_win"
+      app:layout_constraintStart_toStartOf="@id/gift_banner_win" />
+</androidx.constraintlayout.widget.ConstraintLayout>

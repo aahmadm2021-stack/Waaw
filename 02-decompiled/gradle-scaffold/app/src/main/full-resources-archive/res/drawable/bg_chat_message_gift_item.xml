@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+  <item>
+    <shape>
+      <gradient
+          android:startColor="@color/color_47c2be"
+          android:endColor="@color/color_47c2be"
+          android:angle="0"
+          android:centerColor="@color/color_2aa9a5" />
+      <corners android:radius="@dimen/sw_8dp" />
+    </shape>
+  </item>
+  <item android:gravity="center" android:drawable="@mipmap/bg_gift_snowflake" />
+</layer-list>

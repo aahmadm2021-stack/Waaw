@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_gravity="center_horizontal">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="@dimen/sw_315dp"
+      android:layout_height="wrap_content"
+      android:layout_gravity="center_horizontal"
+      android:background="@mipmap/bg_week_start_first"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/voice_room_iv_month_avatar"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:background="@mipmap/icon_week_icon"
+        android:layout_marginTop="@dimen/sw_9dp"
+        android:layout_marginBottom="@dimen/sw_9dp"
+        android:layout_marginStart="@dimen/sw_12dp"
+        android:layout_marginVertical="@dimen/sw_9dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.MarqueeTextView
+        android:id="@id/voice_room_tv_month_gift_nike"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:textColor="#fffdeb26"
+        android:textDirection="locale"
+        android:layout_marginStart="@dimen/sw_4dp"
+        app:layout_constraintBottom_toTopOf="@id/voice_room_tv_month_gift_context"
+        app:layout_constraintEnd_toStartOf="@id/voice_room_tv_month_gift_name"
+        app:layout_constraintStart_toEndOf="@id/voice_room_iv_month_avatar"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/voice_room_tv_month_gift_context"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/color_FFFFFF"
+        android:maxLines="3"
+        android:textDirection="locale"
+        android:paddingEnd="@dimen/sw_12dp"
+        android:layout_marginStart="@dimen/sw_4dp"
+        android:layout_marginEnd="@dimen/sw_8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/voice_room_tv_month_gift_name"
+        app:layout_constraintStart_toEndOf="@id/voice_room_iv_month_avatar"
+        app:layout_constraintTop_toBottomOf="@id/voice_room_tv_month_gift_nike" />
+    <TextView
+        android:id="@id/voice_room_tv_month_gift_name"
+        android:layout_width="@dimen/sw_72dp"
+        android:layout_height="@dimen/sw_24dp"
+        android:textSize="@dimen/sw_10dp"
+        android:textStyle="bold"
+        android:textColor="#ff562703"
+        android:gravity="center"
+        android:background="@mipmap/icon_week_star_first_go"
+        android:text="@string/text_room_week_gift_go"
+        android:layout_marginEnd="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

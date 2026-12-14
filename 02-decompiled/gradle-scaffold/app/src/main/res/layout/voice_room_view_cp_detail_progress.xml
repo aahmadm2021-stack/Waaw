@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/root"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <View
+      android:id="@id/bg"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/sw_14dp"
+      android:background="@drawable/voiceroom_cp_detail_progressbar_bg_default"
+      android:layout_marginLeft="@dimen/sw_15dp"
+      android:layout_marginRight="@dimen/sw_15dp"
+      android:layout_marginHorizontal="@dimen/sw_15dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.voiceroom.widgets.cp_progress.VoiceRoomCpProgressLight
+      android:id="@id/progressLight"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/sw_40dp"
+      android:layout_marginEnd="@dimen/_sw_15dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="@id/progress"
+      app:layout_constraintStart_toStartOf="@id/progress"
+      app:layout_constraintTop_toTopOf="parent" />
+  <View
+      android:id="@id/progress"
+      android:layout_width="@dimen/sw_15dp"
+      android:layout_height="@dimen/sw_10dp"
+      android:background="@drawable/voiceroom_cp_detail_progressbar_bg"
+      android:layout_marginStart="@dimen/sw_2dp"
+      app:layout_constraintBottom_toBottomOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toTopOf="@id/bg" />
+  <View
+      android:id="@id/progressMask"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/sw_10dp"
+      android:background="@mipmap/bg_voiceroom_cp_detail_level_progressbar_ing_light"
+      app:layout_constraintBottom_toBottomOf="@id/progress"
+      app:layout_constraintEnd_toEndOf="@id/progress"
+      app:layout_constraintStart_toStartOf="@id/progress"
+      app:layout_constraintTop_toTopOf="@id/progress" />
+  <ImageView
+      android:id="@id/progressStar"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_10dp"
+      android:visibility="invisible"
+      android:src="@mipmap/bg_voiceroom_cp_detail_level_progressbar_ing_star"
+      app:layout_constraintBottom_toBottomOf="@id/progress"
+      app:layout_constraintEnd_toEndOf="@id/progress"
+      app:layout_constraintTop_toTopOf="@id/progress" />
+  <androidx.constraintlayout.widget.Group
+      android:id="@id/progressGroup"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="invisible"
+      app:constraint_referenced_ids="progressLight,progress,progressMask" />
+</androidx.constraintlayout.widget.ConstraintLayout>

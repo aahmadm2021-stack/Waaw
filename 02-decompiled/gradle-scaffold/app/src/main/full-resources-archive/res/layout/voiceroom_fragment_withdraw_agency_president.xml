@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <View
+      android:id="@id/view_voice_room_collected_by_the_president_of_the_guild"
+      android:layout_width="match_parent"
+      android:layout_height="92dp"
+      android:background="@mipmap/bg_voice_room_collected_by_the_president_of_the_guild"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/img_voice_room_collected_by_the_president_of_the_guild_avatar"
+      android:layout_width="48dp"
+      android:layout_height="48dp"
+      android:layout_marginStart="12dp"
+      app:layout_constraintBottom_toBottomOf="@id/view_voice_room_collected_by_the_president_of_the_guild"
+      app:layout_constraintStart_toStartOf="@id/view_voice_room_collected_by_the_president_of_the_guild"
+      app:layout_constraintTop_toTopOf="@id/view_voice_room_collected_by_the_president_of_the_guild" />
+  <TextView
+      android:id="@id/tv_voice_room_collected_by_the_president_of_the_guild_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:layout_marginStart="10dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_id"
+      app:layout_constraintStart_toEndOf="@id/img_voice_room_collected_by_the_president_of_the_guild_avatar"
+      app:layout_constraintTop_toTopOf="@id/img_voice_room_collected_by_the_president_of_the_guild_avatar" />
+  <TextView
+      android:id="@id/tv_voice_room_collected_by_the_president_of_the_guild_id"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="#99ffffff"
+      android:layout_marginTop="8dp"
+      app:layout_constraintBottom_toBottomOf="@id/img_voice_room_collected_by_the_president_of_the_guild_avatar"
+      app:layout_constraintStart_toStartOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_name"
+      app:layout_constraintTop_toBottomOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_name" />
+  <ImageView
+      android:id="@id/img_voice_room_collected_by_the_president_of_the_guild_copy"
+      android:layout_width="14dp"
+      android:layout_height="14dp"
+      android:src="@mipmap/icon_white_copy"
+      android:layout_marginStart="4dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_id"
+      app:layout_constraintStart_toEndOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_id"
+      app:layout_constraintTop_toTopOf="@id/tv_voice_room_collected_by_the_president_of_the_guild_id" />
+  <TextView
+      android:id="@id/tv_voice_room_collected_by_the_president_of_the_guild"
+      android:layout_width="14dp"
+      android:layout_height="4dp"
+      android:textSize="10dp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_marginEnd="12dp"
+      app:layout_constraintBottom_toBottomOf="@id/view_voice_room_collected_by_the_president_of_the_guild"
+      app:layout_constraintEnd_toEndOf="@id/view_voice_room_collected_by_the_president_of_the_guild"
+      app:layout_constraintTop_toTopOf="@id/view_voice_room_collected_by_the_president_of_the_guild" />
+  <TextView
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="12dp"
+      android:textColor="@color/color_808080"
+      android:layout_marginTop="10dp"
+      android:text="@string/voiceroom_collected_by_the_president_of_the_guild_tip"
+      app:layout_constraintTop_toBottomOf="@id/view_voice_room_collected_by_the_president_of_the_guild" />
+  <TextView
+      android:id="@id/tv_salary_extraction_rules"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="10dp"
+      android:textColor="@color/color_808080"
+      android:gravity="center"
+      android:layout_margin="16dp"
+      app:layout_constraintBottom_toBottomOf="parent" />
+  <TextView
+      android:id="@id/tv_confirm"
+      android:layout_width="match_parent"
+      android:layout_height="56dp"
+      android:textSize="16dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_them_btn_husn_text_color"
+      android:gravity="center"
+      android:background="@drawable/them_light_select_button"
+      android:layout_marginLeft="16dp"
+      android:layout_marginRight="16dp"
+      android:layout_marginBottom="16dp"
+      android:text="@string/text_Confirm"
+      android:layout_marginHorizontal="16dp"
+      app:layout_constraintBottom_toTopOf="@id/tv_salary_extraction_rules"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

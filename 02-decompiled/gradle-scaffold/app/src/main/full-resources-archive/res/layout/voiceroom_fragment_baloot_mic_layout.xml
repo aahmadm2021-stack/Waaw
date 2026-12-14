@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <androidx.legacy.widget.Space
+      android:id="@id/betting_top_margin"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="1:1"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:layout_constraintWidth_percent="0.167" />
+  <FrameLayout
+      android:id="@id/fl_betting"
+      android:layout_width="221dp"
+      android:layout_height="107dp"
+      android:visibility="invisible"
+      app:layout_constraintDimensionRatio="111:64"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/betting_top_margin">
+    <ImageView
+        android:layout_width="221dp"
+        android:layout_height="107dp"
+        android:src="@mipmap/voiceroom_baloot_bg_betting" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/voiceroom_color_6e5723"
+        android:gravity="center"
+        android:layout_gravity="start|bottom"
+        android:layout_marginBottom="13.5dp"
+        android:text="@string/voiceroom_text_betting"
+        android:drawablePadding="4dp"
+        android:drawableStart="@mipmap/voiceroom_baloot_ic_betting_gold"
+        android:layout_marginStart="20dp" />
+    <LinearLayout
+        android:layout_width="92dp"
+        android:layout_height="22dp"
+        android:gravity="center_vertical"
+        android:layout_gravity="end|bottom"
+        android:background="@drawable/bg_voice_round_all_black_a30"
+        android:layout_marginBottom="13dp"
+        android:layout_marginEnd="20dp">
+      <ImageView
+          android:id="@id/iv_betting_minus"
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:visibility="gone"
+          android:src="@drawable/voiceroom_baloot_btn_betting_minus"
+          android:layout_marginStart="1dp" />
+      <TextView
+          android:id="@id/tv_betting_value"
+          android:layout_width="0dp"
+          android:layout_height="wrap_content"
+          android:textSize="12dp"
+          android:textStyle="bold|italic"
+          android:textColor="@color/white"
+          android:gravity="center"
+          android:layout_weight="1" />
+      <ImageView
+          android:id="@id/iv_betting_plus"
+          android:layout_width="20dp"
+          android:layout_height="20dp"
+          android:visibility="gone"
+          android:src="@drawable/voiceroom_baloot_btn_betting_plus"
+          android:layout_marginEnd="1dp" />
+    </LinearLayout>
+  </FrameLayout>
+  <ImageView
+      android:id="@id/iv_desk_card"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:src="@mipmap/voiceroom_baloot_desk_card"
+      app:layout_constraintBottom_toTopOf="@id/ll_ready_btn"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/fl_betting" />
+  <fragment
+      android:id="@id/fragment_baloot_mic_seat"
+      android:name="com.voiceroom.ui.fragment.game.BalootMicSeatFragment"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintTop_toTopOf="parent" />
+  <LinearLayout
+      android:id="@id/ll_ready_btn"
+      android:layout_width="wrap_content"
+      android:layout_height="49dp"
+      android:gravity="center"
+      android:orientation="horizontal"
+      android:visibility="invisible"
+      app:layout_constraintBottom_toBottomOf="@id/fragment_baloot_mic_seat"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent">
+    <TextView
+        android:id="@id/tv_ready"
+        android:layout_width="113dp"
+        android:layout_height="49dp"
+        android:textStyle="bold|italic"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@drawable/voiceroom_baloot_btn_ready"
+        android:visibility="gone"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="6dp"
+        android:text="@string/voiceroom_text_ready"
+        android:layout_marginHorizontal="6dp" />
+    <TextView
+        android:id="@id/tv_start"
+        android:layout_width="113dp"
+        android:layout_height="49dp"
+        android:textStyle="bold|italic"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@drawable/voiceroom_baloot_btn_start"
+        android:visibility="gone"
+        android:layout_marginLeft="6dp"
+        android:layout_marginRight="6dp"
+        android:text="@string/voiceroom_text_start"
+        android:layout_marginHorizontal="6dp" />
+  </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

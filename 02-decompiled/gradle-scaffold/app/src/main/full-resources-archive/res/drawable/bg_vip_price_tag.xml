@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:useLevel="false">
+  <gradient
+      android:startColor="#ffff0c0d"
+      android:endColor="#ffff33ea"
+      android:angle="90" />
+  <corners
+      android:topLeftRadius="11dp"
+      android:topRightRadius="11dp"
+      android:bottomRightRadius="11dp" />
+</shape>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/cl_user_info_All"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_chat_userinfo_item"
+    android:padding="@dimen/sw_12dp">
+  <ImageView
+      android:id="@id/iv_user_avatar"
+      android:layout_width="@dimen/sw_84dp"
+      android:layout_height="@dimen/sw_84dp"
+      android:src="@mipmap/icon_default_circular"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_user_nickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:ellipsize="end"
+      android:layout_marginTop="@dimen/sw_1dp"
+      android:maxLines="1"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constrainedWidth="true"
+      app:layout_constraintEnd_toStartOf="@id/ll_label"
+      app:layout_constraintHorizontal_bias="0"
+      app:layout_constraintHorizontal_chainStyle="packed"
+      app:layout_constraintStart_toEndOf="@id/iv_user_avatar"
+      app:layout_constraintTop_toTopOf="@id/iv_user_avatar" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/ll_label"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center_vertical"
+      android:orientation="horizontal"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/tv_user_nickname"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toEndOf="@id/tv_user_nickname"
+      app:layout_constraintTop_toTopOf="@id/tv_user_nickname">
+    <com.example.common.widget.AgeGenderView
+        android:id="@id/user_info_age"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/sw_16dp"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/white"
+        android:paddingStart="@dimen/sw_6dp"
+        android:paddingEnd="@dimen/sw_6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/iconCharmLevel"
+        android:layout_width="@dimen/sw_46dp"
+        android:layout_height="@dimen/sw_24dp"
+        android:layout_marginStart="@dimen/sw_7dp"
+        app:layout_constraintBottom_toBottomOf="@id/user_info_age"
+        app:layout_constraintStart_toEndOf="@id/user_info_age"
+        app:layout_constraintTop_toTopOf="@id/user_info_age" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <TextView
+      android:id="@id/tv_intro"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_808080"
+      android:layout_marginTop="@dimen/sw_9dp"
+      app:layout_constraintStart_toStartOf="@id/tv_user_nickname"
+      app:layout_constraintTop_toBottomOf="@id/tv_user_nickname" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+  <View
+      android:id="@id/bg"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_180dp"
+      android:background="@drawable/bg_white_r8"
+      android:layout_marginLeft="@dimen/sw_12dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_12dp"
+      android:layout_marginHorizontal="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_333333"
+      android:layout_margin="@dimen/sw_12dp"
+      android:text="@string/text_live_data"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toTopOf="@id/bg" />
+  <View
+      android:id="@id/income_bg"
+      android:layout_width="@dimen/sw_327dp"
+      android:layout_height="@dimen/sw_40dp"
+      android:background="@drawable/bg_f5f5f5_r8"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/title" />
+  <TextView
+      android:id="@id/diamond"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:drawablePadding="@dimen/sw_6dp"
+      android:drawableStart="@mipmap/icon_base_diamond"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/income_bg"
+      app:layout_constraintStart_toStartOf="@id/income_bg"
+      app:layout_constraintTop_toTopOf="@id/income_bg" />
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_7e7e7e"
+      android:text="@string/text_live_income"
+      android:layout_marginEnd="@dimen/sw_12dp"
+      app:layout_constraintBottom_toBottomOf="@id/income_bg"
+      app:layout_constraintEnd_toEndOf="@id/income_bg"
+      app:layout_constraintTop_toTopOf="@id/income_bg" />
+  <TextView
+      android:id="@id/views_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_7e7e7e"
+      android:layout_marginTop="@dimen/sw_30dp"
+      android:text="@string/text_views"
+      app:layout_constraintEnd_toStartOf="@id/start_line"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/income_bg" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/views_context"
+      android:layout_width="@dimen/sw_76dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:maxLines="1"
+      app:layout_constraintEnd_toStartOf="@id/start_line"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/views_title" />
+  <View
+      android:id="@id/start_line"
+      android:layout_width="@dimen/sw_1dp"
+      android:layout_height="@dimen/sw_21dp"
+      android:background="@color/color_e4e4e4"
+      android:layout_marginTop="@dimen/sw_38dp"
+      android:layout_marginStart="@dimen/sw_120dp"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/income_bg" />
+  <TextView
+      android:id="@id/fans_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_7e7e7e"
+      android:layout_marginTop="@dimen/sw_30dp"
+      android:text="@string/text_new_fans"
+      app:layout_constraintEnd_toStartOf="@id/end_line"
+      app:layout_constraintStart_toEndOf="@id/start_line"
+      app:layout_constraintTop_toBottomOf="@id/income_bg" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/fans_context"
+      android:layout_width="@dimen/sw_76dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:maxLines="1"
+      app:layout_constraintEnd_toStartOf="@id/end_line"
+      app:layout_constraintStart_toEndOf="@id/start_line"
+      app:layout_constraintTop_toBottomOf="@id/fans_title" />
+  <View
+      android:id="@id/end_line"
+      android:layout_width="@dimen/sw_1dp"
+      android:layout_height="@dimen/sw_21dp"
+      android:background="@color/color_e4e4e4"
+      android:layout_marginTop="@dimen/sw_38dp"
+      android:layout_marginEnd="@dimen/sw_120dp"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/income_bg" />
+  <TextView
+      android:id="@id/gift_title"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/color_7e7e7e"
+      android:layout_marginTop="@dimen/sw_30dp"
+      android:text="@string/text_received_gift"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toEndOf="@id/end_line"
+      app:layout_constraintTop_toBottomOf="@id/income_bg" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/gift_context"
+      android:layout_width="@dimen/sw_76dp"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/theme_color"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:maxLines="1"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toEndOf="@id/end_line"
+      app:layout_constraintTop_toBottomOf="@id/gift_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

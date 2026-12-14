@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/container"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_38dp">
+  <ImageView
+      android:id="@id/img_play_status"
+      android:layout_width="@dimen/sw_16dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:layout_marginLeft="@dimen/sw_10dp"
+      android:layout_marginRight="@dimen/sw_10dp"
+      android:src="@mipmap/chat_aduio_play_out_3"
+      android:layout_marginHorizontal="@dimen/sw_10dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_time"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textColor="@color/color_333333"
+      android:layout_marginLeft="@dimen/sw_10dp"
+      android:layout_marginRight="@dimen/sw_10dp"
+      android:text="0''"
+      android:maxLines="1"
+      android:layout_marginHorizontal="@dimen/sw_10dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toStartOf="@id/img_play_status"
+      app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

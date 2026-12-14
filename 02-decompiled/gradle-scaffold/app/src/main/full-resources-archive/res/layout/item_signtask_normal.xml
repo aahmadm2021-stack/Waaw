@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <View
+        android:id="@id/bg"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_78dp"
+        android:background="@mipmap/ic_sign_task_item_nor"
+        android:layout_marginTop="@dimen/sw_3dp"
+        android:layout_marginStart="@dimen/sw_3dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.MarqueeTextView
+        android:id="@id/day"
+        android:layout_width="@dimen/sw_58dp"
+        android:layout_height="@dimen/sw_19dp"
+        android:textSize="10dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@mipmap/ic_sign_task_day"
+        android:paddingLeft="@dimen/sw_5dp"
+        android:paddingRight="@dimen/sw_5dp"
+        android:paddingHorizontal="@dimen/sw_5dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/gift"
+        android:layout_width="@dimen/sw_54dp"
+        android:layout_height="@dimen/sw_54dp"
+        android:src="@mipmap/icon_base_gold"
+        app:layout_constraintBottom_toBottomOf="@id/bg"
+        app:layout_constraintEnd_toEndOf="@id/bg"
+        app:layout_constraintStart_toStartOf="@id/bg"
+        app:layout_constraintTop_toTopOf="@id/bg" />
+    <com.example.common.widget.MarqueeTextView
+        android:id="@id/remedy"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/sw_18dp"
+        android:textSize="10dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@mipmap/ic_sign_task_remedy_status_bg"
+        android:paddingLeft="@dimen/sw_5dp"
+        android:paddingRight="@dimen/sw_5dp"
+        android:visibility="gone"
+        android:text="@string/text_sign_task_remddy"
+        android:paddingHorizontal="@dimen/sw_5dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg"
+        app:layout_constraintEnd_toEndOf="@id/bg"
+        app:layout_constraintStart_toStartOf="@id/bg" />
+    <ImageView
+        android:id="@id/isSign"
+        android:layout_width="@dimen/sw_20dp"
+        android:layout_height="@dimen/sw_20dp"
+        android:visibility="gone"
+        android:layout_margin="@dimen/sw_5dp"
+        android:src="@mipmap/ic_sign_task_is_sign"
+        app:layout_constraintBottom_toBottomOf="@id/bg"
+        app:layout_constraintEnd_toEndOf="@id/bg" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

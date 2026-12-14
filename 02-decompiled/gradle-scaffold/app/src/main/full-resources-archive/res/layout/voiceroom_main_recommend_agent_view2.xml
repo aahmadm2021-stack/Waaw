@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:layout_marginBottom="@dimen/sw_12dp"
+    android:layout_marginStart="@dimen/sw_14dp"
+    android:layout_marginEnd="@dimen/sw_12dp">
+  <com.youth.banner.Banner
+      android:id="@id/bannerRecommendAgent"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_108dp"
+      app:banner_auto_loop="true"
+      app:banner_indicator_gravity="center"
+      app:banner_indicator_height="@dimen/sw_3dp"
+      app:banner_indicator_marginTop="@dimen/sw_10dp"
+      app:banner_indicator_normal_color="@color/color_a19391"
+      app:banner_indicator_normal_width="@dimen/sw_3dp"
+      app:banner_indicator_radius="@dimen/sw_8dp"
+      app:banner_indicator_selected_color="@color/color_white"
+      app:banner_indicator_selected_width="@dimen/sw_18dp"
+      app:banner_indicator_space="@dimen/sw_8dp"
+      app:banner_infinite_loop="true"
+      app:banner_loop_time="3000"
+      app:banner_orientation="horizontal"
+      app:banner_radius="@dimen/sw_8dp" />
+</LinearLayout>

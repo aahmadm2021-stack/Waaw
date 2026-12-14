@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/sw_295dp"
+    android:layout_height="@dimen/sw_191dp"
+    android:gravity="center"
+    android:layout_gravity="center"
+    android:orientation="vertical"
+    android:background="@drawable/voiceroom_background_dialog"
+    android:padding="24dp">
+  <TextView
+      android:id="@id/tv_dialog_title"
+      android:layout_width="@dimen/sw_259dp"
+      android:layout_height="@dimen/sw_21dp"
+      android:textSize="@dimen/sw_18sp"
+      android:textStyle="bold"
+      android:textColor="@color/color_black"
+      android:gravity="center"
+      android:layout_marginBottom="8dp"
+      android:text="@string/voiceroom_text_upload_failed_title" />
+  <TextView
+      android:id="@id/tv_dialog_message"
+      android:layout_width="@dimen/sw_259dp"
+      android:layout_height="@dimen/sw_51dp"
+      android:textSize="@dimen/sw_14sp"
+      android:textStyle="bold"
+      android:textColor="@color/color_user_info_default"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_4dp"
+      android:layout_marginBottom="24dp"
+      android:text="@string/voiceroom_text_upload_failed_desc" />
+  <TextView
+      android:id="@id/btn_dialog_confirm"
+      android:layout_width="@dimen/sw_191dp"
+      android:layout_height="@dimen/sw_44dp"
+      android:textSize="@dimen/sw_16sp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/theme_dark_select_button"
+      android:text="OK" />
+</LinearLayout>

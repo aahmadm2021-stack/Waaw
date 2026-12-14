@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/sw_103dp"
+    android:layout_height="@dimen/sw_32dp"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:background="@mipmap/bg_game_win_gold_bubble"
+    android:layoutDirection="0">
+  <ImageView
+      android:id="@id/ivGoldIcon"
+      android:layout_width="@dimen/sw_18dp"
+      android:layout_height="@dimen/sw_18dp"
+      android:src="@mipmap/icon_base_gold" />
+  <com.example.common.widget.GradientTextView
+      android:id="@id/tvWinGold"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textStyle="bold"
+      android:textColor="@color/game_win_gold_bubble_gold"
+      android:singleLine="true"
+      android:includeFontPadding="false"
+      android:textDirection="ltr"
+      android:layout_marginStart="@dimen/sw_2dp"
+      app:end_color="#ffffe682"
+      app:start_color="#fffffcb8" />
+</LinearLayout>

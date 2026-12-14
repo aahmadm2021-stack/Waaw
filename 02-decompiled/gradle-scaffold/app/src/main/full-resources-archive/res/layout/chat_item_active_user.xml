@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="80dp"
+    android:layout_height="wrap_content"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp"
+    android:paddingVertical="12dp">
+  <com.example.common.widget.textview.CircleImageView
+      android:id="@id/iv_avatar"
+      android:layout_width="56dp"
+      android:layout_height="56dp"
+      android:layout_marginTop="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <View
+      android:id="@id/view_bg"
+      android:layout_width="64dp"
+      android:layout_height="64dp"
+      android:background="@mipmap/icon_calls_avatar_bg"
+      android:visibility="gone"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.example.common.widget.textview.CircleImageView
+      android:id="@id/civRegion"
+      android:layout_width="20dp"
+      android:layout_height="20dp"
+      android:layout_marginBottom="-1dp"
+      android:layout_marginEnd="-1dp"
+      app:civ_border_color="@color/color_FFFFFF"
+      app:civ_border_width="1dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_avatar"
+      app:layout_constraintEnd_toEndOf="@id/iv_avatar" />
+  <TextView
+      android:id="@id/tv_nickname"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="13dp"
+      android:textColor="@color/color_212125"
+      android:gravity="center_horizontal"
+      android:paddingLeft="4dp"
+      android:paddingRight="4dp"
+      android:layout_marginTop="8dp"
+      android:singleLine="true"
+      android:paddingHorizontal="4dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_avatar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

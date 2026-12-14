@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/theme_bg_page2">
+  <include android:id="@id/includedBlackListTitle" layout="@layout/base_title_bar_view_white" />
+  <com.scwang.smart.refresh.layout.SmartRefreshLayout
+      android:id="@id/srlUserList"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:layout_weight="1">
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rvUserList"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+  </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+  <com.example.common.widget.NavigationBarHeightView android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

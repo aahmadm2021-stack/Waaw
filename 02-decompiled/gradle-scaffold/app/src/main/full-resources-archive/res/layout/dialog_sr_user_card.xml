@@ -1,0 +1,291 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <View
+      android:id="@id/bvVoiceRoomGameList"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:background="@drawable/bg_blur_top_r14"
+      android:layout_marginTop="@dimen/sw_64dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:top_left_radius="@dimen/sw_14dp"
+      app:top_right_radius="@dimen/sw_14dp" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/svgVoiceRoomCardBg"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      app:layout_constraintDimensionRatio="375:200"
+      app:layout_constraintTop_toTopOf="@id/bvVoiceRoomGameList" />
+  <com.example.common.widget.SVGAImageView2
+      android:id="@id/svgaDialogCardUserInfo"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="@dimen/sw_15dp"
+      android:scaleType="fitXY"
+      app:layout_constraintDimensionRatio="1:0.225"
+      app:layout_constraintTop_toTopOf="parent" />
+  <com.showroom.widgets.ShowRoomBaseMsgAvatar
+      android:id="@id/userAvatar"
+      android:layout_width="@dimen/sw_129dp"
+      android:layout_height="@dimen/sw_129dp"
+      app:AvatarView_foreground="@drawable/bg_user_card_avatar_frame"
+      app:layout_constraintBottom_toTopOf="@id/voiceRoomTvDialogUserInfoNickname"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <ImageView
+      android:id="@id/voiceRoomIvDialogRoomInfoMore"
+      android:layout_width="@dimen/sw_28dp"
+      android:layout_height="@dimen/sw_28dp"
+      android:layout_marginTop="@dimen/sw_18dp"
+      android:src="@mipmap/showroom_icon_dialog_user_info_more"
+      android:layout_marginStart="@dimen/sw_16dp"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/bvVoiceRoomGameList" />
+  <ImageView
+      android:id="@id/voiceRoomIvDialogRoomInfoCp"
+      android:layout_width="@dimen/sw_64dp"
+      android:layout_height="@dimen/sw_24dp"
+      android:visibility="gone"
+      android:src="@mipmap/icon_card_user_info_co_btn"
+      android:layout_marginEnd="@dimen/sw_16dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomIvDialogRoomInfoMore"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomIvDialogRoomInfoMore" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/voiceRoomTvDialogUserInfoNickname"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textColor="@color/color_white"
+      android:layout_marginBottom="@dimen/sw_8dp"
+      android:maxWidth="@dimen/sw_167dp"
+      app:layout_constraintBottom_toTopOf="@id/voiceRoomTvDialogUserInfoCuteId"
+      app:layout_constraintEnd_toStartOf="@id/voiceRoomTvDialogUserInfoAge"
+      app:layout_constraintStart_toEndOf="parent" />
+  <com.example.common.widget.AgeGenderView
+      android:id="@id/voiceRoomTvDialogUserInfoAge"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_16dp"
+      android:textSize="@dimen/sw_10dp"
+      android:textColor="@color/color_white"
+      android:paddingStart="@dimen/sw_6dp"
+      android:paddingEnd="@dimen/sw_6dp"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomTvDialogUserInfoNickname"
+      app:layout_constraintEnd_toStartOf="@id/ivVoiceRoomTvDialogUserInfoAgency"
+      app:layout_constraintStart_toEndOf="@id/voiceRoomTvDialogUserInfoNickname"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomTvDialogUserInfoNickname" />
+  <ImageView
+      android:id="@id/ivVoiceRoomTvDialogUserInfoAgency"
+      style="@style/view_guild_name_icon"
+      android:visibility="gone"
+      android:layout_marginStart="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomTvDialogUserInfoNickname"
+      app:layout_constraintEnd_toStartOf="parent"
+      app:layout_constraintStart_toEndOf="@id/voiceRoomTvDialogUserInfoAge"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomTvDialogUserInfoNickname" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/voiceRoomTvDialogUserInfoAgency"
+      style="@style/view_guild_name_text"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="@id/ivVoiceRoomTvDialogUserInfoAgency"
+      app:layout_constraintRight_toRightOf="@id/ivVoiceRoomTvDialogUserInfoAgency"
+      app:layout_constraintTop_toTopOf="@id/ivVoiceRoomTvDialogUserInfoAgency"
+      app:textBold="true" />
+  <com.example.common.widget.UserIdView
+      android:id="@id/voiceRoomTvDialogUserInfoCuteId"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_21dp"
+      android:layout_marginBottom="@dimen/sw_8dp"
+      android:layout_marginEnd="@dimen/sw_7dp"
+      app:gradient_copy_src="@mipmap/ic_btn_copy_mine_2"
+      app:gradient_cute_with="24dp"
+      app:gradient_item_padding="4dp"
+      app:gradient_text_color="@color/color_white_50"
+      app:gradient_text_size="16dp"
+      app:layout_constraintBottom_toTopOf="@id/voiceRoomIvDialogUserInfoMedal"
+      app:layout_constraintEnd_toStartOf="@id/view"
+      app:layout_constraintStart_toEndOf="parent" />
+  <View
+      android:id="@id/view"
+      android:layout_width="0.5dp"
+      android:layout_height="@dimen/sw_11dp"
+      android:background="@color/color_20white"
+      android:layout_marginStart="@dimen/sw_8dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomTvDialogUserInfoCuteId"
+      app:layout_constraintEnd_toStartOf="@id/voiceRoomIvDialogUserInfoRegion"
+      app:layout_constraintStart_toEndOf="@id/voiceRoomTvDialogUserInfoCuteId"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomTvDialogUserInfoCuteId" />
+  <ImageView
+      android:id="@id/voiceRoomIvDialogUserInfoRegion"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_16dp"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomTvDialogUserInfoCuteId"
+      app:layout_constraintEnd_toStartOf="@id/voiceRoomTvDialogUserInfoRegion"
+      app:layout_constraintStart_toEndOf="@id/view"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomTvDialogUserInfoCuteId" />
+  <TextView
+      android:id="@id/voiceRoomTvDialogUserInfoRegion"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_14dp"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white_50"
+      android:layout_marginStart="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="@id/voiceRoomTvDialogUserInfoCuteId"
+      app:layout_constraintEnd_toStartOf="parent"
+      app:layout_constraintStart_toEndOf="@id/voiceRoomIvDialogUserInfoRegion"
+      app:layout_constraintTop_toTopOf="@id/voiceRoomTvDialogUserInfoCuteId" />
+  <com.example.common.widget.VoiceRoomUserMedalView
+      android:id="@id/voiceRoomIvDialogUserInfoMedal"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginBottom="@dimen/sw_2dp"
+      app:layout_constraintBottom_toTopOf="@id/frVoiceRoomCardMedals"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:medal_dividerHorizontal="@dimen/sw_8dp" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/frVoiceRoomCardMedals"
+      android:layout_width="@dimen/sw_255dp"
+      android:layout_height="@dimen/sw_47dp"
+      android:background="@mipmap/bg_card_medals"
+      android:layout_marginBottom="@dimen/sw_2dp"
+      app:layout_constraintBottom_toTopOf="@id/frVoiceRoomCardCp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent">
+    <TextView
+        android:id="@id/tvVoiceRoomCardMedalsTip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:textColor="#ff012651"
+        android:text="@string/text_medals"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/rvVoiceRoomCarMedalsList"
+        app:layout_constraintStart_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@id/rvVoiceRoomCarMedalsList"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/ivVoiceRoomCardMedalsTip"
+        app:layout_constraintStart_toEndOf="@id/tvVoiceRoomCardMedalsTip"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/ivVoiceRoomCardMedalsTip"
+        android:layout_width="@dimen/sw_16dp"
+        android:layout_height="@dimen/sw_16dp"
+        android:src="@mipmap/icon_card_info_back"
+        android:layout_marginStart="@dimen/sw_4dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="parent"
+        app:layout_constraintStart_toEndOf="@id/rvVoiceRoomCarMedalsList"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.example.common.widget.constraintLayout.AspectRatioConstraintLayout
+      android:id="@id/frVoiceRoomCardCp"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginLeft="@dimen/sw_10dp"
+      android:layout_marginTop="@dimen/sw_2dp"
+      android:layout_marginRight="@dimen/sw_10dp"
+      android:layout_marginBottom="@dimen/sw_8dp"
+      android:layout_marginHorizontal="@dimen/sw_10dp"
+      app:aspectRatio="3.17"
+      app:layout_constraintBottom_toTopOf="@id/rvUserOperateList">
+    <View
+        android:id="@id/viewVoiceRoomCardCpTop"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.07"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgVoiceRoomCardCpBg"
+        app:layout_constraintWidth_percent="0.92" />
+    <ImageView
+        android:id="@id/imgVoiceRoomCardCpBg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@mipmap/bg_test"
+        android:scaleType="fitXY"
+        app:background="@color/color_333333"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_voice_room_card_tip" />
+    <com.example.common.widget.SVGAImageView2
+        android:id="@id/svgaVoiceRoomCardCpAnim"
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_marginTop="@dimen/sw_4dp"
+        android:layout_marginBottom="@dimen/sw_4dp"
+        android:layout_marginVertical="@dimen/sw_4dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="@id/imgVoiceRoomCardCpBg"
+        app:layout_constraintStart_toStartOf="@id/imgVoiceRoomCardCpBg" />
+    <com.showroom.widgets.ShowRoomBaseMsgAvatar
+        android:id="@id/myAvatar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/sw_40dp"
+        app:AvatarView_background="@mipmap/icon_user_info_cp_avatar"
+        app:AvatarView_foreground="@mipmap/icon_user_info_cp_avatar_bg"
+        app:layout_constraintBottom_toBottomOf="@id/imgVoiceRoomCardCpBg"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewVoiceRoomCardCpTop"
+        app:layout_constraintWidth_percent="0.2" />
+    <com.showroom.widgets.ShowRoomBaseMsgAvatar
+        android:id="@id/otherAvatar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="@dimen/sw_40dp"
+        app:AvatarView_background="@mipmap/icon_user_info_cp_avatar"
+        app:AvatarView_foreground="@mipmap/icon_user_info_cp_avatar_bg"
+        app:layout_constraintBottom_toBottomOf="@id/imgVoiceRoomCardCpBg"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/viewVoiceRoomCardCpTop"
+        app:layout_constraintWidth_percent="0.2" />
+    <TextView
+        android:id="@id/tvOtherUserInfoLevel"
+        android:layout_width="@dimen/sw_102dp"
+        android:layout_height="@dimen/sw_22dp"
+        android:textSize="@dimen/sw_10dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:background="@mipmap/bg_user_info_cp_fall_love"
+        android:layout_marginBottom="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+  </com.example.common.widget.constraintLayout.AspectRatioConstraintLayout>
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rvUserOperateList"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_74dp"
+      android:layout_marginBottom="@dimen/sw_8dp"
+      android:minHeight="@dimen/sw_40dp"
+      android:layout_marginStart="@dimen/sw_16dp"
+      android:layout_marginEnd="@dimen/sw_16dp"
+      app:layout_constraintBottom_toTopOf="@id/rvUserMicOperateList" />
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rvUserMicOperateList"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_60dp"
+      android:layout_marginBottom="@dimen/sw_8dp"
+      android:layout_marginStart="@dimen/sw_16dp"
+      android:layout_marginEnd="@dimen/sw_16dp"
+      app:layout_constraintBottom_toTopOf="@id/bottomLine" />
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottomLine"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

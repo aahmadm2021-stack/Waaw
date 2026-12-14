@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+  <ImageView
+      android:id="@id/iv_match_game_error_cover"
+      android:layout_width="@dimen/sw_80dp"
+      android:layout_height="@dimen/sw_80dp"
+      android:layout_marginTop="@dimen/sw_180dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_match_error"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_ff2828"
+      android:gravity="center"
+      android:layout_marginTop="12dp"
+      android:text="@string/text_match_failed"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/iv_match_game_error_cover" />
+  <ImageView
+      android:id="@id/svg_match_anim"
+      android:layout_width="@dimen/sw_212dp"
+      android:layout_height="@dimen/sw_159dp"
+      android:src="@mipmap/icon_game_match_error"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_match_error" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/cl_game_match_create_room"
+      android:layout_width="@dimen/sw_126dp"
+      android:layout_height="@dimen/sw_44dp"
+      android:background="@drawable/theme_color_gradient_rect_btn"
+      app:layout_constraintEnd_toStartOf="@id/tv_game_match_cancel"
+      app:layout_constraintStart_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tv_game_match_cancel">
+    <ImageView
+        android:id="@id/iv_game_match_create_room"
+        android:layout_width="@dimen/sw_20dp"
+        android:layout_height="@dimen/sw_20dp"
+        android:src="@mipmap/icon_create_game"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/tv_game_match_create_room"
+        app:layout_constraintStart_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <TextView
+        android:id="@id/tv_game_match_create_room"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:text="@string/text_create"
+        android:layout_marginStart="6dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="parent"
+        app:layout_constraintStart_toEndOf="@id/iv_game_match_create_room"
+        app:layout_constraintTop_toTopOf="parent" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <TextView
+      android:id="@id/tv_game_match_cancel"
+      android:layout_width="@dimen/sw_126dp"
+      android:layout_height="@dimen/sw_44dp"
+      android:textSize="@dimen/sw_16dp"
+      android:textStyle="bold"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:background="@drawable/bg_game_match_cancel"
+      android:layout_marginTop="@dimen/sw_18dp"
+      android:text="@string/text_Cancel"
+      android:layout_marginStart="@dimen/sw_18dp"
+      app:layout_constraintEnd_toStartOf="parent"
+      app:layout_constraintStart_toEndOf="@id/cl_game_match_create_room"
+      app:layout_constraintTop_toBottomOf="@id/svg_match_anim" />
+  <TextView
+      android:id="@id/tv_match_error_msg"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textColor="@color/white"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_18dp"
+      android:text="@string/text_match_failed_tip"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/tv_game_match_cancel" />
+</androidx.constraintlayout.widget.ConstraintLayout>

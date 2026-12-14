@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/bgLucky"
+      android:layout_width="@dimen/sw_315dp"
+      android:layout_height="@dimen/sw_74dp"
+      android:background="@mipmap/bg_gift_lucky_amount_1">
+    <com.example.common.widget.GradientMarqueeTextView
+        android:id="@id/tv_gift_luck"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textStyle="bold"
+        android:layout_marginTop="@dimen/sw_20dp"
+        android:text="@string/showroom_lucky_total_coin_rebates"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/sw_12dp"
+        android:layout_marginEnd="@dimen/sw_90dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/iv_coin"
+        android:layout_width="@dimen/sw_20dp"
+        android:layout_height="@dimen/sw_20dp"
+        android:layout_marginTop="@dimen/sw_43dp"
+        android:src="@mipmap/icon_base_gold"
+        android:importantForAccessibility="no"
+        android:layout_marginStart="@dimen/sw_12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.GradientMarqueeTextView
+        android:id="@id/tv_amount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_25dp"
+        android:textStyle="bold"
+        android:textColor="#ffffe134"
+        android:maxWidth="@dimen/sw_163dp"
+        android:maxLines="1"
+        android:includeFontPadding="false"
+        android:layout_marginStart="@dimen/sw_6dp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_coin"
+        app:layout_constraintStart_toEndOf="@id/iv_coin"
+        app:layout_constraintTop_toTopOf="@id/iv_coin" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingStart="@dimen/sw_12dp"
+    android:paddingEnd="@dimen/sw_12dp"
+    android:layout_marginStart="@dimen/sw_12dp"
+    android:layout_marginEnd="@dimen/sw_12dp">
+  <ImageView
+      android:id="@id/civAvatar"
+      android:layout_width="@dimen/sw_56dp"
+      android:layout_height="@dimen/sw_56dp"
+      android:src="@drawable/icon_default_image"
+      app:civ_border_overlay="true"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/imgRegion"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_18dp"
+      app:layout_constraintBottom_toBottomOf="@id/civAvatar"
+      app:layout_constraintEnd_toEndOf="@id/civAvatar" />
+  <com.example.common.widget.GradientMarqueeTextView
+      android:id="@id/tvNike"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_16dp"
+      android:textColor="@color/color_333333"
+      android:layout_marginTop="@dimen/sw_8dp"
+      android:maxWidth="@dimen/sw_210dp"
+      android:singleLine="true"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintStart_toEndOf="@id/civAvatar"
+      app:layout_constraintTop_toTopOf="@id/civAvatar"
+      app:layout_constraintVertical_chainStyle="packed" />
+  <TextView
+      android:id="@id/tvId"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="@color/theme_color"
+      android:layout_marginTop="@dimen/sw_7dp"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintStart_toEndOf="@id/civAvatar"
+      app:layout_constraintTop_toBottomOf="@id/tvNike" />
+  <TextView
+      android:id="@id/tvTime"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textColor="#ffcac4c6"
+      android:textDirection="ltr"
+      app:layout_constraintBottom_toBottomOf="@id/tvId"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintTop_toTopOf="@id/tvId" />
+  <View
+      android:layout_width="match_parent"
+      android:layout_height="0.5dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toBottomOf="@id/civAvatar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

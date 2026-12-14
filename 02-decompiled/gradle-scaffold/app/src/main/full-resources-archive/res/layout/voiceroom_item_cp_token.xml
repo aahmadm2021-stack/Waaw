@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/bg"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:background="@drawable/voiceroom_bg_selector_invite_cp_item"
+      android:layout_margin="@dimen/sw_3dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:id="@id/iv_cp_token_bg"
+        android:layout_width="@dimen/sw_70dp"
+        android:layout_height="@dimen/sw_70dp"
+        android:layout_marginLeft="@dimen/sw_6dp"
+        android:layout_marginTop="@dimen/sw_6dp"
+        android:layout_marginRight="@dimen/sw_6dp"
+        android:src="@mipmap/voiceroom_bg_cp_token"
+        android:layout_marginHorizontal="@dimen/sw_6dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/iv_cp_token"
+        android:layout_width="@dimen/sw_45dp"
+        android:layout_height="@dimen/sw_45dp"
+        app:layout_constraintBottom_toBottomOf="@id/iv_cp_token_bg"
+        app:layout_constraintEnd_toEndOf="@id/iv_cp_token_bg"
+        app:layout_constraintStart_toStartOf="@id/iv_cp_token_bg"
+        app:layout_constraintTop_toTopOf="@id/iv_cp_token_bg" />
+    <com.example.common.widget.MarqueeTextView
+        android:id="@id/tv_price_coin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="#ffffe134"
+        android:gravity="center"
+        android:maxWidth="@dimen/sw_70dp"
+        android:drawablePadding="4dp"
+        android:drawableStart="@mipmap/voiceroom_ic_cp_propose_coin"
+        app:layout_constraintEnd_toEndOf="@id/iv_cp_token_bg"
+        app:layout_constraintStart_toStartOf="@id/iv_cp_token_bg"
+        app:layout_constraintTop_toBottomOf="@id/iv_cp_token_bg" />
+    <TextView
+        android:id="@id/tv_intimacy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_9dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/sw_3dp"
+        android:layout_marginBottom="@dimen/sw_6dp"
+        android:maxWidth="@dimen/sw_70dp"
+        android:maxLines="2"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@id/iv_cp_token_bg"
+        app:layout_constraintStart_toStartOf="@id/iv_cp_token_bg"
+        app:layout_constraintTop_toBottomOf="@id/tv_price_coin" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

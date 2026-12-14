@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/gameContent"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_gravity="bottom"
+      android:background="@color/transparent"
+      android:clickable="true">
+    <FrameLayout
+        android:id="@id/flWebViewGameV2"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:background="@color/transparent"
+        android:layout_marginTop="@dimen/sw_12dp"
+        app:layout_constraintBottom_toTopOf="@id/bottomLine"
+        app:layout_constraintTop_toTopOf="parent" />
+    <com.example.common.widget.NavigationBarHeightView
+        android:id="@id/bottomLine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/flWebViewGameV2" />
+    <com.example.common.widget.GameWinGoldAmountView
+        android:id="@id/gameWinGoldAmount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:layout_marginRight="@dimen/sw_12dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/flWebViewGameV2" />
+    <com.voiceroom.widgets.GameRankEntryView
+        android:id="@id/game_rank_entry"
+        android:layout_width="@dimen/sw_41dp"
+        android:layout_height="@dimen/sw_27dp"
+        android:layout_marginTop="@dimen/sw_34dp"
+        android:layoutDirection="0"
+        android:elevation="@dimen/sw_8dp"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintTop_toTopOf="@id/flWebViewGameV2" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <com.example.common.widget.GameWinGoldBubbleView
+      android:id="@id/gameWinGoldBubble"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:clickable="true" />
+</FrameLayout>

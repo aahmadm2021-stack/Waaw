@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center">
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:gravity="center"
+      android:orientation="horizontal"
+      android:layout_centerInParent="true">
+    <com.aigestudio.wheelpicker.widgets.WheelYearPicker
+        android:id="@id/wheel_date_picker_year"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@id/wheel_date_picker_year_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ff333333"
+        android:visibility="gone"
+        android:text="@string/Year"
+        android:layout_marginStart="@dimen/WheelMargins"
+        android:layout_marginEnd="@dimen/WheelMargins" />
+    <com.aigestudio.wheelpicker.widgets.WheelMonthPicker
+        android:id="@id/wheel_date_picker_month"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@id/wheel_date_picker_month_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ff333333"
+        android:visibility="gone"
+        android:text="@string/Month"
+        android:layout_marginStart="@dimen/WheelMargins"
+        android:layout_marginEnd="@dimen/WheelMargins" />
+    <com.aigestudio.wheelpicker.widgets.WheelDayPicker
+        android:id="@id/wheel_date_picker_day"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:id="@id/wheel_date_picker_day_tv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="#ff333333"
+        android:visibility="gone"
+        android:text="@string/Day"
+        android:layout_marginStart="@dimen/WheelMargins" />
+  </LinearLayout>
+  <RelativeLayout
+      android:layout_width="match_parent"
+      android:layout_height="40dp"
+      android:layout_centerInParent="true">
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#ffe4e5e6" />
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1px"
+        android:background="#ffe4e5e6"
+        android:layout_alignParentBottom="true" />
+  </RelativeLayout>
+</RelativeLayout>

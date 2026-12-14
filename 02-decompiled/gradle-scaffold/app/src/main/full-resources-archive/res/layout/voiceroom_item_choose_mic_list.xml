@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="@dimen/sw_105dp"
+    android:layout_height="wrap_content"
+    android:layout_marginEnd="@dimen/sw_10dp">
+  <ImageView
+      android:id="@id/iv_choose_mic_type_cover"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_140dp"
+      android:background="@drawable/bg_translate_r12_a20"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <TextView
+      android:id="@id/tv_num"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/bg_voiceroom_roomset_cover_text_select"
+      android:paddingTop="@dimen/sw_6dp"
+      android:paddingBottom="@dimen/sw_6dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_choose_mic_type_cover"
+      app:layout_constraintEnd_toEndOf="@id/iv_choose_mic_type_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_choose_mic_type_cover" />
+  <View
+      android:id="@id/view_choose_mic_type_cover_checkout"
+      android:layout_width="match_parent"
+      android:layout_height="@dimen/sw_140dp"
+      android:background="@drawable/bg_voiceroom_roomset_cover_item_select"
+      android:visibility="gone"
+      app:layout_constraintTop_toTopOf="parent" />
+  <ImageView
+      android:id="@id/iv_choose_mic_type_cover_checkout"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:visibility="gone"
+      android:layout_margin="@dimen/sw_8dp"
+      android:src="@mipmap/icon_voice_room_creat_checkout"
+      app:layout_constraintEnd_toEndOf="@id/iv_choose_mic_type_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_choose_mic_type_cover" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_choose_mic_type_name"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_12dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_voice_room_choose_mic_type_list"
+      android:gravity="center"
+      android:layout_marginTop="@dimen/sw_4dp"
+      app:layout_constraintEnd_toEndOf="@id/iv_choose_mic_type_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_choose_mic_type_cover"
+      app:layout_constraintTop_toBottomOf="@id/iv_choose_mic_type_cover" />
+</androidx.constraintlayout.widget.ConstraintLayout>

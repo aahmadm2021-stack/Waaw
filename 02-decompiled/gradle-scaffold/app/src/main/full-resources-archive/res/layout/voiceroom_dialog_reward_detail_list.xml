@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+  <View
+      android:id="@id/bg"
+      android:layout_width="@dimen/sw_295dp"
+      android:layout_height="@dimen/sw_337dp"
+      android:background="@mipmap/voiceroom_act_record_bg"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <View
+      android:id="@id/title_bg"
+      android:layout_width="@dimen/sw_180dp"
+      android:layout_height="@dimen/sw_30dp"
+      android:background="@mipmap/voiceroom_act_record_title_bg"
+      android:layout_marginTop="@dimen/sw_12dp"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toTopOf="@id/bg" />
+  <ImageView
+      android:id="@id/title"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_25dp"
+      android:src="@mipmap/voiceroom_act_record_title"
+      app:layout_constraintBottom_toBottomOf="@id/title_bg"
+      app:layout_constraintEnd_toEndOf="@id/title_bg"
+      app:layout_constraintStart_toStartOf="@id/title_bg"
+      app:layout_constraintTop_toTopOf="@id/title_bg" />
+  <LinearLayout
+      android:id="@id/titleLin"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:orientation="horizontal"
+      android:background="@drawable/bg_voice_room_act_title_bg"
+      android:visibility="visible"
+      android:layout_marginLeft="@dimen/sw_19dp"
+      android:layout_marginTop="@dimen/sw_12dp"
+      android:layout_marginRight="@dimen/sw_19dp"
+      android:layout_marginHorizontal="@dimen/sw_19dp"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/title_bg">
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="12dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="@string/voiceroom_text_reward_time"
+        android:layout_weight="1" />
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="12dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="@string/voiceroom_text_room_id"
+        android:layout_weight="1" />
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="12dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="@string/voiceroom_text_ranking"
+        android:layout_weight="1" />
+    <TextView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:textSize="12dp"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:text="@string/voiceroom_text_awards"
+        android:layout_weight="1" />
+  </LinearLayout>
+  <androidx.recyclerview.widget.RecyclerView
+      android:id="@id/rv_reward_detail"
+      android:layout_width="0dp"
+      android:layout_height="0dp"
+      android:layout_marginBottom="@dimen/sw_11dp"
+      app:layout_constraintBottom_toBottomOf="@id/bg"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/titleLin" />
+  <ImageView
+      android:id="@id/close"
+      android:layout_width="@dimen/sw_32dp"
+      android:layout_height="@dimen/sw_32dp"
+      android:layout_marginTop="@dimen/sw_16dp"
+      android:src="@mipmap/voiceroom_act_dialog_bg_top_close"
+      app:layout_constraintEnd_toEndOf="@id/bg"
+      app:layout_constraintStart_toStartOf="@id/bg"
+      app:layout_constraintTop_toBottomOf="@id/bg" />
+</androidx.constraintlayout.widget.ConstraintLayout>

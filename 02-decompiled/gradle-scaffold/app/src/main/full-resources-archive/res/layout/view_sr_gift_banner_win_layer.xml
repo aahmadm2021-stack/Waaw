@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:layoutDirection="0">
+  <ImageView
+      android:layout_width="@dimen/sw_10dp"
+      android:layout_height="@dimen/sw_14dp"
+      android:layout_marginRight="@dimen/sw_5dp"
+      android:src="@mipmap/gift_quantity_plus" />
+  <LinearLayout
+      android:id="@id/number_group"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:gravity="center"
+      android:orientation="horizontal"
+      android:layout_marginRight="@dimen/sw_2dp"
+      android:layoutDirection="0" />
+  <ImageView
+      android:layout_width="@dimen/sw_12dp"
+      android:layout_height="@dimen/sw_12dp"
+      android:src="@mipmap/icon_gold" />
+</LinearLayout>

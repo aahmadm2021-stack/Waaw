@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/voice_room_tv_item_mic_base_rig"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:textSize="@dimen/sw_14dp"
+    android:textColor="@color/white"
+    android:gravity="center"
+    android:paddingLeft="@dimen/sw_16dp"
+    android:paddingTop="@dimen/sw_12dp"
+    android:paddingRight="@dimen/sw_16dp"
+    android:paddingBottom="@dimen/sw_12dp"
+    android:minHeight="@dimen/sw_48dp"
+    android:textAllCaps="false"
+    android:paddingHorizontal="@dimen/sw_16dp"
+    android:paddingVertical="@dimen/sw_12dp" />

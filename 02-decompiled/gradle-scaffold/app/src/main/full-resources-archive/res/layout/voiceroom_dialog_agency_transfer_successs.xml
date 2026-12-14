@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+  <LinearLayout
+      android:layout_width="@dimen/sw_295dp"
+      android:layout_height="wrap_content"
+      android:gravity="center_horizontal"
+      android:orientation="vertical"
+      android:background="@drawable/bg_round_ffffff_r16"
+      android:paddingBottom="@dimen/sw_30dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent">
+    <ImageView
+        android:layout_width="@dimen/sw_110dp"
+        android:layout_height="@dimen/sw_110dp"
+        android:src="@mipmap/vocieroom_icon_transfer_success" />
+    <TextView
+        android:id="@id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_808080"
+        android:text="success" />
+    <TextView
+        android:id="@id/deter"
+        android:layout_width="@dimen/sw_191dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:textSize="16dp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:gravity="center"
+        android:background="@drawable/theme_gradient_button"
+        android:layout_marginTop="@dimen/sw_24dp"
+        android:text="@string/text_ok" />
+  </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

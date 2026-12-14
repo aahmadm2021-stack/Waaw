@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@id/v_hot_bg"
+    android:layout_width="match_parent"
+    android:layout_height="@dimen/sw_68dp"
+    android:background="@drawable/bg_room_hot_select_false"
+    android:layoutDirection="3"
+    app:layout_constraintTop_toTopOf="parent">
+  <com.example.common.widget.RoundedCornerImageView
+      android:id="@id/iv_room_cover"
+      android:layout_width="@dimen/sw_53dp"
+      android:layout_height="@dimen/sw_68dp"
+      android:background="@color/color_white"
+      app:bottomStartRadius="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent"
+      app:round_image_fill_width="true"
+      app:topStartRadius="@dimen/sw_4dp" />
+  <com.example.common.widget.RoundedCornerImageView
+      android:id="@id/mask"
+      android:layout_width="0dp"
+      android:layout_height="@dimen/sw_68dp"
+      android:visibility="gone"
+      android:src="@color/transparent40"
+      android:scaleType="centerCrop"
+      app:bottomStartRadius="@dimen/sw_4dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_room_cover"
+      app:layout_constraintEnd_toEndOf="@id/iv_room_cover"
+      app:layout_constraintStart_toStartOf="@id/iv_room_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_room_cover"
+      app:topStartRadius="@dimen/sw_4dp" />
+  <View
+      android:id="@id/isInRoom"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_24dp"
+      android:background="@mipmap/voiceroom_icon_isinroom_hot"
+      android:visibility="gone"
+      app:layout_constraintBottom_toBottomOf="@id/mask"
+      app:layout_constraintEnd_toEndOf="@id/mask"
+      app:layout_constraintStart_toStartOf="@id/mask"
+      app:layout_constraintTop_toTopOf="@id/mask" />
+  <TextView
+      android:id="@id/item_index"
+      android:layout_width="@dimen/sw_26dp"
+      android:layout_height="@dimen/sw_26dp"
+      android:textSize="@dimen/sw_13dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:gravity="center"
+      android:background="@drawable/bg_black_a30_r4"
+      android:layout_marginTop="@dimen/sw_3dp"
+      android:text=""
+      android:textAlignment="center"
+      android:layout_marginStart="@dimen/sw_3dp"
+      app:layout_constraintStart_toStartOf="@id/iv_room_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_room_cover" />
+  <ImageView
+      android:id="@id/iv_main_voice_room_lock"
+      android:layout_width="@dimen/sw_18dp"
+      android:layout_height="@dimen/sw_18dp"
+      android:visibility="invisible"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:src="@mipmap/icon_top_ranked_lock_room"
+      app:layout_constraintStart_toStartOf="@id/iv_country"
+      app:layout_constraintTop_toBottomOf="@id/iv_country" />
+  <ImageView
+      android:id="@id/iv_country"
+      android:layout_width="@dimen/sw_24dp"
+      android:layout_height="@dimen/sw_18dp"
+      android:layout_marginTop="@dimen/sw_13dp"
+      android:layout_marginStart="@dimen/sw_12dp"
+      app:layout_constraintStart_toEndOf="@id/iv_room_cover"
+      app:layout_constraintTop_toTopOf="@id/iv_room_cover" />
+  <com.example.common.widget.MarqueeTextView
+      android:id="@id/tv_room_name"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:textSize="@dimen/sw_14dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_white"
+      android:ellipsize="end"
+      android:maxWidth="@dimen/sw_115dp"
+      android:layout_marginStart="@dimen/sw_6dp"
+      android:layout_marginEnd="@dimen/sw_14dp"
+      app:layout_constraintBottom_toBottomOf="@id/iv_country"
+      app:layout_constraintStart_toEndOf="@id/iv_country"
+      app:layout_constraintTop_toTopOf="@id/iv_country" />
+  <LinearLayout
+      android:id="@id/v_online"
+      android:layout_width="wrap_content"
+      android:layout_height="@dimen/sw_18dp"
+      android:gravity="start|center_vertical"
+      android:orientation="horizontal"
+      android:background="@drawable/bg_white_a10_r4"
+      android:layout_marginTop="@dimen/sw_6dp"
+      android:maxWidth="@dimen/sw_87dp"
+      android:paddingStart="@dimen/sw_3dp"
+      android:paddingEnd="@dimen/sw_3dp"
+      app:layout_constraintStart_toStartOf="@id/iv_country"
+      app:layout_constraintTop_toBottomOf="@id/iv_country">
+    <ImageView
+        android:id="@id/iv_online_count"
+        android:layout_width="@dimen/sw_16dp"
+        android:layout_height="@dimen/sw_16dp"
+        android:scaleType="centerInside" />
+    <TextView
+        android:id="@id/tv_online_count"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_13dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginStart="@dimen/sw_3dp" />
+    <com.example.common.widget.RoomHomeListOnlineMemberView
+        android:id="@id/online_member_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxWidth="@dimen/sw_52dp"
+        android:layout_marginStart="@dimen/sw_3dp" />
+  </LinearLayout>
+  <View
+      android:id="@id/border"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:visibility="gone" />
+</androidx.constraintlayout.widget.ConstraintLayout>

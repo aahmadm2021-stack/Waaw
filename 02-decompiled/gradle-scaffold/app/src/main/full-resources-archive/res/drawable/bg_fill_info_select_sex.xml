@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+  <item android:state_checked="false">
+    <layer-list>
+      <item
+          android:gravity="center"
+          android:height="@dimen/sw_56dp"
+          android:width="@dimen/sw_145dp">
+        <bitmap android:src="@mipmap/bg_login_button_sex_blur" />
+      </item>
+      <item android:height="@dimen/sw_56dp" android:width="@dimen/sw_145dp">
+        <shape>
+          <corners android:radius="@dimen/sw_42dp" />
+        </shape>
+      </item>
+    </layer-list>
+  </item>
+  <item android:state_checked="true">
+    <layer-list>
+      <item
+          android:gravity="center"
+          android:height="@dimen/sw_55dp"
+          android:width="@dimen/sw_144dp">
+        <bitmap android:src="@mipmap/bg_login_button_sex_blur" />
+      </item>
+      <item android:height="@dimen/sw_56dp" android:width="@dimen/sw_145dp">
+        <shape>
+          <stroke android:width="@dimen/sw_1dp" android:color="@color/theme_color" />
+          <corners android:radius="@dimen/sw_42dp" />
+        </shape>
+      </item>
+      <item
+          android:gravity="end|bottom"
+          android:height="@dimen/sw_16dp"
+          android:width="@dimen/sw_16dp"
+          android:drawable="@mipmap/icon_complete_information_sex_lable" />
+    </layer-list>
+  </item>
+</selector>

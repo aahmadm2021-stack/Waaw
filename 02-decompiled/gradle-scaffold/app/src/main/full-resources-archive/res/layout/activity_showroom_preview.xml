@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+  <FrameLayout
+      android:id="@id/previewFrameLayout"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="parent" />
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/fill_data"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:visibility="visible"
+      app:layout_constraintBottom_toTopOf="@id/but_start"
+      app:layout_constraintTop_toTopOf="parent">
+    <com.example.common.widget.StatusBarView
+        android:id="@id/sbv_top_space"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toTopOf="parent" />
+    <ImageView
+        android:id="@id/close_view"
+        android:layout_width="@dimen/sw_54dp"
+        android:layout_height="@dimen/sw_54dp"
+        android:padding="@dimen/sw_10dp"
+        android:src="@mipmap/icon_white_back"
+        android:layout_marginStart="@dimen/sw_8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sbv_top_space" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_16dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:text="@string/text_create_room"
+        app:layout_constraintBottom_toBottomOf="@id/close_view"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/close_view" />
+    <com.example.common.widget.RoundImageView
+        android:id="@id/iv_debut_picture_add"
+        android:layout_width="@dimen/sw_88dp"
+        android:layout_height="@dimen/sw_113dp"
+        android:layout_margin="@dimen/sw_15dp"
+        android:src="@mipmap/icon_picture_add"
+        android:scaleType="centerCrop"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/close_view"
+        app:round_image_radius="@dimen/sw_8dp" />
+    <View
+        android:id="@id/coverMask"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@drawable/bg_sr_round_translate_a30_r8"
+        android:visibility="gone"
+        app:layout_constraintBottom_toBottomOf="@id/iv_debut_picture_add"
+        app:layout_constraintEnd_toEndOf="@id/iv_debut_picture_add"
+        app:layout_constraintStart_toStartOf="@id/iv_debut_picture_add"
+        app:layout_constraintTop_toTopOf="@id/iv_debut_picture_add" />
+    <ImageView
+        android:id="@id/iv_replace"
+        android:layout_width="@dimen/sw_12dp"
+        android:layout_height="@dimen/sw_12dp"
+        android:visibility="gone"
+        android:src="@mipmap/icon_create_change_cover"
+        app:layout_constraintBottom_toTopOf="@id/tv_replace"
+        app:layout_constraintEnd_toEndOf="@id/iv_debut_picture_add"
+        app:layout_constraintStart_toStartOf="@id/iv_debut_picture_add"
+        app:layout_constraintTop_toTopOf="@id/iv_debut_picture_add"
+        app:layout_constraintVertical_chainStyle="packed" />
+    <TextView
+        android:id="@id/tv_replace"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_12dp"
+        android:textColor="@color/color_white"
+        android:visibility="gone"
+        android:text="@string/text_replace"
+        app:layout_constraintBottom_toBottomOf="@id/iv_debut_picture_add"
+        app:layout_constraintEnd_toEndOf="@id/iv_debut_picture_add"
+        app:layout_constraintStart_toStartOf="@id/iv_debut_picture_add"
+        app:layout_constraintTop_toBottomOf="@id/iv_replace" />
+    <TextView
+        android:id="@id/tv_room_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginTop="@dimen/sw_24dp"
+        android:text="@string/text_room_name"
+        android:layout_marginStart="@dimen/sw_24dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/iv_debut_picture_add" />
+    <View
+        android:id="@id/bg_room_name"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/sw_41dp"
+        android:background="@drawable/bg_sr_33000000_r8"
+        android:layout_marginLeft="@dimen/sw_18dp"
+        android:layout_marginTop="@dimen/sw_12dp"
+        android:layout_marginRight="@dimen/sw_18dp"
+        android:layout_marginHorizontal="@dimen/sw_18dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tv_room_name" />
+    <TextView
+        android:id="@id/edit_debut_voice_room_title"
+        android:layout_width="@dimen/sw_0dp"
+        android:layout_height="@dimen/sw_41dp"
+        android:textSize="@dimen/sw_14dp"
+        android:textColor="@color/color_80FFFFFF"
+        android:ellipsize="end"
+        android:gravity="start|center_vertical"
+        android:visibility="visible"
+        android:text="@string/text_debut_edit_title_hint"
+        android:paddingStart="@dimen/sw_12dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_room_name"
+        app:layout_constraintEnd_toStartOf="@id/tv_debut_voice_room_title_number"
+        app:layout_constraintStart_toStartOf="@id/bg_room_name"
+        app:layout_constraintTop_toTopOf="@id/bg_room_name" />
+    <TextView
+        android:id="@id/tv_debut_voice_room_title_number"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_14dp"
+        android:textColor="@color/color_white_50"
+        android:text="0/30"
+        android:layout_marginEnd="@dimen/sw_13dp"
+        app:layout_constraintBottom_toBottomOf="@id/bg_room_name"
+        app:layout_constraintEnd_toEndOf="@id/bg_room_name"
+        app:layout_constraintTop_toTopOf="@id/bg_room_name" />
+    <ImageView
+        android:id="@id/switch_icon"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:layout_marginBottom="@dimen/sw_58dp"
+        android:src="@mipmap/icon_sr_switch_preview"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/mirror_icon"
+        app:layout_constraintStart_toStartOf="parent" />
+    <TextView
+        android:layout_width="@dimen/sw_42dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/sw_4dp"
+        android:text="@string/text_live_switch"
+        app:layout_constraintEnd_toEndOf="@id/switch_icon"
+        app:layout_constraintStart_toStartOf="@id/switch_icon"
+        app:layout_constraintTop_toBottomOf="@id/switch_icon" />
+    <ImageView
+        android:id="@id/mirror_icon"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:src="@mipmap/icon_sr_mirror_preview"
+        app:layout_constraintBottom_toBottomOf="@id/switch_icon"
+        app:layout_constraintEnd_toStartOf="@id/beauty_icon"
+        app:layout_constraintStart_toEndOf="@id/switch_icon"
+        app:layout_constraintTop_toTopOf="@id/switch_icon" />
+    <TextView
+        android:layout_width="@dimen/sw_42dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:layout_marginTop="@dimen/sw_4dp"
+        android:text="@string/text_live_mirror"
+        app:layout_constraintEnd_toEndOf="@id/mirror_icon"
+        app:layout_constraintStart_toStartOf="@id/mirror_icon"
+        app:layout_constraintTop_toBottomOf="@id/mirror_icon" />
+    <ImageView
+        android:id="@id/beauty_icon"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:visibility="gone"
+        android:src="@mipmap/icon_sr_beauty_preview"
+        app:layout_constraintBottom_toBottomOf="@id/mirror_icon"
+        app:layout_constraintEnd_toStartOf="@id/live_connect"
+        app:layout_constraintStart_toEndOf="@id/mirror_icon"
+        app:layout_constraintTop_toTopOf="@id/mirror_icon" />
+    <TextView
+        android:layout_width="@dimen/sw_42dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sw_4dp"
+        android:text="@string/text_live_beauty"
+        app:layout_constraintEnd_toEndOf="@id/beauty_icon"
+        app:layout_constraintStart_toStartOf="@id/beauty_icon"
+        app:layout_constraintTop_toBottomOf="@id/beauty_icon" />
+    <ImageView
+        android:id="@id/live_connect"
+        android:layout_width="@dimen/sw_44dp"
+        android:layout_height="@dimen/sw_44dp"
+        android:visibility="gone"
+        android:src="@mipmap/icon_sr_interaction_preview"
+        app:layout_constraintBottom_toBottomOf="@id/beauty_icon"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@id/beauty_icon"
+        app:layout_constraintTop_toTopOf="@id/beauty_icon" />
+    <TextView
+        android:layout_width="@dimen/sw_42dp"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_10dp"
+        android:textColor="@color/color_white"
+        android:gravity="center"
+        android:visibility="gone"
+        android:layout_marginTop="@dimen/sw_4dp"
+        android:text="@string/text_live_live_connect"
+        app:layout_constraintEnd_toEndOf="@id/live_connect"
+        app:layout_constraintStart_toStartOf="@id/live_connect"
+        app:layout_constraintTop_toBottomOf="@id/live_connect" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <androidx.constraintlayout.widget.ConstraintLayout
+      android:id="@id/start_animation"
+      android:layout_width="match_parent"
+      android:layout_height="match_parent"
+      android:background="@color/color_black_a40"
+      android:visibility="gone">
+    <TextView
+        android:id="@id/ready_live_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_20dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        android:layout_marginTop="@dimen/sw_260dp"
+        android:text="@string/text_live_ready_live"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <View
+        android:id="@id/countdown_bg"
+        android:layout_width="@dimen/sw_160dp"
+        android:layout_height="@dimen/sw_160dp"
+        android:background="@drawable/bg_live_countdown_bg"
+        android:layout_marginTop="@dimen/sw_42dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ready_live_title" />
+    <TextView
+        android:id="@id/countdown_context"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="@dimen/sw_68dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_white"
+        app:layout_constraintBottom_toBottomOf="@id/countdown_bg"
+        app:layout_constraintEnd_toEndOf="@id/countdown_bg"
+        app:layout_constraintStart_toStartOf="@id/countdown_bg"
+        app:layout_constraintTop_toTopOf="@id/countdown_bg" />
+  </androidx.constraintlayout.widget.ConstraintLayout>
+  <TextView
+      android:id="@id/but_start"
+      android:layout_width="@dimen/sw_296dp"
+      android:layout_height="@dimen/sw_56dp"
+      android:textSize="@dimen/sw_18dp"
+      android:textStyle="bold"
+      android:textColor="@color/color_b1b1b1"
+      android:gravity="center"
+      android:background="@drawable/bg_ffffff_r37"
+      android:layout_marginBottom="@dimen/sw_12dp"
+      android:text="@string/text_live_start"
+      app:layout_constraintBottom_toTopOf="@id/bottom_line"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottom_line"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

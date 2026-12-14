@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/theme_bg_page2"
+    android:fitsSystemWindows="false">
+  <include android:id="@id/include_voice_room_transaction_details" layout="@layout/merge_base_title_paddingtop44" />
+  <View
+      android:id="@id/view_voice_room_transaction_details"
+      android:layout_width="match_parent"
+      android:layout_height="56dp"
+      android:background="@color/white"
+      android:layout_marginTop="1dp"
+      app:layout_constraintTop_toBottomOf="@id/include_voice_room_transaction_details" />
+  <net.lucode.hackware.magicindicator.MagicIndicator
+      android:id="@id/mi_voice_room_transfer_details"
+      android:layout_width="match_parent"
+      android:layout_height="44dp"
+      app:layout_constraintBottom_toBottomOf="@id/view_voice_room_transaction_details"
+      app:layout_constraintStart_toStartOf="parent"
+      app:layout_constraintTop_toTopOf="@id/view_voice_room_transaction_details" />
+  <androidx.viewpager.widget.ViewPager
+      android:id="@id/vp_voice_room_transaction_details"
+      android:layout_width="match_parent"
+      android:layout_height="0dp"
+      android:layout_marginTop="8dp"
+      app:layout_constraintBottom_toTopOf="@id/bottom_line"
+      app:layout_constraintTop_toBottomOf="@id/view_voice_room_transaction_details" />
+  <com.example.common.widget.NavigationBarHeightView
+      android:id="@id/bottom_line"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      app:layout_constraintBottom_toBottomOf="parent"
+      app:layout_constraintEnd_toEndOf="parent"
+      app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>
