@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-  <color name="permissionx_default_dialog_bg">#FF3C4043</color>
-  <color name="permissionx_split_line">#FF55565A</color>
-  <color name="permissionx_text_color">#FFFFFFFF</color>
-  <color name="permissionx_tint_color">#FF8AB6F5</color>
-</resources>

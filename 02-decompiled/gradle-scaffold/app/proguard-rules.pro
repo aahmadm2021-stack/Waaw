@@ -1,3 +1,0 @@
--keep class com.bufallobill.pikatburungributmerdu.** { *; }
--dontwarn kotlin.**
--dontwarn kotlinx.**

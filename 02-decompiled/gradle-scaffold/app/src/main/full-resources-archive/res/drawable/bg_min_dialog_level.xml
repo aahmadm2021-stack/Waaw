@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<selector xmlns:android="http://schemas.android.com/apk/res/android">
-  <item android:state_enabled="true" android:drawable="@drawable/bg_gradient_fff3df_00f3f2f5_r20" />
-  <item android:drawable="@drawable/bg_gradient_ebd6ff_ffffff_r20" />
-</selector>

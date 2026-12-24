@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<selector xmlns:android="http://schemas.android.com/apk/res/android" android:shape="0">
-  <item android:state_selected="false" android:drawable="@mipmap/icon_sr_voice_mode_true" />
-  <item android:state_selected="true" android:drawable="@mipmap/icon_sr_voice_mode_false" />
-</selector>
